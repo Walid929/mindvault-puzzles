@@ -1,0 +1,41 @@
+{
+  "id": "sum1000_easy_50",
+  "difficulty": "Easy",
+  "target": 500,
+  "bank": [
+    162,
+    283,
+    189,
+    80,
+    272,
+    347
+  ],
+  "equations": [
+    {
+      "base": 39,
+      "target": 500,
+      "solution": [
+        189,
+        272
+      ]
+    },
+    {
+      "base": 55,
+      "target": 500,
+      "solution": [
+        162,
+        283
+      ]
+    },
+    {
+      "base": 73,
+      "target": 500,
+      "solution": [
+        80,
+        347
+      ]
+    }
+  ],
+  "title": "Puzzle 50",
+  "gridSize": "3\u00d7500"
+}

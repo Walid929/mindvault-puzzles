@@ -1,0 +1,41 @@
+{
+  "id": "sum1000_medium_42",
+  "difficulty": "Medium",
+  "target": 1000,
+  "bank": [
+    708,
+    488,
+    392,
+    454,
+    193,
+    515
+  ],
+  "equations": [
+    {
+      "base": 120,
+      "target": 1000,
+      "solution": [
+        392,
+        488
+      ]
+    },
+    {
+      "base": 99,
+      "target": 1000,
+      "solution": [
+        193,
+        708
+      ]
+    },
+    {
+      "base": 31,
+      "target": 1000,
+      "solution": [
+        454,
+        515
+      ]
+    }
+  ],
+  "title": "Puzzle 42",
+  "gridSize": "3\u00d71000"
+}

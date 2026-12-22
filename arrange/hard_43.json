@@ -1,0 +1,79 @@
+{
+  "id": "arrange_hard_43",
+  "difficulty": "Hard",
+  "numbers": [
+    29,
+    21,
+    18,
+    5,
+    4
+  ],
+  "rows": [
+    {
+      "target": 59,
+      "operators": [
+        "-",
+        "\u00d7",
+        "+",
+        "\u00f7"
+      ],
+      "solution": [
+        29,
+        18,
+        21,
+        5,
+        4
+      ]
+    },
+    {
+      "target": 129,
+      "operators": [
+        "-",
+        "\u00f7",
+        "\u00d7",
+        "+"
+      ],
+      "solution": [
+        29,
+        5,
+        4,
+        18,
+        21
+      ]
+    },
+    {
+      "target": 252,
+      "operators": [
+        "-",
+        "\u00f7",
+        "+",
+        "\u00d7"
+      ],
+      "solution": [
+        5,
+        29,
+        4,
+        18,
+        21
+      ]
+    },
+    {
+      "target": 123,
+      "operators": [
+        "-",
+        "\u00d7",
+        "\u00f7",
+        "+"
+      ],
+      "solution": [
+        29,
+        4,
+        21,
+        5,
+        18
+      ]
+    }
+  ],
+  "title": "Puzzle 43",
+  "gridSize": "4\u00d75 Nums"
+}

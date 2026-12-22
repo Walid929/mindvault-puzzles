@@ -1,0 +1,116 @@
+{
+  "id": "hashi_easy_41",
+  "difficulty": "Easy",
+  "size": 7,
+  "islands": [
+    {
+      "id": 0,
+      "row": 1,
+      "col": 1,
+      "target": 3
+    },
+    {
+      "id": 1,
+      "row": 1,
+      "col": 4,
+      "target": 3
+    },
+    {
+      "id": 2,
+      "row": 1,
+      "col": 6,
+      "target": 3
+    },
+    {
+      "id": 3,
+      "row": 3,
+      "col": 1,
+      "target": 5
+    },
+    {
+      "id": 4,
+      "row": 3,
+      "col": 5,
+      "target": 4
+    },
+    {
+      "id": 5,
+      "row": 4,
+      "col": 6,
+      "target": 2
+    },
+    {
+      "id": 6,
+      "row": 5,
+      "col": 1,
+      "target": 3
+    },
+    {
+      "id": 7,
+      "row": 5,
+      "col": 3,
+      "target": 1
+    },
+    {
+      "id": 8,
+      "row": 6,
+      "col": 0,
+      "target": 2
+    },
+    {
+      "id": 9,
+      "row": 6,
+      "col": 5,
+      "target": 4
+    }
+  ],
+  "solution": [
+    {
+      "from": 0,
+      "to": 1,
+      "count": 2
+    },
+    {
+      "from": 0,
+      "to": 3,
+      "count": 1
+    },
+    {
+      "from": 1,
+      "to": 2,
+      "count": 1
+    },
+    {
+      "from": 2,
+      "to": 5,
+      "count": 2
+    },
+    {
+      "from": 3,
+      "to": 4,
+      "count": 2
+    },
+    {
+      "from": 3,
+      "to": 6,
+      "count": 2
+    },
+    {
+      "from": 4,
+      "to": 9,
+      "count": 2
+    },
+    {
+      "from": 6,
+      "to": 7,
+      "count": 1
+    },
+    {
+      "from": 8,
+      "to": 9,
+      "count": 2
+    }
+  ],
+  "title": "Puzzle 41",
+  "gridSize": "7\u00d77"
+}

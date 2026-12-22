@@ -1,0 +1,50 @@
+{
+  "id": "sum1000_daily_2027-01-01",
+  "difficulty": "daily",
+  "target": 2000,
+  "bank": [
+    1113,
+    1436,
+    622,
+    1039,
+    646,
+    385,
+    743,
+    967
+  ],
+  "equations": [
+    {
+      "base": 179,
+      "target": 2000,
+      "solution": [
+        385,
+        1436
+      ]
+    },
+    {
+      "base": 144,
+      "target": 2000,
+      "solution": [
+        743,
+        1113
+      ]
+    },
+    {
+      "base": 387,
+      "target": 2000,
+      "solution": [
+        646,
+        967
+      ]
+    },
+    {
+      "base": 339,
+      "target": 2000,
+      "solution": [
+        622,
+        1039
+      ]
+    }
+  ],
+  "difficultyLabel": "Friday Expert"
+}

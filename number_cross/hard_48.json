@@ -1,0 +1,85 @@
+{
+  "id": "numcross_hard_48",
+  "difficulty": "Hard",
+  "size": 4,
+  "rowTargets": [
+    50,
+    70,
+    45,
+    43
+  ],
+  "colTargets": [
+    64,
+    53,
+    55,
+    36
+  ],
+  "givens": [
+    [
+      null,
+      null,
+      20,
+      null
+    ],
+    [
+      null,
+      null,
+      null,
+      null
+    ],
+    [
+      23,
+      null,
+      12,
+      null
+    ],
+    [
+      null,
+      null,
+      null,
+      8
+    ]
+  ],
+  "solution": [
+    [
+      15,
+      13,
+      20,
+      2
+    ],
+    [
+      21,
+      18,
+      9,
+      22
+    ],
+    [
+      23,
+      6,
+      12,
+      4
+    ],
+    [
+      5,
+      16,
+      14,
+      8
+    ]
+  ],
+  "bank": [
+    21,
+    9,
+    2,
+    5,
+    4,
+    13,
+    22,
+    18,
+    15,
+    14,
+    16,
+    6
+  ],
+  "title": "Puzzle 48",
+  "gridSize": "4\u00d74 Grid"
+}

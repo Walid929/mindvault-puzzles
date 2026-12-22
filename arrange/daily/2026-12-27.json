@@ -1,0 +1,55 @@
+{
+  "id": "arrange_daily_2026-12-27",
+  "difficulty": "daily",
+  "numbers": [
+    13,
+    8,
+    5,
+    4
+  ],
+  "rows": [
+    {
+      "target": 165,
+      "operators": [
+        "+",
+        "\u00d7",
+        "-"
+      ],
+      "solution": [
+        8,
+        5,
+        13,
+        4
+      ]
+    },
+    {
+      "target": 117,
+      "operators": [
+        "-",
+        "+",
+        "\u00d7"
+      ],
+      "solution": [
+        8,
+        4,
+        5,
+        13
+      ]
+    },
+    {
+      "target": 53,
+      "operators": [
+        "-",
+        "\u00d7",
+        "+"
+      ],
+      "solution": [
+        13,
+        4,
+        5,
+        8
+      ]
+    }
+  ],
+  "difficultyLabel": "Sunday Easy"
+}

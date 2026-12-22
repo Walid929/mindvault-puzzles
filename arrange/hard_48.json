@@ -1,0 +1,79 @@
+{
+  "id": "arrange_hard_48",
+  "difficulty": "Hard",
+  "numbers": [
+    29,
+    22,
+    21,
+    8,
+    2
+  ],
+  "rows": [
+    {
+      "target": 54,
+      "operators": [
+        "-",
+        "\u00f7",
+        "\u00d7",
+        "+"
+      ],
+      "solution": [
+        29,
+        21,
+        2,
+        8,
+        22
+      ]
+    },
+    {
+      "target": 208,
+      "operators": [
+        "-",
+        "\u00f7",
+        "+",
+        "\u00d7"
+      ],
+      "solution": [
+        29,
+        21,
+        2,
+        22,
+        8
+      ]
+    },
+    {
+      "target": 24,
+      "operators": [
+        "\u00f7",
+        "-",
+        "+",
+        "\u00d7"
+      ],
+      "solution": [
+        22,
+        2,
+        29,
+        21,
+        8
+      ]
+    },
+    {
+      "target": 306,
+      "operators": [
+        "\u00f7",
+        "\u00d7",
+        "+",
+        "-"
+      ],
+      "solution": [
+        22,
+        2,
+        29,
+        8,
+        21
+      ]
+    }
+  ],
+  "title": "Puzzle 48",
+  "gridSize": "4\u00d75 Nums"
+}

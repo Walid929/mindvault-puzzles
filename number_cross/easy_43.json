@@ -1,0 +1,62 @@
+{
+  "id": "numcross_easy_43",
+  "difficulty": "Easy",
+  "size": 3,
+  "rowTargets": [
+    19,
+    17,
+    30
+  ],
+  "colTargets": [
+    23,
+    18,
+    25
+  ],
+  "givens": [
+    [
+      null,
+      null,
+      null
+    ],
+    [
+      null,
+      null,
+      null
+    ],
+    [
+      null,
+      null,
+      null
+    ]
+  ],
+  "solution": [
+    [
+      11,
+      1,
+      7
+    ],
+    [
+      3,
+      4,
+      10
+    ],
+    [
+      9,
+      13,
+      8
+    ]
+  ],
+  "bank": [
+    11,
+    7,
+    13,
+    1,
+    3,
+    10,
+    4,
+    9,
+    8
+  ],
+  "title": "Puzzle 43",
+  "gridSize": "3\u00d73 Grid"
+}

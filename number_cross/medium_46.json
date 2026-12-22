@@ -1,0 +1,62 @@
+{
+  "id": "numcross_medium_46",
+  "difficulty": "Medium",
+  "size": 3,
+  "rowTargets": [
+    46,
+    40,
+    61
+  ],
+  "colTargets": [
+    35,
+    51,
+    61
+  ],
+  "givens": [
+    [
+      null,
+      null,
+      null
+    ],
+    [
+      null,
+      null,
+      null
+    ],
+    [
+      null,
+      null,
+      null
+    ]
+  ],
+  "solution": [
+    [
+      7,
+      14,
+      25
+    ],
+    [
+      8,
+      19,
+      13
+    ],
+    [
+      20,
+      18,
+      23
+    ]
+  ],
+  "bank": [
+    8,
+    19,
+    18,
+    23,
+    13,
+    25,
+    14,
+    7,
+    20
+  ],
+  "title": "Puzzle 46",
+  "gridSize": "3\u00d73 Pro"
+}

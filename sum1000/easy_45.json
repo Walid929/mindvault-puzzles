@@ -1,0 +1,41 @@
+{
+  "id": "sum1000_easy_45",
+  "difficulty": "Easy",
+  "target": 500,
+  "bank": [
+    165,
+    297,
+    87,
+    386,
+    338,
+    115
+  ],
+  "equations": [
+    {
+      "base": 38,
+      "target": 500,
+      "solution": [
+        165,
+        297
+      ]
+    },
+    {
+      "base": 27,
+      "target": 500,
+      "solution": [
+        87,
+        386
+      ]
+    },
+    {
+      "base": 47,
+      "target": 500,
+      "solution": [
+        115,
+        338
+      ]
+    }
+  ],
+  "title": "Puzzle 45",
+  "gridSize": "3\u00d7500"
+}

@@ -1,0 +1,51 @@
+{
+  "id": "sum1000_hard_43",
+  "difficulty": "Hard",
+  "target": 1000,
+  "bank": [
+    225,
+    286,
+    450,
+    405,
+    377,
+    661,
+    671,
+    492
+  ],
+  "equations": [
+    {
+      "base": 104,
+      "target": 1000,
+      "solution": [
+        225,
+        671
+      ]
+    },
+    {
+      "base": 103,
+      "target": 1000,
+      "solution": [
+        405,
+        492
+      ]
+    },
+    {
+      "base": 173,
+      "target": 1000,
+      "solution": [
+        377,
+        450
+      ]
+    },
+    {
+      "base": 53,
+      "target": 1000,
+      "solution": [
+        286,
+        661
+      ]
+    }
+  ],
+  "title": "Puzzle 43",
+  "gridSize": "4\u00d71000"
+}

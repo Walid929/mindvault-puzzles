@@ -1,0 +1,63 @@
+{
+  "id": "arrange_medium_45",
+  "difficulty": "Medium",
+  "numbers": [
+    24,
+    18,
+    14,
+    5,
+    4
+  ],
+  "rows": [
+    {
+      "target": 10,
+      "operators": [
+        "\u00f7",
+        "-",
+        "+",
+        "\u00d7"
+      ],
+      "solution": [
+        24,
+        4,
+        18,
+        14,
+        5
+      ]
+    },
+    {
+      "target": 331,
+      "operators": [
+        "\u00f7",
+        "+",
+        "\u00d7",
+        "-"
+      ],
+      "solution": [
+        24,
+        4,
+        18,
+        14,
+        5
+      ]
+    },
+    {
+      "target": 97,
+      "operators": [
+        "\u00f7",
+        "\u00d7",
+        "-",
+        "+"
+      ],
+      "solution": [
+        24,
+        4,
+        14,
+        5,
+        18
+      ]
+    }
+  ],
+  "title": "Puzzle 45",
+  "gridSize": "3\u00d75 Nums"
+}

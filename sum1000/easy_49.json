@@ -1,0 +1,41 @@
+{
+  "id": "sum1000_easy_49",
+  "difficulty": "Easy",
+  "target": 500,
+  "bank": [
+    251,
+    183,
+    305,
+    223,
+    147,
+    231
+  ],
+  "equations": [
+    {
+      "base": 86,
+      "target": 500,
+      "solution": [
+        183,
+        231
+      ]
+    },
+    {
+      "base": 26,
+      "target": 500,
+      "solution": [
+        223,
+        251
+      ]
+    },
+    {
+      "base": 48,
+      "target": 500,
+      "solution": [
+        147,
+        305
+      ]
+    }
+  ],
+  "title": "Puzzle 49",
+  "gridSize": "3\u00d7500"
+}

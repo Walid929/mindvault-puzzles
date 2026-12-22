@@ -1,0 +1,56 @@
+{
+  "id": "arrange_easy_50",
+  "difficulty": "Easy",
+  "numbers": [
+    15,
+    12,
+    10,
+    4
+  ],
+  "rows": [
+    {
+      "target": 70,
+      "operators": [
+        "-",
+        "+",
+        "\u00d7"
+      ],
+      "solution": [
+        15,
+        12,
+        4,
+        10
+      ]
+    },
+    {
+      "target": 174,
+      "operators": [
+        "\u00d7",
+        "+",
+        "-"
+      ],
+      "solution": [
+        12,
+        15,
+        4,
+        10
+      ]
+    },
+    {
+      "target": 58,
+      "operators": [
+        "\u00d7",
+        "-",
+        "+"
+      ],
+      "solution": [
+        15,
+        4,
+        12,
+        10
+      ]
+    }
+  ],
+  "title": "Puzzle 50",
+  "gridSize": "3\u00d74 Nums"
+}

@@ -1,0 +1,63 @@
+{
+  "id": "arrange_medium_48",
+  "difficulty": "Medium",
+  "numbers": [
+    20,
+    15,
+    12,
+    3,
+    2
+  ],
+  "rows": [
+    {
+      "target": 9,
+      "operators": [
+        "\u00f7",
+        "-",
+        "\u00d7",
+        "+"
+      ],
+      "solution": [
+        20,
+        2,
+        12,
+        3,
+        15
+      ]
+    },
+    {
+      "target": 42,
+      "operators": [
+        "-",
+        "\u00d7",
+        "\u00f7",
+        "+"
+      ],
+      "solution": [
+        20,
+        12,
+        15,
+        3,
+        2
+      ]
+    },
+    {
+      "target": 63,
+      "operators": [
+        "-",
+        "\u00f7",
+        "\u00d7",
+        "+"
+      ],
+      "solution": [
+        20,
+        12,
+        2,
+        15,
+        3
+      ]
+    }
+  ],
+  "title": "Puzzle 48",
+  "gridSize": "3\u00d75 Nums"
+}

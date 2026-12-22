@@ -1,0 +1,41 @@
+{
+  "id": "sum1000_medium_44",
+  "difficulty": "Medium",
+  "target": 1000,
+  "bank": [
+    583,
+    338,
+    685,
+    239,
+    531,
+    273
+  ],
+  "equations": [
+    {
+      "base": 131,
+      "target": 1000,
+      "solution": [
+        338,
+        531
+      ]
+    },
+    {
+      "base": 144,
+      "target": 1000,
+      "solution": [
+        273,
+        583
+      ]
+    },
+    {
+      "base": 76,
+      "target": 1000,
+      "solution": [
+        239,
+        685
+      ]
+    }
+  ],
+  "title": "Puzzle 44",
+  "gridSize": "3\u00d71000"
+}

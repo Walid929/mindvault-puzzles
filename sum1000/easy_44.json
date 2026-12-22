@@ -1,0 +1,41 @@
+{
+  "id": "sum1000_easy_44",
+  "difficulty": "Easy",
+  "target": 500,
+  "bank": [
+    186,
+    284,
+    148,
+    289,
+    221,
+    164
+  ],
+  "equations": [
+    {
+      "base": 93,
+      "target": 500,
+      "solution": [
+        186,
+        221
+      ]
+    },
+    {
+      "base": 47,
+      "target": 500,
+      "solution": [
+        164,
+        289
+      ]
+    },
+    {
+      "base": 68,
+      "target": 500,
+      "solution": [
+        148,
+        284
+      ]
+    }
+  ],
+  "title": "Puzzle 44",
+  "gridSize": "3\u00d7500"
+}

@@ -1,0 +1,56 @@
+{
+  "id": "arrange_easy_44",
+  "difficulty": "Easy",
+  "numbers": [
+    16,
+    13,
+    12,
+    3
+  ],
+  "rows": [
+    {
+      "target": 172,
+      "operators": [
+        "-",
+        "\u00d7",
+        "+"
+      ],
+      "solution": [
+        13,
+        3,
+        16,
+        12
+      ]
+    },
+    {
+      "target": 217,
+      "operators": [
+        "\u00d7",
+        "-",
+        "+"
+      ],
+      "solution": [
+        16,
+        13,
+        3,
+        12
+      ]
+    },
+    {
+      "target": 312,
+      "operators": [
+        "+",
+        "-",
+        "\u00d7"
+      ],
+      "solution": [
+        16,
+        13,
+        3,
+        12
+      ]
+    }
+  ],
+  "title": "Puzzle 44",
+  "gridSize": "3\u00d74 Nums"
+}

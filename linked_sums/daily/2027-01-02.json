@@ -1,0 +1,240 @@
+{
+  "id": "linked_daily_2027-01-02",
+  "difficulty": "daily",
+  "lineTargets": [
+    112,
+    173,
+    230,
+    122,
+    207,
+    215
+  ],
+  "lines": [
+    [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    [
+      8,
+      9,
+      10,
+      11,
+      12
+    ],
+    [
+      16,
+      17,
+      18,
+      19,
+      20
+    ],
+    [
+      0,
+      5,
+      8,
+      13,
+      16
+    ],
+    [
+      2,
+      6,
+      10,
+      14,
+      18
+    ],
+    [
+      4,
+      7,
+      12,
+      15,
+      20
+    ]
+  ],
+  "nodes": [
+    {
+      "id": 0,
+      "row": 0,
+      "col": 0,
+      "isSlot": true,
+      "given": null,
+      "solution": 8
+    },
+    {
+      "id": 1,
+      "row": 0,
+      "col": 1,
+      "isSlot": false,
+      "given": 16,
+      "solution": 16
+    },
+    {
+      "id": 2,
+      "row": 0,
+      "col": 2,
+      "isSlot": true,
+      "given": null,
+      "solution": 51
+    },
+    {
+      "id": 3,
+      "row": 0,
+      "col": 3,
+      "isSlot": false,
+      "given": 15,
+      "solution": 15
+    },
+    {
+      "id": 4,
+      "row": 0,
+      "col": 4,
+      "isSlot": true,
+      "given": null,
+      "solution": 22
+    },
+    {
+      "id": 5,
+      "row": 1,
+      "col": 0,
+      "isSlot": false,
+      "given": 58,
+      "solution": 58
+    },
+    {
+      "id": 6,
+      "row": 1,
+      "col": 2,
+      "isSlot": false,
+      "given": 7,
+      "solution": 7
+    },
+    {
+      "id": 7,
+      "row": 1,
+      "col": 4,
+      "isSlot": false,
+      "given": 36,
+      "solution": 36
+    },
+    {
+      "id": 8,
+      "row": 2,
+      "col": 0,
+      "isSlot": true,
+      "given": null,
+      "solution": 12
+    },
+    {
+      "id": 9,
+      "row": 2,
+      "col": 1,
+      "isSlot": false,
+      "given": 28,
+      "solution": 28
+    },
+    {
+      "id": 10,
+      "row": 2,
+      "col": 2,
+      "isSlot": true,
+      "given": null,
+      "solution": 52
+    },
+    {
+      "id": 11,
+      "row": 2,
+      "col": 3,
+      "isSlot": true,
+      "given": null,
+      "solution": 44
+    },
+    {
+      "id": 12,
+      "row": 2,
+      "col": 4,
+      "isSlot": true,
+      "given": null,
+      "solution": 37
+    },
+    {
+      "id": 13,
+      "row": 3,
+      "col": 0,
+      "isSlot": false,
+      "given": 35,
+      "solution": 35
+    },
+    {
+      "id": 14,
+      "row": 3,
+      "col": 2,
+      "isSlot": true,
+      "given": null,
+      "solution": 26
+    },
+    {
+      "id": 15,
+      "row": 3,
+      "col": 4,
+      "isSlot": false,
+      "given": 48,
+      "solution": 48
+    },
+    {
+      "id": 16,
+      "row": 4,
+      "col": 0,
+      "isSlot": true,
+      "given": null,
+      "solution": 9
+    },
+    {
+      "id": 17,
+      "row": 4,
+      "col": 1,
+      "isSlot": false,
+      "given": 10,
+      "solution": 10
+    },
+    {
+      "id": 18,
+      "row": 4,
+      "col": 2,
+      "isSlot": true,
+      "given": null,
+      "solution": 71
+    },
+    {
+      "id": 19,
+      "row": 4,
+      "col": 3,
+      "isSlot": false,
+      "given": 68,
+      "solution": 68
+    },
+    {
+      "id": 20,
+      "row": 4,
+      "col": 4,
+      "isSlot": true,
+      "given": null,
+      "solution": 72
+    }
+  ],
+  "bank": [
+    37,
+    51,
+    26,
+    72,
+    9,
+    8,
+    44,
+    22,
+    71,
+    12,
+    52
+  ],
+  "difficultyLabel": "Saturday Hard"
+}

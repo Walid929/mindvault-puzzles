@@ -1,0 +1,41 @@
+{
+  "id": "sum1000_medium_46",
+  "difficulty": "Medium",
+  "target": 1000,
+  "bank": [
+    168,
+    666,
+    252,
+    586,
+    209,
+    655
+  ],
+  "equations": [
+    {
+      "base": 136,
+      "target": 1000,
+      "solution": [
+        209,
+        655
+      ]
+    },
+    {
+      "base": 166,
+      "target": 1000,
+      "solution": [
+        168,
+        666
+      ]
+    },
+    {
+      "base": 162,
+      "target": 1000,
+      "solution": [
+        252,
+        586
+      ]
+    }
+  ],
+  "title": "Puzzle 46",
+  "gridSize": "3\u00d71000"
+}

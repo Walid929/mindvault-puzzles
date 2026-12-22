@@ -1,0 +1,269 @@
+{
+  "id": "hashi_daily_2026-12-25",
+  "difficulty": "daily",
+  "size": 11,
+  "islands": [
+    {
+      "id": 0,
+      "row": 0,
+      "col": 3,
+      "target": 2
+    },
+    {
+      "id": 1,
+      "row": 0,
+      "col": 6,
+      "target": 2
+    },
+    {
+      "id": 2,
+      "row": 0,
+      "col": 10,
+      "target": 2
+    },
+    {
+      "id": 3,
+      "row": 1,
+      "col": 2,
+      "target": 1
+    },
+    {
+      "id": 4,
+      "row": 1,
+      "col": 5,
+      "target": 1
+    },
+    {
+      "id": 5,
+      "row": 1,
+      "col": 7,
+      "target": 4
+    },
+    {
+      "id": 6,
+      "row": 1,
+      "col": 9,
+      "target": 4
+    },
+    {
+      "id": 7,
+      "row": 2,
+      "col": 3,
+      "target": 2
+    },
+    {
+      "id": 8,
+      "row": 3,
+      "col": 8,
+      "target": 1
+    },
+    {
+      "id": 9,
+      "row": 4,
+      "col": 4,
+      "target": 1
+    },
+    {
+      "id": 10,
+      "row": 4,
+      "col": 7,
+      "target": 3
+    },
+    {
+      "id": 11,
+      "row": 5,
+      "col": 0,
+      "target": 2
+    },
+    {
+      "id": 12,
+      "row": 6,
+      "col": 7,
+      "target": 1
+    },
+    {
+      "id": 13,
+      "row": 7,
+      "col": 0,
+      "target": 4
+    },
+    {
+      "id": 14,
+      "row": 7,
+      "col": 3,
+      "target": 3
+    },
+    {
+      "id": 15,
+      "row": 7,
+      "col": 8,
+      "target": 2
+    },
+    {
+      "id": 16,
+      "row": 8,
+      "col": 2,
+      "target": 2
+    },
+    {
+      "id": 17,
+      "row": 9,
+      "col": 3,
+      "target": 3
+    },
+    {
+      "id": 18,
+      "row": 9,
+      "col": 5,
+      "target": 4
+    },
+    {
+      "id": 19,
+      "row": 9,
+      "col": 9,
+      "target": 4
+    },
+    {
+      "id": 20,
+      "row": 10,
+      "col": 0,
+      "target": 3
+    },
+    {
+      "id": 21,
+      "row": 10,
+      "col": 2,
+      "target": 4
+    },
+    {
+      "id": 22,
+      "row": 10,
+      "col": 7,
+      "target": 4
+    },
+    {
+      "id": 23,
+      "row": 10,
+      "col": 10,
+      "target": 3
+    }
+  ],
+  "solution": [
+    {
+      "from": 0,
+      "to": 1,
+      "count": 1
+    },
+    {
+      "from": 0,
+      "to": 7,
+      "count": 1
+    },
+    {
+      "from": 1,
+      "to": 2,
+      "count": 1
+    },
+    {
+      "from": 2,
+      "to": 23,
+      "count": 1
+    },
+    {
+      "from": 3,
+      "to": 16,
+      "count": 1
+    },
+    {
+      "from": 4,
+      "to": 5,
+      "count": 1
+    },
+    {
+      "from": 5,
+      "to": 6,
+      "count": 2
+    },
+    {
+      "from": 5,
+      "to": 10,
+      "count": 1
+    },
+    {
+      "from": 6,
+      "to": 19,
+      "count": 2
+    },
+    {
+      "from": 7,
+      "to": 14,
+      "count": 1
+    },
+    {
+      "from": 8,
+      "to": 15,
+      "count": 1
+    },
+    {
+      "from": 9,
+      "to": 10,
+      "count": 1
+    },
+    {
+      "from": 10,
+      "to": 12,
+      "count": 1
+    },
+    {
+      "from": 11,
+      "to": 13,
+      "count": 2
+    },
+    {
+      "from": 13,
+      "to": 20,
+      "count": 2
+    },
+    {
+      "from": 14,
+      "to": 15,
+      "count": 1
+    },
+    {
+      "from": 14,
+      "to": 17,
+      "count": 1
+    },
+    {
+      "from": 16,
+      "to": 21,
+      "count": 1
+    },
+    {
+      "from": 17,
+      "to": 18,
+      "count": 2
+    },
+    {
+      "from": 18,
+      "to": 19,
+      "count": 2
+    },
+    {
+      "from": 20,
+      "to": 21,
+      "count": 1
+    },
+    {
+      "from": 21,
+      "to": 22,
+      "count": 2
+    },
+    {
+      "from": 22,
+      "to": 23,
+      "count": 2
+    }
+  ],
+  "difficultyLabel": "Friday Expert"
+}

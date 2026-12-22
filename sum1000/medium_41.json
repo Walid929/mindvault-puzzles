@@ -1,0 +1,41 @@
+{
+  "id": "sum1000_medium_41",
+  "difficulty": "Medium",
+  "target": 1000,
+  "bank": [
+    182,
+    610,
+    214,
+    342,
+    608,
+    769
+  ],
+  "equations": [
+    {
+      "base": 178,
+      "target": 1000,
+      "solution": [
+        214,
+        608
+      ]
+    },
+    {
+      "base": 49,
+      "target": 1000,
+      "solution": [
+        182,
+        769
+      ]
+    },
+    {
+      "base": 48,
+      "target": 1000,
+      "solution": [
+        342,
+        610
+      ]
+    }
+  ],
+  "title": "Puzzle 41",
+  "gridSize": "3\u00d71000"
+}

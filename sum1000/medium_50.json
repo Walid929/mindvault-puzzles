@@ -1,0 +1,41 @@
+{
+  "id": "sum1000_medium_50",
+  "difficulty": "Medium",
+  "target": 1000,
+  "bank": [
+    189,
+    533,
+    642,
+    612,
+    401,
+    215
+  ],
+  "equations": [
+    {
+      "base": 66,
+      "target": 1000,
+      "solution": [
+        401,
+        533
+      ]
+    },
+    {
+      "base": 169,
+      "target": 1000,
+      "solution": [
+        189,
+        642
+      ]
+    },
+    {
+      "base": 173,
+      "target": 1000,
+      "solution": [
+        215,
+        612
+      ]
+    }
+  ],
+  "title": "Puzzle 50",
+  "gridSize": "3\u00d71000"
+}

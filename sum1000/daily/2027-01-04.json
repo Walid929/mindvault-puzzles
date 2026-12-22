@@ -1,0 +1,40 @@
+{
+  "id": "sum1000_daily_2027-01-04",
+  "difficulty": "daily",
+  "target": 500,
+  "bank": [
+    278,
+    205,
+    243,
+    139,
+    304,
+    163
+  ],
+  "equations": [
+    {
+      "base": 57,
+      "target": 500,
+      "solution": [
+        139,
+        304
+      ]
+    },
+    {
+      "base": 52,
+      "target": 500,
+      "solution": [
+        205,
+        243
+      ]
+    },
+    {
+      "base": 59,
+      "target": 500,
+      "solution": [
+        163,
+        278
+      ]
+    }
+  ],
+  "difficultyLabel": "Monday Easy"
+}

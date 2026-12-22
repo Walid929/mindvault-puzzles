@@ -1,0 +1,40 @@
+{
+  "id": "sum1000_daily_2026-12-30",
+  "difficulty": "daily",
+  "target": 1000,
+  "bank": [
+    747,
+    216,
+    801,
+    544,
+    403,
+    183
+  ],
+  "equations": [
+    {
+      "base": 16,
+      "target": 1000,
+      "solution": [
+        183,
+        801
+      ]
+    },
+    {
+      "base": 53,
+      "target": 1000,
+      "solution": [
+        403,
+        544
+      ]
+    },
+    {
+      "base": 37,
+      "target": 1000,
+      "solution": [
+        216,
+        747
+      ]
+    }
+  ],
+  "difficultyLabel": "Wednesday Medium"
+}

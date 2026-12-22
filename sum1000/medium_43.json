@@ -1,0 +1,41 @@
+{
+  "id": "sum1000_medium_43",
+  "difficulty": "Medium",
+  "target": 1000,
+  "bank": [
+    725,
+    317,
+    528,
+    245,
+    341,
+    546
+  ],
+  "equations": [
+    {
+      "base": 30,
+      "target": 1000,
+      "solution": [
+        245,
+        725
+      ]
+    },
+    {
+      "base": 113,
+      "target": 1000,
+      "solution": [
+        341,
+        546
+      ]
+    },
+    {
+      "base": 155,
+      "target": 1000,
+      "solution": [
+        317,
+        528
+      ]
+    }
+  ],
+  "title": "Puzzle 43",
+  "gridSize": "3\u00d71000"
+}

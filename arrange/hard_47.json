@@ -1,0 +1,79 @@
+{
+  "id": "arrange_hard_47",
+  "difficulty": "Hard",
+  "numbers": [
+    29,
+    28,
+    20,
+    8,
+    3
+  ],
+  "rows": [
+    {
+      "target": 92,
+      "operators": [
+        "-",
+        "\u00f7",
+        "\u00d7",
+        "+"
+      ],
+      "solution": [
+        29,
+        20,
+        3,
+        28,
+        8
+      ]
+    },
+    {
+      "target": 200,
+      "operators": [
+        "-",
+        "\u00d7",
+        "+",
+        "\u00f7"
+      ],
+      "solution": [
+        28,
+        8,
+        29,
+        20,
+        3
+      ]
+    },
+    {
+      "target": 216,
+      "operators": [
+        "-",
+        "\u00d7",
+        "\u00f7",
+        "+"
+      ],
+      "solution": [
+        29,
+        8,
+        28,
+        3,
+        20
+      ]
+    },
+    {
+      "target": 420,
+      "operators": [
+        "-",
+        "\u00f7",
+        "+",
+        "\u00d7"
+      ],
+      "solution": [
+        8,
+        29,
+        3,
+        28,
+        20
+      ]
+    }
+  ],
+  "title": "Puzzle 47",
+  "gridSize": "4\u00d75 Nums"
+}

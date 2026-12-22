@@ -1,0 +1,79 @@
+{
+  "id": "arrange_hard_49",
+  "difficulty": "Hard",
+  "numbers": [
+    26,
+    18,
+    12,
+    6,
+    3
+  ],
+  "rows": [
+    {
+      "target": 38,
+      "operators": [
+        "-",
+        "\u00f7",
+        "\u00d7",
+        "+"
+      ],
+      "solution": [
+        18,
+        12,
+        3,
+        6,
+        26
+      ]
+    },
+    {
+      "target": 58,
+      "operators": [
+        "\u00f7",
+        "\u00d7",
+        "-",
+        "+"
+      ],
+      "solution": [
+        6,
+        3,
+        26,
+        12,
+        18
+      ]
+    },
+    {
+      "target": 8,
+      "operators": [
+        "\u00f7",
+        "-",
+        "\u00d7",
+        "+"
+      ],
+      "solution": [
+        12,
+        6,
+        3,
+        18,
+        26
+      ]
+    },
+    {
+      "target": 144,
+      "operators": [
+        "-",
+        "\u00f7",
+        "+",
+        "\u00d7"
+      ],
+      "solution": [
+        12,
+        18,
+        3,
+        26,
+        6
+      ]
+    }
+  ],
+  "title": "Puzzle 49",
+  "gridSize": "4\u00d75 Nums"
+}

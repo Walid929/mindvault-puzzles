@@ -1,0 +1,62 @@
+{
+  "id": "numcross_medium_48",
+  "difficulty": "Medium",
+  "size": 3,
+  "rowTargets": [
+    56,
+    32,
+    57
+  ],
+  "colTargets": [
+    39,
+    52,
+    54
+  ],
+  "givens": [
+    [
+      null,
+      null,
+      null
+    ],
+    [
+      null,
+      null,
+      null
+    ],
+    [
+      null,
+      null,
+      null
+    ]
+  ],
+  "solution": [
+    [
+      10,
+      25,
+      21
+    ],
+    [
+      7,
+      9,
+      16
+    ],
+    [
+      22,
+      18,
+      17
+    ]
+  ],
+  "bank": [
+    10,
+    21,
+    16,
+    17,
+    9,
+    25,
+    18,
+    7,
+    22
+  ],
+  "title": "Puzzle 48",
+  "gridSize": "3\u00d73 Pro"
+}

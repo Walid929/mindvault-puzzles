@@ -1,0 +1,63 @@
+{
+  "id": "arrange_medium_42",
+  "difficulty": "Medium",
+  "numbers": [
+    24,
+    20,
+    11,
+    9,
+    4
+  ],
+  "rows": [
+    {
+      "target": 77,
+      "operators": [
+        "-",
+        "\u00d7",
+        "\u00f7",
+        "+"
+      ],
+      "solution": [
+        20,
+        9,
+        24,
+        4,
+        11
+      ]
+    },
+    {
+      "target": 17,
+      "operators": [
+        "-",
+        "\u00d7",
+        "+",
+        "\u00f7"
+      ],
+      "solution": [
+        11,
+        9,
+        24,
+        20,
+        4
+      ]
+    },
+    {
+      "target": 135,
+      "operators": [
+        "\u00f7",
+        "-",
+        "+",
+        "\u00d7"
+      ],
+      "solution": [
+        24,
+        4,
+        11,
+        20,
+        9
+      ]
+    }
+  ],
+  "title": "Puzzle 42",
+  "gridSize": "3\u00d75 Nums"
+}

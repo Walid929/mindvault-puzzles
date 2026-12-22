@@ -1,0 +1,41 @@
+{
+  "id": "sum1000_easy_46",
+  "difficulty": "Easy",
+  "target": 500,
+  "bank": [
+    226,
+    255,
+    189,
+    201,
+    270,
+    169
+  ],
+  "equations": [
+    {
+      "base": 76,
+      "target": 500,
+      "solution": [
+        169,
+        255
+      ]
+    },
+    {
+      "base": 41,
+      "target": 500,
+      "solution": [
+        189,
+        270
+      ]
+    },
+    {
+      "base": 73,
+      "target": 500,
+      "solution": [
+        201,
+        226
+      ]
+    }
+  ],
+  "title": "Puzzle 46",
+  "gridSize": "3\u00d7500"
+}

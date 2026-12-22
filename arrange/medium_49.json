@@ -1,0 +1,63 @@
+{
+  "id": "arrange_medium_49",
+  "difficulty": "Medium",
+  "numbers": [
+    23,
+    21,
+    15,
+    13,
+    4
+  ],
+  "rows": [
+    {
+      "target": 47,
+      "operators": [
+        "-",
+        "\u00d7",
+        "\u00f7",
+        "+"
+      ],
+      "solution": [
+        23,
+        15,
+        13,
+        4,
+        21
+      ]
+    },
+    {
+      "target": 231,
+      "operators": [
+        "-",
+        "\u00f7",
+        "+",
+        "\u00d7"
+      ],
+      "solution": [
+        15,
+        23,
+        4,
+        13,
+        21
+      ]
+    },
+    {
+      "target": 55,
+      "operators": [
+        "-",
+        "\u00f7",
+        "\u00d7",
+        "+"
+      ],
+      "solution": [
+        23,
+        15,
+        4,
+        21,
+        13
+      ]
+    }
+  ],
+  "title": "Puzzle 49",
+  "gridSize": "3\u00d75 Nums"
+}

@@ -1,0 +1,168 @@
+{
+  "id": "easy_47",
+  "difficulty": "Easy",
+  "rows": 6,
+  "cols": 6,
+  "grid": [
+    [
+      {
+        "type": "block"
+      },
+      {
+        "type": "clue",
+        "down": 2
+      },
+      {
+        "type": "clue",
+        "down": 14
+      },
+      {
+        "type": "clue",
+        "down": 12
+      },
+      {
+        "type": "clue",
+        "down": 8
+      },
+      {
+        "type": "clue",
+        "down": 17
+      }
+    ],
+    [
+      {
+        "type": "clue",
+        "across": 24
+      },
+      {
+        "type": "input",
+        "solution": 2
+      },
+      {
+        "type": "input",
+        "solution": 4
+      },
+      {
+        "type": "input",
+        "solution": 3
+      },
+      {
+        "type": "input",
+        "solution": 8
+      },
+      {
+        "type": "input",
+        "solution": 7
+      }
+    ],
+    [
+      {
+        "type": "block"
+      },
+      {
+        "type": "clue",
+        "across": 11,
+        "down": 12
+      },
+      {
+        "type": "input",
+        "solution": 2
+      },
+      {
+        "type": "input",
+        "solution": 9
+      },
+      {
+        "type": "clue",
+        "across": 2,
+        "down": 16
+      },
+      {
+        "type": "input",
+        "solution": 2
+      }
+    ],
+    [
+      {
+        "type": "clue",
+        "across": 17
+      },
+      {
+        "type": "input",
+        "solution": 9
+      },
+      {
+        "type": "input",
+        "solution": 8
+      },
+      {
+        "type": "clue",
+        "across": 12,
+        "down": 14
+      },
+      {
+        "type": "input",
+        "solution": 4
+      },
+      {
+        "type": "input",
+        "solution": 8
+      }
+    ],
+    [
+      {
+        "type": "clue",
+        "across": 1
+      },
+      {
+        "type": "input",
+        "solution": 1
+      },
+      {
+        "type": "clue",
+        "across": 11,
+        "down": 8
+      },
+      {
+        "type": "input",
+        "solution": 8
+      },
+      {
+        "type": "input",
+        "solution": 3
+      },
+      {
+        "type": "clue",
+        "down": 1
+      }
+    ],
+    [
+      {
+        "type": "clue",
+        "across": 26
+      },
+      {
+        "type": "input",
+        "solution": 2
+      },
+      {
+        "type": "input",
+        "solution": 8
+      },
+      {
+        "type": "input",
+        "solution": 6
+      },
+      {
+        "type": "input",
+        "solution": 9
+      },
+      {
+        "type": "input",
+        "solution": 1
+      }
+    ]
+  ],
+  "title": "Puzzle 47",
+  "gridSize": "6\u00d76"
+}

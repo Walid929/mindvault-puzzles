@@ -1,0 +1,62 @@
+{
+  "id": "numcross_easy_41",
+  "difficulty": "Easy",
+  "size": 3,
+  "rowTargets": [
+    13,
+    25,
+    26
+  ],
+  "colTargets": [
+    18,
+    25,
+    21
+  ],
+  "givens": [
+    [
+      null,
+      null,
+      null
+    ],
+    [
+      null,
+      null,
+      null
+    ],
+    [
+      null,
+      null,
+      null
+    ]
+  ],
+  "solution": [
+    [
+      4,
+      8,
+      1
+    ],
+    [
+      12,
+      6,
+      7
+    ],
+    [
+      2,
+      11,
+      13
+    ]
+  ],
+  "bank": [
+    2,
+    7,
+    4,
+    8,
+    13,
+    1,
+    12,
+    11,
+    6
+  ],
+  "title": "Puzzle 41",
+  "gridSize": "3\u00d73 Grid"
+}

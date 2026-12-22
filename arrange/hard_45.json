@@ -1,0 +1,79 @@
+{
+  "id": "arrange_hard_45",
+  "difficulty": "Hard",
+  "numbers": [
+    15,
+    14,
+    12,
+    10,
+    4
+  ],
+  "rows": [
+    {
+      "target": 155,
+      "operators": [
+        "\u00f7",
+        "+",
+        "\u00d7",
+        "-"
+      ],
+      "solution": [
+        12,
+        4,
+        14,
+        10,
+        15
+      ]
+    },
+    {
+      "target": 40,
+      "operators": [
+        "\u00f7",
+        "+",
+        "-",
+        "\u00d7"
+      ],
+      "solution": [
+        12,
+        4,
+        15,
+        14,
+        10
+      ]
+    },
+    {
+      "target": 105,
+      "operators": [
+        "\u00f7",
+        "-",
+        "+",
+        "\u00d7"
+      ],
+      "solution": [
+        12,
+        4,
+        10,
+        14,
+        15
+      ]
+    },
+    {
+      "target": 13,
+      "operators": [
+        "-",
+        "\u00d7",
+        "+",
+        "\u00f7"
+      ],
+      "solution": [
+        15,
+        12,
+        14,
+        10,
+        4
+      ]
+    }
+  ],
+  "title": "Puzzle 45",
+  "gridSize": "4\u00d75 Nums"
+}

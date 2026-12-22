@@ -1,0 +1,79 @@
+{
+  "id": "arrange_hard_44",
+  "difficulty": "Hard",
+  "numbers": [
+    21,
+    20,
+    18,
+    11,
+    4
+  ],
+  "rows": [
+    {
+      "target": 58,
+      "operators": [
+        "\u00f7",
+        "\u00d7",
+        "+",
+        "-"
+      ],
+      "solution": [
+        20,
+        4,
+        11,
+        21,
+        18
+      ]
+    },
+    {
+      "target": 19,
+      "operators": [
+        "-",
+        "\u00d7",
+        "\u00f7",
+        "+"
+      ],
+      "solution": [
+        11,
+        20,
+        4,
+        18,
+        21
+      ]
+    },
+    {
+      "target": 267,
+      "operators": [
+        "\u00f7",
+        "+",
+        "\u00d7",
+        "-"
+      ],
+      "solution": [
+        20,
+        4,
+        11,
+        18,
+        21
+      ]
+    },
+    {
+      "target": 88,
+      "operators": [
+        "\u00f7",
+        "+",
+        "-",
+        "\u00d7"
+      ],
+      "solution": [
+        20,
+        4,
+        21,
+        18,
+        11
+      ]
+    }
+  ],
+  "title": "Puzzle 44",
+  "gridSize": "4\u00d75 Nums"
+}

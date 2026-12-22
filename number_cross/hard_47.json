@@ -1,0 +1,85 @@
+{
+  "id": "numcross_hard_47",
+  "difficulty": "Hard",
+  "size": 4,
+  "rowTargets": [
+    66,
+    30,
+    50,
+    56
+  ],
+  "colTargets": [
+    46,
+    62,
+    38,
+    56
+  ],
+  "givens": [
+    [
+      null,
+      null,
+      null,
+      14
+    ],
+    [
+      17,
+      2,
+      null,
+      null
+    ],
+    [
+      null,
+      null,
+      null,
+      null
+    ],
+    [
+      5,
+      null,
+      null,
+      null
+    ]
+  ],
+  "solution": [
+    [
+      21,
+      22,
+      9,
+      14
+    ],
+    [
+      17,
+      2,
+      4,
+      7
+    ],
+    [
+      3,
+      15,
+      13,
+      19
+    ],
+    [
+      5,
+      23,
+      12,
+      16
+    ]
+  ],
+  "bank": [
+    4,
+    3,
+    21,
+    22,
+    23,
+    19,
+    12,
+    7,
+    15,
+    13,
+    9,
+    16
+  ],
+  "title": "Puzzle 47",
+  "gridSize": "4\u00d74 Grid"
+}

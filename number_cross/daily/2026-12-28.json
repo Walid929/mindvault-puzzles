@@ -1,0 +1,61 @@
+{
+  "id": "numcross_daily_2026-12-28",
+  "difficulty": "daily",
+  "size": 3,
+  "rowTargets": [
+    17,
+    28,
+    16
+  ],
+  "colTargets": [
+    17,
+    11,
+    33
+  ],
+  "givens": [
+    [
+      null,
+      null,
+      null
+    ],
+    [
+      null,
+      null,
+      null
+    ],
+    [
+      null,
+      null,
+      null
+    ]
+  ],
+  "solution": [
+    [
+      5,
+      3,
+      9
+    ],
+    [
+      10,
+      7,
+      11
+    ],
+    [
+      2,
+      1,
+      13
+    ]
+  ],
+  "bank": [
+    10,
+    5,
+    3,
+    9,
+    1,
+    2,
+    7,
+    13,
+    11
+  ],
+  "difficultyLabel": "Monday Easy"
+}

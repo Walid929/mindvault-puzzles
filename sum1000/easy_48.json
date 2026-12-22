@@ -1,0 +1,41 @@
+{
+  "id": "sum1000_easy_48",
+  "difficulty": "Easy",
+  "target": 500,
+  "bank": [
+    155,
+    328,
+    308,
+    85,
+    153,
+    352
+  ],
+  "equations": [
+    {
+      "base": 63,
+      "target": 500,
+      "solution": [
+        85,
+        352
+      ]
+    },
+    {
+      "base": 19,
+      "target": 500,
+      "solution": [
+        153,
+        328
+      ]
+    },
+    {
+      "base": 37,
+      "target": 500,
+      "solution": [
+        155,
+        308
+      ]
+    }
+  ],
+  "title": "Puzzle 48",
+  "gridSize": "3\u00d7500"
+}

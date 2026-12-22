@@ -1,0 +1,84 @@
+{
+  "id": "numcross_daily_2027-01-02",
+  "difficulty": "daily",
+  "size": 4,
+  "rowTargets": [
+    42,
+    58,
+    49,
+    51
+  ],
+  "colTargets": [
+    58,
+    38,
+    27,
+    77
+  ],
+  "givens": [
+    [
+      null,
+      null,
+      null,
+      15
+    ],
+    [
+      null,
+      null,
+      5,
+      19
+    ],
+    [
+      null,
+      10,
+      null,
+      null
+    ],
+    [
+      null,
+      null,
+      null,
+      null
+    ]
+  ],
+  "solution": [
+    [
+      18,
+      3,
+      6,
+      15
+    ],
+    [
+      20,
+      14,
+      5,
+      19
+    ],
+    [
+      13,
+      10,
+      4,
+      22
+    ],
+    [
+      7,
+      11,
+      12,
+      21
+    ]
+  ],
+  "bank": [
+    4,
+    14,
+    20,
+    11,
+    3,
+    7,
+    12,
+    6,
+    18,
+    13,
+    22,
+    21
+  ],
+  "difficultyLabel": "Saturday Hard"
+}

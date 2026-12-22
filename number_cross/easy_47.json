@@ -1,0 +1,62 @@
+{
+  "id": "numcross_easy_47",
+  "difficulty": "Easy",
+  "size": 3,
+  "rowTargets": [
+    21,
+    12,
+    19
+  ],
+  "colTargets": [
+    8,
+    26,
+    18
+  ],
+  "givens": [
+    [
+      null,
+      null,
+      null
+    ],
+    [
+      null,
+      null,
+      null
+    ],
+    [
+      null,
+      null,
+      null
+    ]
+  ],
+  "solution": [
+    [
+      5,
+      10,
+      6
+    ],
+    [
+      1,
+      7,
+      4
+    ],
+    [
+      2,
+      9,
+      8
+    ]
+  ],
+  "bank": [
+    2,
+    6,
+    1,
+    8,
+    7,
+    10,
+    5,
+    4,
+    9
+  ],
+  "title": "Puzzle 47",
+  "gridSize": "3\u00d73 Grid"
+}

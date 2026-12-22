@@ -1,0 +1,167 @@
+{
+  "id": "easy_41",
+  "difficulty": "Easy",
+  "rows": 6,
+  "cols": 6,
+  "grid": [
+    [
+      {
+        "type": "block"
+      },
+      {
+        "type": "clue",
+        "down": 4
+      },
+      {
+        "type": "clue",
+        "down": 12
+      },
+      {
+        "type": "block"
+      },
+      {
+        "type": "clue",
+        "down": 9
+      },
+      {
+        "type": "clue",
+        "down": 9
+      }
+    ],
+    [
+      {
+        "type": "clue",
+        "across": 12
+      },
+      {
+        "type": "input",
+        "solution": 3
+      },
+      {
+        "type": "input",
+        "solution": 9
+      },
+      {
+        "type": "clue",
+        "across": 16,
+        "down": 19
+      },
+      {
+        "type": "input",
+        "solution": 9
+      },
+      {
+        "type": "input",
+        "solution": 7
+      }
+    ],
+    [
+      {
+        "type": "clue",
+        "across": 11
+      },
+      {
+        "type": "input",
+        "solution": 1
+      },
+      {
+        "type": "input",
+        "solution": 2
+      },
+      {
+        "type": "input",
+        "solution": 8
+      },
+      {
+        "type": "clue",
+        "across": 2,
+        "down": 9
+      },
+      {
+        "type": "input",
+        "solution": 2
+      }
+    ],
+    [
+      {
+        "type": "block"
+      },
+      {
+        "type": "clue",
+        "across": 7,
+        "down": 13
+      },
+      {
+        "type": "input",
+        "solution": 1
+      },
+      {
+        "type": "input",
+        "solution": 4
+      },
+      {
+        "type": "input",
+        "solution": 2
+      },
+      {
+        "type": "clue",
+        "down": 7
+      }
+    ],
+    [
+      {
+        "type": "clue",
+        "across": 5
+      },
+      {
+        "type": "input",
+        "solution": 5
+      },
+      {
+        "type": "clue",
+        "across": 10,
+        "down": 1
+      },
+      {
+        "type": "input",
+        "solution": 7
+      },
+      {
+        "type": "input",
+        "solution": 1
+      },
+      {
+        "type": "input",
+        "solution": 2
+      }
+    ],
+    [
+      {
+        "type": "clue",
+        "across": 9
+      },
+      {
+        "type": "input",
+        "solution": 8
+      },
+      {
+        "type": "input",
+        "solution": 1
+      },
+      {
+        "type": "clue",
+        "across": 11
+      },
+      {
+        "type": "input",
+        "solution": 6
+      },
+      {
+        "type": "input",
+        "solution": 5
+      }
+    ]
+  ],
+  "title": "Puzzle 41",
+  "gridSize": "6\u00d76"
+}

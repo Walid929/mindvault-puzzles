@@ -1,0 +1,78 @@
+{
+  "id": "arrange_daily_2026-12-26",
+  "difficulty": "daily",
+  "numbers": [
+    26,
+    21,
+    14,
+    11,
+    4
+  ],
+  "rows": [
+    {
+      "target": 49,
+      "operators": [
+        "-",
+        "\u00f7",
+        "\u00d7",
+        "+"
+      ],
+      "solution": [
+        26,
+        4,
+        11,
+        14,
+        21
+      ]
+    },
+    {
+      "target": 24,
+      "operators": [
+        "-",
+        "\u00d7",
+        "+",
+        "\u00f7"
+      ],
+      "solution": [
+        21,
+        4,
+        14,
+        26,
+        11
+      ]
+    },
+    {
+      "target": 14,
+      "operators": [
+        "-",
+        "\u00d7",
+        "\u00f7",
+        "+"
+      ],
+      "solution": [
+        26,
+        11,
+        14,
+        21,
+        4
+      ]
+    },
+    {
+      "target": 266,
+      "operators": [
+        "-",
+        "\u00f7",
+        "+",
+        "\u00d7"
+      ],
+      "solution": [
+        4,
+        26,
+        11,
+        21,
+        14
+      ]
+    }
+  ],
+  "difficultyLabel": "Saturday Hard"
+}

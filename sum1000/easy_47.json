@@ -1,0 +1,41 @@
+{
+  "id": "sum1000_easy_47",
+  "difficulty": "Easy",
+  "target": 500,
+  "bank": [
+    123,
+    338,
+    309,
+    218,
+    247,
+    76
+  ],
+  "equations": [
+    {
+      "base": 68,
+      "target": 500,
+      "solution": [
+        123,
+        309
+      ]
+    },
+    {
+      "base": 35,
+      "target": 500,
+      "solution": [
+        218,
+        247
+      ]
+    },
+    {
+      "base": 86,
+      "target": 500,
+      "solution": [
+        76,
+        338
+      ]
+    }
+  ],
+  "title": "Puzzle 47",
+  "gridSize": "3\u00d7500"
+}

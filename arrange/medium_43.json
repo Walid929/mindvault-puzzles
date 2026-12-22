@@ -1,0 +1,63 @@
+{
+  "id": "arrange_medium_43",
+  "difficulty": "Medium",
+  "numbers": [
+    25,
+    20,
+    19,
+    11,
+    2
+  ],
+  "rows": [
+    {
+      "target": 204,
+      "operators": [
+        "\u00f7",
+        "\u00d7",
+        "-",
+        "+"
+      ],
+      "solution": [
+        20,
+        2,
+        19,
+        11,
+        25
+      ]
+    },
+    {
+      "target": 253,
+      "operators": [
+        "-",
+        "\u00f7",
+        "+",
+        "\u00d7"
+      ],
+      "solution": [
+        25,
+        19,
+        2,
+        20,
+        11
+      ]
+    },
+    {
+      "target": 258,
+      "operators": [
+        "\u00f7",
+        "\u00d7",
+        "+",
+        "-"
+      ],
+      "solution": [
+        20,
+        2,
+        25,
+        19,
+        11
+      ]
+    }
+  ],
+  "title": "Puzzle 43",
+  "gridSize": "3\u00d75 Nums"
+}

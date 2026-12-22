@@ -1,0 +1,167 @@
+{
+  "id": "kakuro_daily_2026-12-27",
+  "difficulty": "daily",
+  "rows": 6,
+  "cols": 6,
+  "grid": [
+    [
+      {
+        "type": "block"
+      },
+      {
+        "type": "clue",
+        "down": 5
+      },
+      {
+        "type": "clue",
+        "down": 9
+      },
+      {
+        "type": "clue",
+        "down": 15
+      },
+      {
+        "type": "clue",
+        "down": 8
+      },
+      {
+        "type": "clue",
+        "down": 18
+      }
+    ],
+    [
+      {
+        "type": "clue",
+        "across": 25
+      },
+      {
+        "type": "input",
+        "solution": 5
+      },
+      {
+        "type": "input",
+        "solution": 2
+      },
+      {
+        "type": "input",
+        "solution": 9
+      },
+      {
+        "type": "input",
+        "solution": 8
+      },
+      {
+        "type": "input",
+        "solution": 1
+      }
+    ],
+    [
+      {
+        "type": "block"
+      },
+      {
+        "type": "clue",
+        "across": 7,
+        "down": 20
+      },
+      {
+        "type": "input",
+        "solution": 1
+      },
+      {
+        "type": "input",
+        "solution": 6
+      },
+      {
+        "type": "clue",
+        "across": 8,
+        "down": 11
+      },
+      {
+        "type": "input",
+        "solution": 8
+      }
+    ],
+    [
+      {
+        "type": "clue",
+        "across": 10
+      },
+      {
+        "type": "input",
+        "solution": 4
+      },
+      {
+        "type": "input",
+        "solution": 6
+      },
+      {
+        "type": "clue",
+        "across": 13,
+        "down": 14
+      },
+      {
+        "type": "input",
+        "solution": 4
+      },
+      {
+        "type": "input",
+        "solution": 9
+      }
+    ],
+    [
+      {
+        "type": "clue",
+        "across": 7
+      },
+      {
+        "type": "input",
+        "solution": 7
+      },
+      {
+        "type": "clue",
+        "across": 7,
+        "down": 4
+      },
+      {
+        "type": "input",
+        "solution": 6
+      },
+      {
+        "type": "input",
+        "solution": 1
+      },
+      {
+        "type": "clue",
+        "down": 1
+      }
+    ],
+    [
+      {
+        "type": "clue",
+        "across": 28
+      },
+      {
+        "type": "input",
+        "solution": 9
+      },
+      {
+        "type": "input",
+        "solution": 4
+      },
+      {
+        "type": "input",
+        "solution": 8
+      },
+      {
+        "type": "input",
+        "solution": 6
+      },
+      {
+        "type": "input",
+        "solution": 1
+      }
+    ]
+  ],
+  "difficultyLabel": "Sunday Easy"
+}

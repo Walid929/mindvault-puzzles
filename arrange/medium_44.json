@@ -1,0 +1,63 @@
+{
+  "id": "arrange_medium_44",
+  "difficulty": "Medium",
+  "numbers": [
+    22,
+    11,
+    10,
+    4,
+    2
+  ],
+  "rows": [
+    {
+      "target": 52,
+      "operators": [
+        "-",
+        "\u00d7",
+        "+",
+        "\u00f7"
+      ],
+      "solution": [
+        11,
+        2,
+        22,
+        10,
+        4
+      ]
+    },
+    {
+      "target": 46,
+      "operators": [
+        "\u00f7",
+        "+",
+        "\u00d7",
+        "-"
+      ],
+      "solution": [
+        22,
+        11,
+        10,
+        4,
+        2
+      ]
+    },
+    {
+      "target": 26,
+      "operators": [
+        "-",
+        "\u00f7",
+        "\u00d7",
+        "+"
+      ],
+      "solution": [
+        22,
+        2,
+        10,
+        11,
+        4
+      ]
+    }
+  ],
+  "title": "Puzzle 44",
+  "gridSize": "3\u00d75 Nums"
+}

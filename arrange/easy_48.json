@@ -1,0 +1,56 @@
+{
+  "id": "arrange_easy_48",
+  "difficulty": "Easy",
+  "numbers": [
+    10,
+    7,
+    4,
+    2
+  ],
+  "rows": [
+    {
+      "target": 24,
+      "operators": [
+        "-",
+        "\u00d7",
+        "+"
+      ],
+      "solution": [
+        4,
+        2,
+        7,
+        10
+      ]
+    },
+    {
+      "target": 30,
+      "operators": [
+        "+",
+        "\u00d7",
+        "-"
+      ],
+      "solution": [
+        10,
+        7,
+        2,
+        4
+      ]
+    },
+    {
+      "target": 68,
+      "operators": [
+        "\u00d7",
+        "-",
+        "+"
+      ],
+      "solution": [
+        10,
+        7,
+        4,
+        2
+      ]
+    }
+  ],
+  "title": "Puzzle 48",
+  "gridSize": "3\u00d74 Nums"
+}

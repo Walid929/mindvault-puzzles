@@ -1,0 +1,61 @@
+{
+  "id": "numcross_daily_2026-12-22",
+  "difficulty": "daily",
+  "size": 3,
+  "rowTargets": [
+    54,
+    40,
+    46
+  ],
+  "colTargets": [
+    32,
+    44,
+    64
+  ],
+  "givens": [
+    [
+      null,
+      null,
+      null
+    ],
+    [
+      null,
+      null,
+      null
+    ],
+    [
+      null,
+      null,
+      null
+    ]
+  ],
+  "solution": [
+    [
+      13,
+      16,
+      25
+    ],
+    [
+      7,
+      18,
+      15
+    ],
+    [
+      12,
+      10,
+      24
+    ]
+  ],
+  "bank": [
+    25,
+    10,
+    18,
+    13,
+    12,
+    7,
+    16,
+    15,
+    24
+  ],
+  "difficultyLabel": "Tuesday Medium"
+}

@@ -1,0 +1,41 @@
+{
+  "id": "sum1000_easy_42",
+  "difficulty": "Easy",
+  "target": 500,
+  "bank": [
+    124,
+    263,
+    270,
+    173,
+    178,
+    309
+  ],
+  "equations": [
+    {
+      "base": 67,
+      "target": 500,
+      "solution": [
+        124,
+        309
+      ]
+    },
+    {
+      "base": 64,
+      "target": 500,
+      "solution": [
+        173,
+        263
+      ]
+    },
+    {
+      "base": 52,
+      "target": 500,
+      "solution": [
+        178,
+        270
+      ]
+    }
+  ],
+  "title": "Puzzle 42",
+  "gridSize": "3\u00d7500"
+}

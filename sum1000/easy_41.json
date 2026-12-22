@@ -1,0 +1,41 @@
+{
+  "id": "sum1000_easy_41",
+  "difficulty": "Easy",
+  "target": 500,
+  "bank": [
+    131,
+    328,
+    89,
+    383,
+    120,
+    292
+  ],
+  "equations": [
+    {
+      "base": 41,
+      "target": 500,
+      "solution": [
+        131,
+        328
+      ]
+    },
+    {
+      "base": 28,
+      "target": 500,
+      "solution": [
+        89,
+        383
+      ]
+    },
+    {
+      "base": 88,
+      "target": 500,
+      "solution": [
+        120,
+        292
+      ]
+    }
+  ],
+  "title": "Puzzle 41",
+  "gridSize": "3\u00d7500"
+}

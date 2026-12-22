@@ -1,0 +1,56 @@
+{
+  "id": "arrange_easy_45",
+  "difficulty": "Easy",
+  "numbers": [
+    16,
+    14,
+    12,
+    3
+  ],
+  "rows": [
+    {
+      "target": 59,
+      "operators": [
+        "-",
+        "\u00d7",
+        "+"
+      ],
+      "solution": [
+        16,
+        12,
+        14,
+        3
+      ]
+    },
+    {
+      "target": 203,
+      "operators": [
+        "\u00d7",
+        "+",
+        "-"
+      ],
+      "solution": [
+        16,
+        12,
+        14,
+        3
+      ]
+    },
+    {
+      "target": 42,
+      "operators": [
+        "+",
+        "-",
+        "\u00d7"
+      ],
+      "solution": [
+        16,
+        12,
+        14,
+        3
+      ]
+    }
+  ],
+  "title": "Puzzle 45",
+  "gridSize": "3\u00d74 Nums"
+}

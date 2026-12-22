@@ -1,0 +1,56 @@
+{
+  "id": "arrange_easy_41",
+  "difficulty": "Easy",
+  "numbers": [
+    14,
+    7,
+    3,
+    2
+  ],
+  "rows": [
+    {
+      "target": 109,
+      "operators": [
+        "+",
+        "\u00d7",
+        "-"
+      ],
+      "solution": [
+        2,
+        14,
+        7,
+        3
+      ]
+    },
+    {
+      "target": 79,
+      "operators": [
+        "-",
+        "\u00d7",
+        "+"
+      ],
+      "solution": [
+        14,
+        3,
+        7,
+        2
+      ]
+    },
+    {
+      "target": 32,
+      "operators": [
+        "\u00d7",
+        "-",
+        "+"
+      ],
+      "solution": [
+        14,
+        2,
+        3,
+        7
+      ]
+    }
+  ],
+  "title": "Puzzle 41",
+  "gridSize": "3\u00d74 Nums"
+}

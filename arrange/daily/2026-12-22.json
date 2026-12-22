@@ -1,0 +1,62 @@
+{
+  "id": "arrange_daily_2026-12-22",
+  "difficulty": "daily",
+  "numbers": [
+    19,
+    10,
+    7,
+    5,
+    3
+  ],
+  "rows": [
+    {
+      "target": 56,
+      "operators": [
+        "\u00f7",
+        "+",
+        "\u00d7",
+        "-"
+      ],
+      "solution": [
+        10,
+        5,
+        19,
+        3,
+        7
+      ]
+    },
+    {
+      "target": 126,
+      "operators": [
+        "\u00f7",
+        "-",
+        "+",
+        "\u00d7"
+      ],
+      "solution": [
+        10,
+        5,
+        3,
+        19,
+        7
+      ]
+    },
+    {
+      "target": 42,
+      "operators": [
+        "\u00f7",
+        "+",
+        "-",
+        "\u00d7"
+      ],
+      "solution": [
+        10,
+        5,
+        19,
+        7,
+        3
+      ]
+    }
+  ],
+  "difficultyLabel": "Tuesday Medium"
+}

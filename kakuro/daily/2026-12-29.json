@@ -1,0 +1,286 @@
+{
+  "id": "kakuro_daily_2026-12-29",
+  "difficulty": "daily",
+  "rows": 8,
+  "cols": 8,
+  "grid": [
+    [
+      {
+        "type": "block"
+      },
+      {
+        "type": "clue",
+        "down": 7
+      },
+      {
+        "type": "clue",
+        "down": 7
+      },
+      {
+        "type": "clue",
+        "down": 13
+      },
+      {
+        "type": "clue",
+        "down": 17
+      },
+      {
+        "type": "block"
+      },
+      {
+        "type": "clue",
+        "down": 18
+      },
+      {
+        "type": "clue",
+        "down": 14
+      }
+    ],
+    [
+      {
+        "type": "clue",
+        "across": 30
+      },
+      {
+        "type": "input",
+        "solution": 7
+      },
+      {
+        "type": "input",
+        "solution": 6
+      },
+      {
+        "type": "input",
+        "solution": 8
+      },
+      {
+        "type": "input",
+        "solution": 9
+      },
+      {
+        "type": "clue",
+        "across": 7,
+        "down": 14
+      },
+      {
+        "type": "input",
+        "solution": 2
+      },
+      {
+        "type": "input",
+        "solution": 5
+      }
+    ],
+    [
+      {
+        "type": "block"
+      },
+      {
+        "type": "clue",
+        "across": 32,
+        "down": 7
+      },
+      {
+        "type": "input",
+        "solution": 1
+      },
+      {
+        "type": "input",
+        "solution": 2
+      },
+      {
+        "type": "input",
+        "solution": 8
+      },
+      {
+        "type": "input",
+        "solution": 5
+      },
+      {
+        "type": "input",
+        "solution": 7
+      },
+      {
+        "type": "input",
+        "solution": 9
+      }
+    ],
+    [
+      {
+        "type": "clue",
+        "across": 5
+      },
+      {
+        "type": "input",
+        "solution": 5
+      },
+      {
+        "type": "clue",
+        "across": 3,
+        "down": 18
+      },
+      {
+        "type": "input",
+        "solution": 3
+      },
+      {
+        "type": "clue",
+        "across": 10,
+        "down": 8
+      },
+      {
+        "type": "input",
+        "solution": 9
+      },
+      {
+        "type": "input",
+        "solution": 1
+      },
+      {
+        "type": "clue",
+        "down": 13
+      }
+    ],
+    [
+      {
+        "type": "clue",
+        "across": 10
+      },
+      {
+        "type": "input",
+        "solution": 2
+      },
+      {
+        "type": "input",
+        "solution": 8
+      },
+      {
+        "type": "clue",
+        "across": 8,
+        "down": 11
+      },
+      {
+        "type": "input",
+        "solution": 8
+      },
+      {
+        "type": "clue",
+        "across": 13,
+        "down": 13
+      },
+      {
+        "type": "input",
+        "solution": 8
+      },
+      {
+        "type": "input",
+        "solution": 5
+      }
+    ],
+    [
+      {
+        "type": "block"
+      },
+      {
+        "type": "clue",
+        "across": 4,
+        "down": 13
+      },
+      {
+        "type": "input",
+        "solution": 1
+      },
+      {
+        "type": "input",
+        "solution": 3
+      },
+      {
+        "type": "clue",
+        "across": 1,
+        "down": 5
+      },
+      {
+        "type": "input",
+        "solution": 1
+      },
+      {
+        "type": "clue",
+        "across": 8,
+        "down": 14
+      },
+      {
+        "type": "input",
+        "solution": 8
+      }
+    ],
+    [
+      {
+        "type": "clue",
+        "across": 39
+      },
+      {
+        "type": "input",
+        "solution": 9
+      },
+      {
+        "type": "input",
+        "solution": 7
+      },
+      {
+        "type": "input",
+        "solution": 8
+      },
+      {
+        "type": "input",
+        "solution": 4
+      },
+      {
+        "type": "input",
+        "solution": 5
+      },
+      {
+        "type": "input",
+        "solution": 6
+      },
+      {
+        "type": "clue",
+        "down": 9
+      }
+    ],
+    [
+      {
+        "type": "clue",
+        "across": 6
+      },
+      {
+        "type": "input",
+        "solution": 4
+      },
+      {
+        "type": "input",
+        "solution": 2
+      },
+      {
+        "type": "clue",
+        "across": 25
+      },
+      {
+        "type": "input",
+        "solution": 1
+      },
+      {
+        "type": "input",
+        "solution": 7
+      },
+      {
+        "type": "input",
+        "solution": 8
+      },
+      {
+        "type": "input",
+        "solution": 9
+      }
+    ]
+  ],
+  "difficultyLabel": "Tuesday Medium"
+}

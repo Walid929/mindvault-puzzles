@@ -1,0 +1,50 @@
+{
+  "id": "sum1000_daily_2026-12-25",
+  "difficulty": "daily",
+  "target": 2000,
+  "bank": [
+    1465,
+    483,
+    540,
+    807,
+    893,
+    1380,
+    1008,
+    1108
+  ],
+  "equations": [
+    {
+      "base": 99,
+      "target": 2000,
+      "solution": [
+        893,
+        1008
+      ]
+    },
+    {
+      "base": 85,
+      "target": 2000,
+      "solution": [
+        807,
+        1108
+      ]
+    },
+    {
+      "base": 52,
+      "target": 2000,
+      "solution": [
+        483,
+        1465
+      ]
+    },
+    {
+      "base": 80,
+      "target": 2000,
+      "solution": [
+        540,
+        1380
+      ]
+    }
+  ],
+  "difficultyLabel": "Friday Expert"
+}

@@ -1,0 +1,41 @@
+{
+  "id": "sum1000_medium_45",
+  "difficulty": "Medium",
+  "target": 1000,
+  "bank": [
+    561,
+    327,
+    669,
+    672,
+    220,
+    184
+  ],
+  "equations": [
+    {
+      "base": 108,
+      "target": 1000,
+      "solution": [
+        220,
+        672
+      ]
+    },
+    {
+      "base": 112,
+      "target": 1000,
+      "solution": [
+        327,
+        561
+      ]
+    },
+    {
+      "base": 147,
+      "target": 1000,
+      "solution": [
+        184,
+        669
+      ]
+    }
+  ],
+  "title": "Puzzle 45",
+  "gridSize": "3\u00d71000"
+}

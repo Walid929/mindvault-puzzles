@@ -1,0 +1,85 @@
+{
+  "id": "numcross_hard_43",
+  "difficulty": "Hard",
+  "size": 4,
+  "rowTargets": [
+    57,
+    32,
+    38,
+    86
+  ],
+  "colTargets": [
+    58,
+    47,
+    48,
+    60
+  ],
+  "givens": [
+    [
+      null,
+      null,
+      null,
+      20
+    ],
+    [
+      null,
+      11,
+      5,
+      null
+    ],
+    [
+      null,
+      null,
+      null,
+      null
+    ],
+    [
+      null,
+      null,
+      null,
+      19
+    ]
+  ],
+  "solution": [
+    [
+      14,
+      6,
+      17,
+      20
+    ],
+    [
+      13,
+      11,
+      5,
+      3
+    ],
+    [
+      10,
+      8,
+      2,
+      18
+    ],
+    [
+      21,
+      22,
+      24,
+      19
+    ]
+  ],
+  "bank": [
+    2,
+    18,
+    17,
+    22,
+    21,
+    3,
+    14,
+    13,
+    6,
+    8,
+    10,
+    24
+  ],
+  "title": "Puzzle 43",
+  "gridSize": "4\u00d74 Grid"
+}

@@ -1,0 +1,62 @@
+{
+  "id": "numcross_easy_44",
+  "difficulty": "Easy",
+  "size": 3,
+  "rowTargets": [
+    18,
+    31,
+    17
+  ],
+  "colTargets": [
+    32,
+    20,
+    14
+  ],
+  "givens": [
+    [
+      null,
+      null,
+      null
+    ],
+    [
+      null,
+      null,
+      null
+    ],
+    [
+      null,
+      null,
+      null
+    ]
+  ],
+  "solution": [
+    [
+      13,
+      3,
+      2
+    ],
+    [
+      12,
+      11,
+      8
+    ],
+    [
+      7,
+      6,
+      4
+    ]
+  ],
+  "bank": [
+    6,
+    13,
+    7,
+    2,
+    4,
+    12,
+    11,
+    3,
+    8
+  ],
+  "title": "Puzzle 44",
+  "gridSize": "3\u00d73 Grid"
+}

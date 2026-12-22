@@ -1,0 +1,85 @@
+{
+  "id": "numcross_hard_42",
+  "difficulty": "Hard",
+  "size": 4,
+  "rowTargets": [
+    41,
+    48,
+    58,
+    52
+  ],
+  "colTargets": [
+    51,
+    68,
+    28,
+    52
+  ],
+  "givens": [
+    [
+      null,
+      null,
+      null,
+      null
+    ],
+    [
+      null,
+      7,
+      3,
+      null
+    ],
+    [
+      null,
+      null,
+      null,
+      17
+    ],
+    [
+      null,
+      null,
+      18,
+      null
+    ]
+  ],
+  "solution": [
+    [
+      8,
+      22,
+      2,
+      9
+    ],
+    [
+      24,
+      7,
+      3,
+      14
+    ],
+    [
+      13,
+      23,
+      5,
+      17
+    ],
+    [
+      6,
+      16,
+      18,
+      12
+    ]
+  ],
+  "bank": [
+    13,
+    16,
+    24,
+    9,
+    22,
+    6,
+    12,
+    8,
+    14,
+    23,
+    2,
+    5
+  ],
+  "title": "Puzzle 42",
+  "gridSize": "4\u00d74 Grid"
+}

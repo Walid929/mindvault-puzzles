@@ -1,0 +1,84 @@
+{
+  "id": "numcross_daily_2026-12-31",
+  "difficulty": "daily",
+  "size": 4,
+  "rowTargets": [
+    48,
+    53,
+    43,
+    53
+  ],
+  "colTargets": [
+    72,
+    46,
+    33,
+    46
+  ],
+  "givens": [
+    [
+      null,
+      null,
+      null,
+      null
+    ],
+    [
+      null,
+      null,
+      11,
+      null
+    ],
+    [
+      null,
+      null,
+      null,
+      16
+    ],
+    [
+      null,
+      6,
+      null,
+      13
+    ]
+  ],
+  "solution": [
+    [
+      7,
+      18,
+      8,
+      15
+    ],
+    [
+      21,
+      19,
+      11,
+      2
+    ],
+    [
+      20,
+      3,
+      4,
+      16
+    ],
+    [
+      24,
+      6,
+      10,
+      13
+    ]
+  ],
+  "bank": [
+    15,
+    18,
+    4,
+    21,
+    24,
+    20,
+    7,
+    3,
+    2,
+    10,
+    19,
+    8
+  ],
+  "difficultyLabel": "Thursday Hard"
+}

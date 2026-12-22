@@ -1,0 +1,182 @@
+{
+  "id": "hashi_medium_45",
+  "difficulty": "Medium",
+  "size": 9,
+  "islands": [
+    {
+      "id": 0,
+      "row": 0,
+      "col": 8,
+      "target": 2
+    },
+    {
+      "id": 1,
+      "row": 1,
+      "col": 0,
+      "target": 4
+    },
+    {
+      "id": 2,
+      "row": 1,
+      "col": 5,
+      "target": 4
+    },
+    {
+      "id": 3,
+      "row": 2,
+      "col": 6,
+      "target": 2
+    },
+    {
+      "id": 4,
+      "row": 2,
+      "col": 8,
+      "target": 5
+    },
+    {
+      "id": 5,
+      "row": 3,
+      "col": 1,
+      "target": 4
+    },
+    {
+      "id": 6,
+      "row": 3,
+      "col": 5,
+      "target": 4
+    },
+    {
+      "id": 7,
+      "row": 5,
+      "col": 1,
+      "target": 6
+    },
+    {
+      "id": 8,
+      "row": 5,
+      "col": 4,
+      "target": 4
+    },
+    {
+      "id": 9,
+      "row": 7,
+      "col": 0,
+      "target": 2
+    },
+    {
+      "id": 10,
+      "row": 7,
+      "col": 2,
+      "target": 2
+    },
+    {
+      "id": 11,
+      "row": 7,
+      "col": 4,
+      "target": 6
+    },
+    {
+      "id": 12,
+      "row": 7,
+      "col": 7,
+      "target": 2
+    },
+    {
+      "id": 13,
+      "row": 8,
+      "col": 1,
+      "target": 4
+    },
+    {
+      "id": 14,
+      "row": 8,
+      "col": 3,
+      "target": 3
+    },
+    {
+      "id": 15,
+      "row": 8,
+      "col": 8,
+      "target": 2
+    }
+  ],
+  "solution": [
+    {
+      "from": 0,
+      "to": 4,
+      "count": 2
+    },
+    {
+      "from": 1,
+      "to": 2,
+      "count": 2
+    },
+    {
+      "from": 1,
+      "to": 9,
+      "count": 2
+    },
+    {
+      "from": 2,
+      "to": 6,
+      "count": 2
+    },
+    {
+      "from": 3,
+      "to": 4,
+      "count": 2
+    },
+    {
+      "from": 4,
+      "to": 15,
+      "count": 1
+    },
+    {
+      "from": 5,
+      "to": 6,
+      "count": 2
+    },
+    {
+      "from": 5,
+      "to": 7,
+      "count": 2
+    },
+    {
+      "from": 7,
+      "to": 8,
+      "count": 2
+    },
+    {
+      "from": 7,
+      "to": 13,
+      "count": 2
+    },
+    {
+      "from": 8,
+      "to": 11,
+      "count": 2
+    },
+    {
+      "from": 10,
+      "to": 11,
+      "count": 2
+    },
+    {
+      "from": 11,
+      "to": 12,
+      "count": 2
+    },
+    {
+      "from": 13,
+      "to": 14,
+      "count": 2
+    },
+    {
+      "from": 14,
+      "to": 15,
+      "count": 1
+    }
+  ],
+  "title": "Puzzle 45",
+  "gridSize": "9\u00d79"
+}

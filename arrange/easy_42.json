@@ -1,0 +1,56 @@
+{
+  "id": "arrange_easy_42",
+  "difficulty": "Easy",
+  "numbers": [
+    13,
+    11,
+    8,
+    2
+  ],
+  "rows": [
+    {
+      "target": 97,
+      "operators": [
+        "+",
+        "\u00d7",
+        "-"
+      ],
+      "solution": [
+        2,
+        8,
+        11,
+        13
+      ]
+    },
+    {
+      "target": 85,
+      "operators": [
+        "-",
+        "\u00d7",
+        "+"
+      ],
+      "solution": [
+        11,
+        2,
+        8,
+        13
+      ]
+    },
+    {
+      "target": 12,
+      "operators": [
+        "+",
+        "-",
+        "\u00d7"
+      ],
+      "solution": [
+        8,
+        11,
+        13,
+        2
+      ]
+    }
+  ],
+  "title": "Puzzle 42",
+  "gridSize": "3\u00d74 Nums"
+}

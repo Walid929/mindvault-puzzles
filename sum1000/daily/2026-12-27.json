@@ -1,0 +1,40 @@
+{
+  "id": "sum1000_daily_2026-12-27",
+  "difficulty": "daily",
+  "target": 500,
+  "bank": [
+    268,
+    205,
+    196,
+    274,
+    140,
+    261
+  ],
+  "equations": [
+    {
+      "base": 92,
+      "target": 500,
+      "solution": [
+        140,
+        268
+      ]
+    },
+    {
+      "base": 43,
+      "target": 500,
+      "solution": [
+        196,
+        261
+      ]
+    },
+    {
+      "base": 21,
+      "target": 500,
+      "solution": [
+        205,
+        274
+      ]
+    }
+  ],
+  "difficultyLabel": "Sunday Easy"
+}

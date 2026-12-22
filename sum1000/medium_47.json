@@ -1,0 +1,41 @@
+{
+  "id": "sum1000_medium_47",
+  "difficulty": "Medium",
+  "target": 1000,
+  "bank": [
+    217,
+    231,
+    651,
+    614,
+    327,
+    573
+  ],
+  "equations": [
+    {
+      "base": 132,
+      "target": 1000,
+      "solution": [
+        217,
+        651
+      ]
+    },
+    {
+      "base": 155,
+      "target": 1000,
+      "solution": [
+        231,
+        614
+      ]
+    },
+    {
+      "base": 100,
+      "target": 1000,
+      "solution": [
+        327,
+        573
+      ]
+    }
+  ],
+  "title": "Puzzle 47",
+  "gridSize": "3\u00d71000"
+}

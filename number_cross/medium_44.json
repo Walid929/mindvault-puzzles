@@ -1,0 +1,62 @@
+{
+  "id": "numcross_medium_44",
+  "difficulty": "Medium",
+  "size": 3,
+  "rowTargets": [
+    42,
+    54,
+    25
+  ],
+  "colTargets": [
+    48,
+    46,
+    27
+  ],
+  "givens": [
+    [
+      null,
+      null,
+      null
+    ],
+    [
+      null,
+      null,
+      null
+    ],
+    [
+      null,
+      null,
+      null
+    ]
+  ],
+  "solution": [
+    [
+      19,
+      15,
+      8
+    ],
+    [
+      20,
+      21,
+      13
+    ],
+    [
+      9,
+      10,
+      6
+    ]
+  ],
+  "bank": [
+    20,
+    6,
+    10,
+    21,
+    8,
+    15,
+    19,
+    13,
+    9
+  ],
+  "title": "Puzzle 44",
+  "gridSize": "3\u00d73 Pro"
+}

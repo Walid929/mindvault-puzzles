@@ -1,0 +1,166 @@
+{
+  "id": "kakuro_daily_2027-01-04",
+  "difficulty": "daily",
+  "rows": 6,
+  "cols": 6,
+  "grid": [
+    [
+      {
+        "type": "block"
+      },
+      {
+        "type": "clue",
+        "down": 12
+      },
+      {
+        "type": "clue",
+        "down": 5
+      },
+      {
+        "type": "block"
+      },
+      {
+        "type": "clue",
+        "down": 19
+      },
+      {
+        "type": "clue",
+        "down": 6
+      }
+    ],
+    [
+      {
+        "type": "clue",
+        "across": 13
+      },
+      {
+        "type": "input",
+        "solution": 8
+      },
+      {
+        "type": "input",
+        "solution": 5
+      },
+      {
+        "type": "clue",
+        "across": 7,
+        "down": 23
+      },
+      {
+        "type": "input",
+        "solution": 6
+      },
+      {
+        "type": "input",
+        "solution": 1
+      }
+    ],
+    [
+      {
+        "type": "clue",
+        "across": 4
+      },
+      {
+        "type": "input",
+        "solution": 4
+      },
+      {
+        "type": "clue",
+        "across": 20,
+        "down": 12
+      },
+      {
+        "type": "input",
+        "solution": 6
+      },
+      {
+        "type": "input",
+        "solution": 9
+      },
+      {
+        "type": "input",
+        "solution": 5
+      }
+    ],
+    [
+      {
+        "type": "block"
+      },
+      {
+        "type": "clue",
+        "across": 21,
+        "down": 3
+      },
+      {
+        "type": "input",
+        "solution": 8
+      },
+      {
+        "type": "input",
+        "solution": 9
+      },
+      {
+        "type": "input",
+        "solution": 4
+      },
+      {
+        "type": "clue",
+        "down": 10
+      }
+    ],
+    [
+      {
+        "type": "clue",
+        "across": 11
+      },
+      {
+        "type": "input",
+        "solution": 2
+      },
+      {
+        "type": "input",
+        "solution": 1
+      },
+      {
+        "type": "input",
+        "solution": 8
+      },
+      {
+        "type": "clue",
+        "across": 2,
+        "down": 1
+      },
+      {
+        "type": "input",
+        "solution": 2
+      }
+    ],
+    [
+      {
+        "type": "clue",
+        "across": 4
+      },
+      {
+        "type": "input",
+        "solution": 1
+      },
+      {
+        "type": "input",
+        "solution": 3
+      },
+      {
+        "type": "clue",
+        "across": 9
+      },
+      {
+        "type": "input",
+        "solution": 1
+      },
+      {
+        "type": "input",
+        "solution": 8
+      }
+    ]
+  ],
+  "difficultyLabel": "Monday Easy"
+}

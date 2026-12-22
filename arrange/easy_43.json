@@ -1,0 +1,56 @@
+{
+  "id": "arrange_easy_43",
+  "difficulty": "Easy",
+  "numbers": [
+    16,
+    13,
+    4,
+    3
+  ],
+  "rows": [
+    {
+      "target": 15,
+      "operators": [
+        "\u00d7",
+        "-",
+        "+"
+      ],
+      "solution": [
+        4,
+        3,
+        13,
+        16
+      ]
+    },
+    {
+      "target": 224,
+      "operators": [
+        "+",
+        "-",
+        "\u00d7"
+      ],
+      "solution": [
+        13,
+        4,
+        3,
+        16
+      ]
+    },
+    {
+      "target": 75,
+      "operators": [
+        "+",
+        "\u00d7",
+        "-"
+      ],
+      "solution": [
+        4,
+        3,
+        13,
+        16
+      ]
+    }
+  ],
+  "title": "Puzzle 43",
+  "gridSize": "3\u00d74 Nums"
+}

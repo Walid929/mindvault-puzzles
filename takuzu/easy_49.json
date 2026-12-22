@@ -1,0 +1,107 @@
+{
+  "id": "takuzu_easy_49",
+  "difficulty": "Easy",
+  "size": 6,
+  "solution": [
+    [
+      1,
+      0,
+      0,
+      1,
+      0,
+      1
+    ],
+    [
+      0,
+      1,
+      1,
+      0,
+      0,
+      1
+    ],
+    [
+      0,
+      1,
+      0,
+      1,
+      1,
+      0
+    ],
+    [
+      1,
+      0,
+      1,
+      1,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      1,
+      0,
+      1,
+      1
+    ],
+    [
+      1,
+      1,
+      0,
+      0,
+      1,
+      0
+    ]
+  ],
+  "puzzle": [
+    [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    [
+      null,
+      1,
+      1,
+      null,
+      null,
+      null
+    ],
+    [
+      null,
+      null,
+      null,
+      1,
+      null,
+      0
+    ],
+    [
+      1,
+      null,
+      1,
+      null,
+      null,
+      0
+    ],
+    [
+      null,
+      null,
+      1,
+      0,
+      1,
+      null
+    ],
+    [
+      null,
+      1,
+      null,
+      0,
+      null,
+      0
+    ]
+  ],
+  "title": "Puzzle 49",
+  "gridSize": "6\u00d76"
+}

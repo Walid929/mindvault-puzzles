@@ -1,0 +1,62 @@
+{
+  "id": "numcross_easy_49",
+  "difficulty": "Easy",
+  "size": 3,
+  "rowTargets": [
+    8,
+    22,
+    31
+  ],
+  "colTargets": [
+    24,
+    23,
+    14
+  ],
+  "givens": [
+    [
+      null,
+      null,
+      null
+    ],
+    [
+      null,
+      null,
+      null
+    ],
+    [
+      null,
+      null,
+      null
+    ]
+  ],
+  "solution": [
+    [
+      1,
+      5,
+      2
+    ],
+    [
+      11,
+      8,
+      3
+    ],
+    [
+      12,
+      10,
+      9
+    ]
+  ],
+  "bank": [
+    3,
+    5,
+    11,
+    8,
+    10,
+    2,
+    1,
+    12,
+    9
+  ],
+  "title": "Puzzle 49",
+  "gridSize": "3\u00d73 Grid"
+}

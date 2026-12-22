@@ -1,0 +1,62 @@
+{
+  "id": "numcross_medium_49",
+  "difficulty": "Medium",
+  "size": 3,
+  "rowTargets": [
+    35,
+    38,
+    57
+  ],
+  "colTargets": [
+    26,
+    59,
+    45
+  ],
+  "givens": [
+    [
+      null,
+      null,
+      null
+    ],
+    [
+      null,
+      null,
+      null
+    ],
+    [
+      null,
+      null,
+      null
+    ]
+  ],
+  "solution": [
+    [
+      6,
+      15,
+      14
+    ],
+    [
+      8,
+      19,
+      11
+    ],
+    [
+      12,
+      25,
+      20
+    ]
+  ],
+  "bank": [
+    12,
+    20,
+    8,
+    6,
+    15,
+    25,
+    19,
+    11,
+    14
+  ],
+  "title": "Puzzle 49",
+  "gridSize": "3\u00d73 Pro"
+}

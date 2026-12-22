@@ -1,0 +1,62 @@
+{
+  "id": "numcross_medium_45",
+  "difficulty": "Medium",
+  "size": 3,
+  "rowTargets": [
+    52,
+    48,
+    46
+  ],
+  "colTargets": [
+    41,
+    47,
+    58
+  ],
+  "givens": [
+    [
+      null,
+      null,
+      null
+    ],
+    [
+      null,
+      null,
+      null
+    ],
+    [
+      null,
+      null,
+      null
+    ]
+  ],
+  "solution": [
+    [
+      10,
+      18,
+      24
+    ],
+    [
+      17,
+      22,
+      9
+    ],
+    [
+      14,
+      7,
+      25
+    ]
+  ],
+  "bank": [
+    24,
+    22,
+    14,
+    9,
+    17,
+    10,
+    7,
+    25,
+    18
+  ],
+  "title": "Puzzle 45",
+  "gridSize": "3\u00d73 Pro"
+}

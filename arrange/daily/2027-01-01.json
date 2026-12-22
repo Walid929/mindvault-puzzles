@@ -1,0 +1,78 @@
+{
+  "id": "arrange_daily_2027-01-01",
+  "difficulty": "daily",
+  "numbers": [
+    29,
+    26,
+    17,
+    12,
+    3
+  ],
+  "rows": [
+    {
+      "target": 65,
+      "operators": [
+        "\u00f7",
+        "\u00d7",
+        "-",
+        "+"
+      ],
+      "solution": [
+        12,
+        3,
+        17,
+        29,
+        26
+      ]
+    },
+    {
+      "target": 481,
+      "operators": [
+        "\u00f7",
+        "+",
+        "\u00d7",
+        "-"
+      ],
+      "solution": [
+        12,
+        3,
+        26,
+        17,
+        29
+      ]
+    },
+    {
+      "target": 116,
+      "operators": [
+        "-",
+        "\u00d7",
+        "\u00f7",
+        "+"
+      ],
+      "solution": [
+        29,
+        17,
+        26,
+        3,
+        12
+      ]
+    },
+    {
+      "target": 36,
+      "operators": [
+        "-",
+        "\u00d7",
+        "+",
+        "\u00f7"
+      ],
+      "solution": [
+        17,
+        3,
+        29,
+        26,
+        12
+      ]
+    }
+  ],
+  "difficultyLabel": "Friday Expert"
+}

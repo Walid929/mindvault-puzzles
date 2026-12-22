@@ -1,0 +1,62 @@
+{
+  "id": "numcross_easy_48",
+  "difficulty": "Easy",
+  "size": 3,
+  "rowTargets": [
+    28,
+    15,
+    22
+  ],
+  "colTargets": [
+    30,
+    25,
+    10
+  ],
+  "givens": [
+    [
+      null,
+      null,
+      null
+    ],
+    [
+      null,
+      null,
+      null
+    ],
+    [
+      null,
+      null,
+      null
+    ]
+  ],
+  "solution": [
+    [
+      11,
+      13,
+      4
+    ],
+    [
+      12,
+      2,
+      1
+    ],
+    [
+      7,
+      10,
+      5
+    ]
+  ],
+  "bank": [
+    2,
+    10,
+    7,
+    5,
+    12,
+    13,
+    1,
+    11,
+    4
+  ],
+  "title": "Puzzle 48",
+  "gridSize": "3\u00d73 Grid"
+}

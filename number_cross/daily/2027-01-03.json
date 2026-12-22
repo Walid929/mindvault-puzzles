@@ -1,0 +1,61 @@
+{
+  "id": "numcross_daily_2027-01-03",
+  "difficulty": "daily",
+  "size": 3,
+  "rowTargets": [
+    36,
+    18,
+    14
+  ],
+  "colTargets": [
+    28,
+    24,
+    16
+  ],
+  "givens": [
+    [
+      null,
+      null,
+      null
+    ],
+    [
+      null,
+      null,
+      null
+    ],
+    [
+      null,
+      null,
+      null
+    ]
+  ],
+  "solution": [
+    [
+      12,
+      13,
+      11
+    ],
+    [
+      6,
+      8,
+      4
+    ],
+    [
+      10,
+      3,
+      1
+    ]
+  ],
+  "bank": [
+    12,
+    8,
+    13,
+    10,
+    1,
+    11,
+    4,
+    6,
+    3
+  ],
+  "difficultyLabel": "Sunday Easy"
+}

@@ -1,0 +1,78 @@
+{
+  "id": "arrange_daily_2026-12-25",
+  "difficulty": "daily",
+  "numbers": [
+    30,
+    19,
+    16,
+    7,
+    2
+  ],
+  "rows": [
+    {
+      "target": 154,
+      "operators": [
+        "-",
+        "\u00d7",
+        "\u00f7",
+        "+"
+      ],
+      "solution": [
+        16,
+        7,
+        30,
+        2,
+        19
+      ]
+    },
+    {
+      "target": 111,
+      "operators": [
+        "-",
+        "\u00d7",
+        "+",
+        "\u00f7"
+      ],
+      "solution": [
+        19,
+        7,
+        16,
+        30,
+        2
+      ]
+    },
+    {
+      "target": 102,
+      "operators": [
+        "\u00f7",
+        "\u00d7",
+        "+",
+        "-"
+      ],
+      "solution": [
+        30,
+        2,
+        7,
+        16,
+        19
+      ]
+    },
+    {
+      "target": 126,
+      "operators": [
+        "\u00f7",
+        "-",
+        "+",
+        "\u00d7"
+      ],
+      "solution": [
+        30,
+        2,
+        16,
+        19,
+        7
+      ]
+    }
+  ],
+  "difficultyLabel": "Friday Expert"
+}

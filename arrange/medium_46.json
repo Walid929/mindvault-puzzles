@@ -1,0 +1,63 @@
+{
+  "id": "arrange_medium_46",
+  "difficulty": "Medium",
+  "numbers": [
+    24,
+    19,
+    12,
+    9,
+    4
+  ],
+  "rows": [
+    {
+      "target": 63,
+      "operators": [
+        "-",
+        "\u00d7",
+        "+",
+        "\u00f7"
+      ],
+      "solution": [
+        19,
+        9,
+        24,
+        12,
+        4
+      ]
+    },
+    {
+      "target": 46,
+      "operators": [
+        "-",
+        "\u00f7",
+        "\u00d7",
+        "+"
+      ],
+      "solution": [
+        24,
+        12,
+        4,
+        9,
+        19
+      ]
+    },
+    {
+      "target": 198,
+      "operators": [
+        "-",
+        "\u00f7",
+        "+",
+        "\u00d7"
+      ],
+      "solution": [
+        24,
+        12,
+        4,
+        19,
+        9
+      ]
+    }
+  ],
+  "title": "Puzzle 46",
+  "gridSize": "3\u00d75 Nums"
+}

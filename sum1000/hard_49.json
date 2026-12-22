@@ -1,0 +1,51 @@
+{
+  "id": "sum1000_hard_49",
+  "difficulty": "Hard",
+  "target": 1000,
+  "bank": [
+    596,
+    193,
+    530,
+    177,
+    618,
+    734,
+    289,
+    258
+  ],
+  "equations": [
+    {
+      "base": 146,
+      "target": 1000,
+      "solution": [
+        258,
+        596
+      ]
+    },
+    {
+      "base": 189,
+      "target": 1000,
+      "solution": [
+        193,
+        618
+      ]
+    },
+    {
+      "base": 89,
+      "target": 1000,
+      "solution": [
+        177,
+        734
+      ]
+    },
+    {
+      "base": 181,
+      "target": 1000,
+      "solution": [
+        289,
+        530
+      ]
+    }
+  ],
+  "title": "Puzzle 49",
+  "gridSize": "4\u00d71000"
+}

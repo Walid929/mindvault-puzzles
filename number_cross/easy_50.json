@@ -1,0 +1,62 @@
+{
+  "id": "numcross_easy_50",
+  "difficulty": "Easy",
+  "size": 3,
+  "rowTargets": [
+    25,
+    20,
+    15
+  ],
+  "colTargets": [
+    22,
+    8,
+    30
+  ],
+  "givens": [
+    [
+      null,
+      null,
+      null
+    ],
+    [
+      null,
+      null,
+      null
+    ],
+    [
+      null,
+      null,
+      null
+    ]
+  ],
+  "solution": [
+    [
+      8,
+      4,
+      13
+    ],
+    [
+      9,
+      1,
+      10
+    ],
+    [
+      5,
+      3,
+      7
+    ]
+  ],
+  "bank": [
+    3,
+    8,
+    7,
+    9,
+    10,
+    5,
+    4,
+    1,
+    13
+  ],
+  "title": "Puzzle 50",
+  "gridSize": "3\u00d73 Grid"
+}

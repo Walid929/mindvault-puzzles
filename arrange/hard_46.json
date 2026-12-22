@@ -1,0 +1,79 @@
+{
+  "id": "arrange_hard_46",
+  "difficulty": "Hard",
+  "numbers": [
+    32,
+    25,
+    11,
+    5,
+    3
+  ],
+  "rows": [
+    {
+      "target": 69,
+      "operators": [
+        "-",
+        "\u00d7",
+        "\u00f7",
+        "+"
+      ],
+      "solution": [
+        25,
+        3,
+        32,
+        11,
+        5
+      ]
+    },
+    {
+      "target": 42,
+      "operators": [
+        "-",
+        "\u00f7",
+        "\u00d7",
+        "+"
+      ],
+      "solution": [
+        25,
+        3,
+        11,
+        5,
+        32
+      ]
+    },
+    {
+      "target": 160,
+      "operators": [
+        "-",
+        "\u00f7",
+        "+",
+        "\u00d7"
+      ],
+      "solution": [
+        32,
+        11,
+        3,
+        25,
+        5
+      ]
+    },
+    {
+      "target": 168,
+      "operators": [
+        "\u00f7",
+        "\u00d7",
+        "+",
+        "-"
+      ],
+      "solution": [
+        25,
+        5,
+        32,
+        11,
+        3
+      ]
+    }
+  ],
+  "title": "Puzzle 46",
+  "gridSize": "4\u00d75 Nums"
+}

@@ -1,0 +1,41 @@
+{
+  "id": "sum1000_medium_49",
+  "difficulty": "Medium",
+  "target": 1000,
+  "bank": [
+    783,
+    637,
+    404,
+    184,
+    327,
+    502
+  ],
+  "equations": [
+    {
+      "base": 33,
+      "target": 1000,
+      "solution": [
+        184,
+        783
+      ]
+    },
+    {
+      "base": 94,
+      "target": 1000,
+      "solution": [
+        404,
+        502
+      ]
+    },
+    {
+      "base": 36,
+      "target": 1000,
+      "solution": [
+        327,
+        637
+      ]
+    }
+  ],
+  "title": "Puzzle 49",
+  "gridSize": "3\u00d71000"
+}

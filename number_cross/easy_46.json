@@ -1,0 +1,62 @@
+{
+  "id": "numcross_easy_46",
+  "difficulty": "Easy",
+  "size": 3,
+  "rowTargets": [
+    21,
+    11,
+    31
+  ],
+  "colTargets": [
+    27,
+    16,
+    20
+  ],
+  "givens": [
+    [
+      null,
+      null,
+      null
+    ],
+    [
+      null,
+      null,
+      null
+    ],
+    [
+      null,
+      null,
+      null
+    ]
+  ],
+  "solution": [
+    [
+      13,
+      1,
+      7
+    ],
+    [
+      2,
+      5,
+      4
+    ],
+    [
+      12,
+      10,
+      9
+    ]
+  ],
+  "bank": [
+    12,
+    5,
+    2,
+    4,
+    13,
+    7,
+    9,
+    10,
+    1
+  ],
+  "title": "Puzzle 46",
+  "gridSize": "3\u00d73 Grid"
+}

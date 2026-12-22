@@ -1,0 +1,41 @@
+{
+  "id": "sum1000_medium_48",
+  "difficulty": "Medium",
+  "target": 1000,
+  "bank": [
+    627,
+    301,
+    164,
+    658,
+    307,
+    652
+  ],
+  "equations": [
+    {
+      "base": 178,
+      "target": 1000,
+      "solution": [
+        164,
+        658
+      ]
+    },
+    {
+      "base": 66,
+      "target": 1000,
+      "solution": [
+        307,
+        627
+      ]
+    },
+    {
+      "base": 47,
+      "target": 1000,
+      "solution": [
+        301,
+        652
+      ]
+    }
+  ],
+  "title": "Puzzle 48",
+  "gridSize": "3\u00d71000"
+}

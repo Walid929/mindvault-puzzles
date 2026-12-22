@@ -1,0 +1,50 @@
+{
+  "id": "sum1000_daily_2026-12-31",
+  "difficulty": "daily",
+  "target": 1000,
+  "bank": [
+    534,
+    717,
+    250,
+    640,
+    253,
+    343,
+    769,
+    197
+  ],
+  "equations": [
+    {
+      "base": 110,
+      "target": 1000,
+      "solution": [
+        250,
+        640
+      ]
+    },
+    {
+      "base": 123,
+      "target": 1000,
+      "solution": [
+        343,
+        534
+      ]
+    },
+    {
+      "base": 30,
+      "target": 1000,
+      "solution": [
+        253,
+        717
+      ]
+    },
+    {
+      "base": 34,
+      "target": 1000,
+      "solution": [
+        197,
+        769
+      ]
+    }
+  ],
+  "difficultyLabel": "Thursday Hard"
+}

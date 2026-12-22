@@ -1,0 +1,78 @@
+{
+  "id": "arrange_daily_2026-12-31",
+  "difficulty": "daily",
+  "numbers": [
+    31,
+    13,
+    11,
+    4,
+    3
+  ],
+  "rows": [
+    {
+      "target": 22,
+      "operators": [
+        "-",
+        "\u00d7",
+        "+",
+        "\u00f7"
+      ],
+      "solution": [
+        13,
+        11,
+        31,
+        4,
+        3
+      ]
+    },
+    {
+      "target": 112,
+      "operators": [
+        "-",
+        "\u00f7",
+        "\u00d7",
+        "+"
+      ],
+      "solution": [
+        31,
+        4,
+        3,
+        11,
+        13
+      ]
+    },
+    {
+      "target": 248,
+      "operators": [
+        "-",
+        "\u00f7",
+        "+",
+        "\u00d7"
+      ],
+      "solution": [
+        4,
+        13,
+        3,
+        11,
+        31
+      ]
+    },
+    {
+      "target": 102,
+      "operators": [
+        "-",
+        "\u00d7",
+        "\u00f7",
+        "+"
+      ],
+      "solution": [
+        31,
+        3,
+        13,
+        4,
+        11
+      ]
+    }
+  ],
+  "difficultyLabel": "Thursday Hard"
+}

@@ -1,0 +1,56 @@
+{
+  "id": "arrange_easy_46",
+  "difficulty": "Easy",
+  "numbers": [
+    14,
+    13,
+    12,
+    3
+  ],
+  "rows": [
+    {
+      "target": 191,
+      "operators": [
+        "\u00d7",
+        "-",
+        "+"
+      ],
+      "solution": [
+        13,
+        14,
+        3,
+        12
+      ]
+    },
+    {
+      "target": 167,
+      "operators": [
+        "\u00d7",
+        "+",
+        "-"
+      ],
+      "solution": [
+        13,
+        12,
+        14,
+        3
+      ]
+    },
+    {
+      "target": 11,
+      "operators": [
+        "-",
+        "\u00d7",
+        "+"
+      ],
+      "solution": [
+        12,
+        13,
+        3,
+        14
+      ]
+    }
+  ],
+  "title": "Puzzle 46",
+  "gridSize": "3\u00d74 Nums"
+}

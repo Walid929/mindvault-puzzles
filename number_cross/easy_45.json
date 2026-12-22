@@ -1,0 +1,62 @@
+{
+  "id": "numcross_easy_45",
+  "difficulty": "Easy",
+  "size": 3,
+  "rowTargets": [
+    10,
+    34,
+    19
+  ],
+  "colTargets": [
+    18,
+    26,
+    19
+  ],
+  "givens": [
+    [
+      null,
+      null,
+      null
+    ],
+    [
+      null,
+      null,
+      null
+    ],
+    [
+      null,
+      null,
+      null
+    ]
+  ],
+  "solution": [
+    [
+      2,
+      7,
+      1
+    ],
+    [
+      13,
+      9,
+      12
+    ],
+    [
+      3,
+      10,
+      6
+    ]
+  ],
+  "bank": [
+    3,
+    9,
+    2,
+    12,
+    7,
+    13,
+    1,
+    6,
+    10
+  ],
+  "title": "Puzzle 45",
+  "gridSize": "3\u00d73 Grid"
+}
