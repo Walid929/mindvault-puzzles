@@ -1,0 +1,1510 @@
+{
+  "version": 1,
+  "games": {
+    "kakuro": {
+      "packs": [
+        {
+          "id": "easy_31",
+          "title": "Puzzle 31",
+          "difficulty": "Easy",
+          "gridSize": "6\u00d76",
+          "path": "kakuro/easy_31.json"
+        },
+        {
+          "id": "easy_32",
+          "title": "Puzzle 32",
+          "difficulty": "Easy",
+          "gridSize": "6\u00d76",
+          "path": "kakuro/easy_32.json"
+        },
+        {
+          "id": "easy_33",
+          "title": "Puzzle 33",
+          "difficulty": "Easy",
+          "gridSize": "6\u00d76",
+          "path": "kakuro/easy_33.json"
+        },
+        {
+          "id": "easy_34",
+          "title": "Puzzle 34",
+          "difficulty": "Easy",
+          "gridSize": "6\u00d76",
+          "path": "kakuro/easy_34.json"
+        },
+        {
+          "id": "easy_35",
+          "title": "Puzzle 35",
+          "difficulty": "Easy",
+          "gridSize": "6\u00d76",
+          "path": "kakuro/easy_35.json"
+        },
+        {
+          "id": "easy_36",
+          "title": "Puzzle 36",
+          "difficulty": "Easy",
+          "gridSize": "6\u00d76",
+          "path": "kakuro/easy_36.json"
+        },
+        {
+          "id": "easy_37",
+          "title": "Puzzle 37",
+          "difficulty": "Easy",
+          "gridSize": "6\u00d76",
+          "path": "kakuro/easy_37.json"
+        },
+        {
+          "id": "easy_38",
+          "title": "Puzzle 38",
+          "difficulty": "Easy",
+          "gridSize": "6\u00d76",
+          "path": "kakuro/easy_38.json"
+        },
+        {
+          "id": "easy_39",
+          "title": "Puzzle 39",
+          "difficulty": "Easy",
+          "gridSize": "6\u00d76",
+          "path": "kakuro/easy_39.json"
+        },
+        {
+          "id": "easy_40",
+          "title": "Puzzle 40",
+          "difficulty": "Easy",
+          "gridSize": "6\u00d76",
+          "path": "kakuro/easy_40.json"
+        },
+        {
+          "id": "hard_31",
+          "title": "Puzzle 31",
+          "difficulty": "Hard",
+          "gridSize": "10\u00d710",
+          "path": "kakuro/hard_31.json"
+        },
+        {
+          "id": "hard_32",
+          "title": "Puzzle 32",
+          "difficulty": "Hard",
+          "gridSize": "10\u00d710",
+          "path": "kakuro/hard_32.json"
+        },
+        {
+          "id": "hard_33",
+          "title": "Puzzle 33",
+          "difficulty": "Hard",
+          "gridSize": "10\u00d710",
+          "path": "kakuro/hard_33.json"
+        },
+        {
+          "id": "hard_34",
+          "title": "Puzzle 34",
+          "difficulty": "Hard",
+          "gridSize": "10\u00d710",
+          "path": "kakuro/hard_34.json"
+        },
+        {
+          "id": "hard_35",
+          "title": "Puzzle 35",
+          "difficulty": "Hard",
+          "gridSize": "10\u00d710",
+          "path": "kakuro/hard_35.json"
+        },
+        {
+          "id": "hard_36",
+          "title": "Puzzle 36",
+          "difficulty": "Hard",
+          "gridSize": "10\u00d710",
+          "path": "kakuro/hard_36.json"
+        },
+        {
+          "id": "hard_37",
+          "title": "Puzzle 37",
+          "difficulty": "Hard",
+          "gridSize": "10\u00d710",
+          "path": "kakuro/hard_37.json"
+        },
+        {
+          "id": "hard_38",
+          "title": "Puzzle 38",
+          "difficulty": "Hard",
+          "gridSize": "10\u00d710",
+          "path": "kakuro/hard_38.json"
+        },
+        {
+          "id": "hard_39",
+          "title": "Puzzle 39",
+          "difficulty": "Hard",
+          "gridSize": "10\u00d710",
+          "path": "kakuro/hard_39.json"
+        },
+        {
+          "id": "hard_40",
+          "title": "Puzzle 40",
+          "difficulty": "Hard",
+          "gridSize": "10\u00d710",
+          "path": "kakuro/hard_40.json"
+        },
+        {
+          "id": "medium_31",
+          "title": "Puzzle 31",
+          "difficulty": "Medium",
+          "gridSize": "8\u00d78",
+          "path": "kakuro/medium_31.json"
+        },
+        {
+          "id": "medium_32",
+          "title": "Puzzle 32",
+          "difficulty": "Medium",
+          "gridSize": "8\u00d78",
+          "path": "kakuro/medium_32.json"
+        },
+        {
+          "id": "medium_33",
+          "title": "Puzzle 33",
+          "difficulty": "Medium",
+          "gridSize": "8\u00d78",
+          "path": "kakuro/medium_33.json"
+        },
+        {
+          "id": "medium_34",
+          "title": "Puzzle 34",
+          "difficulty": "Medium",
+          "gridSize": "8\u00d78",
+          "path": "kakuro/medium_34.json"
+        },
+        {
+          "id": "medium_35",
+          "title": "Puzzle 35",
+          "difficulty": "Medium",
+          "gridSize": "8\u00d78",
+          "path": "kakuro/medium_35.json"
+        },
+        {
+          "id": "medium_36",
+          "title": "Puzzle 36",
+          "difficulty": "Medium",
+          "gridSize": "8\u00d78",
+          "path": "kakuro/medium_36.json"
+        },
+        {
+          "id": "medium_37",
+          "title": "Puzzle 37",
+          "difficulty": "Medium",
+          "gridSize": "8\u00d78",
+          "path": "kakuro/medium_37.json"
+        },
+        {
+          "id": "medium_38",
+          "title": "Puzzle 38",
+          "difficulty": "Medium",
+          "gridSize": "8\u00d78",
+          "path": "kakuro/medium_38.json"
+        },
+        {
+          "id": "medium_39",
+          "title": "Puzzle 39",
+          "difficulty": "Medium",
+          "gridSize": "8\u00d78",
+          "path": "kakuro/medium_39.json"
+        },
+        {
+          "id": "medium_40",
+          "title": "Puzzle 40",
+          "difficulty": "Medium",
+          "gridSize": "8\u00d78",
+          "path": "kakuro/medium_40.json"
+        }
+      ],
+      "daily": {}
+    },
+    "takuzu": {
+      "packs": [
+        {
+          "id": "takuzu_easy_31",
+          "title": "Puzzle 31",
+          "difficulty": "Easy",
+          "gridSize": "6\u00d76",
+          "path": "takuzu/easy_31.json"
+        },
+        {
+          "id": "takuzu_easy_32",
+          "title": "Puzzle 32",
+          "difficulty": "Easy",
+          "gridSize": "6\u00d76",
+          "path": "takuzu/easy_32.json"
+        },
+        {
+          "id": "takuzu_easy_33",
+          "title": "Puzzle 33",
+          "difficulty": "Easy",
+          "gridSize": "6\u00d76",
+          "path": "takuzu/easy_33.json"
+        },
+        {
+          "id": "takuzu_easy_34",
+          "title": "Puzzle 34",
+          "difficulty": "Easy",
+          "gridSize": "6\u00d76",
+          "path": "takuzu/easy_34.json"
+        },
+        {
+          "id": "takuzu_easy_35",
+          "title": "Puzzle 35",
+          "difficulty": "Easy",
+          "gridSize": "6\u00d76",
+          "path": "takuzu/easy_35.json"
+        },
+        {
+          "id": "takuzu_easy_36",
+          "title": "Puzzle 36",
+          "difficulty": "Easy",
+          "gridSize": "6\u00d76",
+          "path": "takuzu/easy_36.json"
+        },
+        {
+          "id": "takuzu_easy_37",
+          "title": "Puzzle 37",
+          "difficulty": "Easy",
+          "gridSize": "6\u00d76",
+          "path": "takuzu/easy_37.json"
+        },
+        {
+          "id": "takuzu_easy_38",
+          "title": "Puzzle 38",
+          "difficulty": "Easy",
+          "gridSize": "6\u00d76",
+          "path": "takuzu/easy_38.json"
+        },
+        {
+          "id": "takuzu_easy_39",
+          "title": "Puzzle 39",
+          "difficulty": "Easy",
+          "gridSize": "6\u00d76",
+          "path": "takuzu/easy_39.json"
+        },
+        {
+          "id": "takuzu_easy_40",
+          "title": "Puzzle 40",
+          "difficulty": "Easy",
+          "gridSize": "6\u00d76",
+          "path": "takuzu/easy_40.json"
+        },
+        {
+          "id": "takuzu_hard_31",
+          "title": "Puzzle 31",
+          "difficulty": "Hard",
+          "gridSize": "10\u00d710",
+          "path": "takuzu/hard_31.json"
+        },
+        {
+          "id": "takuzu_hard_32",
+          "title": "Puzzle 32",
+          "difficulty": "Hard",
+          "gridSize": "10\u00d710",
+          "path": "takuzu/hard_32.json"
+        },
+        {
+          "id": "takuzu_hard_33",
+          "title": "Puzzle 33",
+          "difficulty": "Hard",
+          "gridSize": "10\u00d710",
+          "path": "takuzu/hard_33.json"
+        },
+        {
+          "id": "takuzu_hard_34",
+          "title": "Puzzle 34",
+          "difficulty": "Hard",
+          "gridSize": "10\u00d710",
+          "path": "takuzu/hard_34.json"
+        },
+        {
+          "id": "takuzu_hard_35",
+          "title": "Puzzle 35",
+          "difficulty": "Hard",
+          "gridSize": "10\u00d710",
+          "path": "takuzu/hard_35.json"
+        },
+        {
+          "id": "takuzu_hard_36",
+          "title": "Puzzle 36",
+          "difficulty": "Hard",
+          "gridSize": "10\u00d710",
+          "path": "takuzu/hard_36.json"
+        },
+        {
+          "id": "takuzu_hard_37",
+          "title": "Puzzle 37",
+          "difficulty": "Hard",
+          "gridSize": "10\u00d710",
+          "path": "takuzu/hard_37.json"
+        },
+        {
+          "id": "takuzu_hard_38",
+          "title": "Puzzle 38",
+          "difficulty": "Hard",
+          "gridSize": "10\u00d710",
+          "path": "takuzu/hard_38.json"
+        },
+        {
+          "id": "takuzu_hard_39",
+          "title": "Puzzle 39",
+          "difficulty": "Hard",
+          "gridSize": "10\u00d710",
+          "path": "takuzu/hard_39.json"
+        },
+        {
+          "id": "takuzu_hard_40",
+          "title": "Puzzle 40",
+          "difficulty": "Hard",
+          "gridSize": "10\u00d710",
+          "path": "takuzu/hard_40.json"
+        },
+        {
+          "id": "takuzu_medium_31",
+          "title": "Puzzle 31",
+          "difficulty": "Medium",
+          "gridSize": "8\u00d78",
+          "path": "takuzu/medium_31.json"
+        },
+        {
+          "id": "takuzu_medium_32",
+          "title": "Puzzle 32",
+          "difficulty": "Medium",
+          "gridSize": "8\u00d78",
+          "path": "takuzu/medium_32.json"
+        },
+        {
+          "id": "takuzu_medium_33",
+          "title": "Puzzle 33",
+          "difficulty": "Medium",
+          "gridSize": "8\u00d78",
+          "path": "takuzu/medium_33.json"
+        },
+        {
+          "id": "takuzu_medium_34",
+          "title": "Puzzle 34",
+          "difficulty": "Medium",
+          "gridSize": "8\u00d78",
+          "path": "takuzu/medium_34.json"
+        },
+        {
+          "id": "takuzu_medium_35",
+          "title": "Puzzle 35",
+          "difficulty": "Medium",
+          "gridSize": "8\u00d78",
+          "path": "takuzu/medium_35.json"
+        },
+        {
+          "id": "takuzu_medium_36",
+          "title": "Puzzle 36",
+          "difficulty": "Medium",
+          "gridSize": "8\u00d78",
+          "path": "takuzu/medium_36.json"
+        },
+        {
+          "id": "takuzu_medium_37",
+          "title": "Puzzle 37",
+          "difficulty": "Medium",
+          "gridSize": "8\u00d78",
+          "path": "takuzu/medium_37.json"
+        },
+        {
+          "id": "takuzu_medium_38",
+          "title": "Puzzle 38",
+          "difficulty": "Medium",
+          "gridSize": "8\u00d78",
+          "path": "takuzu/medium_38.json"
+        },
+        {
+          "id": "takuzu_medium_39",
+          "title": "Puzzle 39",
+          "difficulty": "Medium",
+          "gridSize": "8\u00d78",
+          "path": "takuzu/medium_39.json"
+        },
+        {
+          "id": "takuzu_medium_40",
+          "title": "Puzzle 40",
+          "difficulty": "Medium",
+          "gridSize": "8\u00d78",
+          "path": "takuzu/medium_40.json"
+        }
+      ],
+      "daily": {}
+    },
+    "hashi": {
+      "packs": [
+        {
+          "id": "hashi_easy_31",
+          "title": "Puzzle 31",
+          "difficulty": "Easy",
+          "gridSize": "7\u00d77",
+          "path": "hashi/easy_31.json"
+        },
+        {
+          "id": "hashi_easy_32",
+          "title": "Puzzle 32",
+          "difficulty": "Easy",
+          "gridSize": "7\u00d77",
+          "path": "hashi/easy_32.json"
+        },
+        {
+          "id": "hashi_easy_33",
+          "title": "Puzzle 33",
+          "difficulty": "Easy",
+          "gridSize": "7\u00d77",
+          "path": "hashi/easy_33.json"
+        },
+        {
+          "id": "hashi_easy_34",
+          "title": "Puzzle 34",
+          "difficulty": "Easy",
+          "gridSize": "7\u00d77",
+          "path": "hashi/easy_34.json"
+        },
+        {
+          "id": "hashi_easy_35",
+          "title": "Puzzle 35",
+          "difficulty": "Easy",
+          "gridSize": "7\u00d77",
+          "path": "hashi/easy_35.json"
+        },
+        {
+          "id": "hashi_easy_36",
+          "title": "Puzzle 36",
+          "difficulty": "Easy",
+          "gridSize": "7\u00d77",
+          "path": "hashi/easy_36.json"
+        },
+        {
+          "id": "hashi_easy_37",
+          "title": "Puzzle 37",
+          "difficulty": "Easy",
+          "gridSize": "7\u00d77",
+          "path": "hashi/easy_37.json"
+        },
+        {
+          "id": "hashi_easy_38",
+          "title": "Puzzle 38",
+          "difficulty": "Easy",
+          "gridSize": "7\u00d77",
+          "path": "hashi/easy_38.json"
+        },
+        {
+          "id": "hashi_easy_39",
+          "title": "Puzzle 39",
+          "difficulty": "Easy",
+          "gridSize": "7\u00d77",
+          "path": "hashi/easy_39.json"
+        },
+        {
+          "id": "hashi_easy_40",
+          "title": "Puzzle 40",
+          "difficulty": "Easy",
+          "gridSize": "7\u00d77",
+          "path": "hashi/easy_40.json"
+        },
+        {
+          "id": "hashi_hard_31",
+          "title": "Puzzle 31",
+          "difficulty": "Hard",
+          "gridSize": "11\u00d711",
+          "path": "hashi/hard_31.json"
+        },
+        {
+          "id": "hashi_hard_32",
+          "title": "Puzzle 32",
+          "difficulty": "Hard",
+          "gridSize": "11\u00d711",
+          "path": "hashi/hard_32.json"
+        },
+        {
+          "id": "hashi_hard_33",
+          "title": "Puzzle 33",
+          "difficulty": "Hard",
+          "gridSize": "11\u00d711",
+          "path": "hashi/hard_33.json"
+        },
+        {
+          "id": "hashi_hard_34",
+          "title": "Puzzle 34",
+          "difficulty": "Hard",
+          "gridSize": "11\u00d711",
+          "path": "hashi/hard_34.json"
+        },
+        {
+          "id": "hashi_hard_35",
+          "title": "Puzzle 35",
+          "difficulty": "Hard",
+          "gridSize": "11\u00d711",
+          "path": "hashi/hard_35.json"
+        },
+        {
+          "id": "hashi_hard_36",
+          "title": "Puzzle 36",
+          "difficulty": "Hard",
+          "gridSize": "11\u00d711",
+          "path": "hashi/hard_36.json"
+        },
+        {
+          "id": "hashi_hard_37",
+          "title": "Puzzle 37",
+          "difficulty": "Hard",
+          "gridSize": "11\u00d711",
+          "path": "hashi/hard_37.json"
+        },
+        {
+          "id": "hashi_hard_38",
+          "title": "Puzzle 38",
+          "difficulty": "Hard",
+          "gridSize": "11\u00d711",
+          "path": "hashi/hard_38.json"
+        },
+        {
+          "id": "hashi_hard_39",
+          "title": "Puzzle 39",
+          "difficulty": "Hard",
+          "gridSize": "11\u00d711",
+          "path": "hashi/hard_39.json"
+        },
+        {
+          "id": "hashi_hard_40",
+          "title": "Puzzle 40",
+          "difficulty": "Hard",
+          "gridSize": "11\u00d711",
+          "path": "hashi/hard_40.json"
+        },
+        {
+          "id": "hashi_medium_31",
+          "title": "Puzzle 31",
+          "difficulty": "Medium",
+          "gridSize": "9\u00d79",
+          "path": "hashi/medium_31.json"
+        },
+        {
+          "id": "hashi_medium_32",
+          "title": "Puzzle 32",
+          "difficulty": "Medium",
+          "gridSize": "9\u00d79",
+          "path": "hashi/medium_32.json"
+        },
+        {
+          "id": "hashi_medium_33",
+          "title": "Puzzle 33",
+          "difficulty": "Medium",
+          "gridSize": "9\u00d79",
+          "path": "hashi/medium_33.json"
+        },
+        {
+          "id": "hashi_medium_34",
+          "title": "Puzzle 34",
+          "difficulty": "Medium",
+          "gridSize": "9\u00d79",
+          "path": "hashi/medium_34.json"
+        },
+        {
+          "id": "hashi_medium_35",
+          "title": "Puzzle 35",
+          "difficulty": "Medium",
+          "gridSize": "9\u00d79",
+          "path": "hashi/medium_35.json"
+        },
+        {
+          "id": "hashi_medium_36",
+          "title": "Puzzle 36",
+          "difficulty": "Medium",
+          "gridSize": "9\u00d79",
+          "path": "hashi/medium_36.json"
+        },
+        {
+          "id": "hashi_medium_37",
+          "title": "Puzzle 37",
+          "difficulty": "Medium",
+          "gridSize": "9\u00d79",
+          "path": "hashi/medium_37.json"
+        },
+        {
+          "id": "hashi_medium_38",
+          "title": "Puzzle 38",
+          "difficulty": "Medium",
+          "gridSize": "9\u00d79",
+          "path": "hashi/medium_38.json"
+        },
+        {
+          "id": "hashi_medium_39",
+          "title": "Puzzle 39",
+          "difficulty": "Medium",
+          "gridSize": "9\u00d79",
+          "path": "hashi/medium_39.json"
+        },
+        {
+          "id": "hashi_medium_40",
+          "title": "Puzzle 40",
+          "difficulty": "Medium",
+          "gridSize": "9\u00d79",
+          "path": "hashi/medium_40.json"
+        }
+      ],
+      "daily": {}
+    },
+    "sum1000": {
+      "packs": [
+        {
+          "id": "sum1000_easy_31",
+          "title": "Puzzle 31",
+          "difficulty": "Easy",
+          "gridSize": "3\u00d7500",
+          "path": "sum1000/easy_31.json"
+        },
+        {
+          "id": "sum1000_easy_32",
+          "title": "Puzzle 32",
+          "difficulty": "Easy",
+          "gridSize": "3\u00d7500",
+          "path": "sum1000/easy_32.json"
+        },
+        {
+          "id": "sum1000_easy_33",
+          "title": "Puzzle 33",
+          "difficulty": "Easy",
+          "gridSize": "3\u00d7500",
+          "path": "sum1000/easy_33.json"
+        },
+        {
+          "id": "sum1000_easy_34",
+          "title": "Puzzle 34",
+          "difficulty": "Easy",
+          "gridSize": "3\u00d7500",
+          "path": "sum1000/easy_34.json"
+        },
+        {
+          "id": "sum1000_easy_35",
+          "title": "Puzzle 35",
+          "difficulty": "Easy",
+          "gridSize": "3\u00d7500",
+          "path": "sum1000/easy_35.json"
+        },
+        {
+          "id": "sum1000_easy_36",
+          "title": "Puzzle 36",
+          "difficulty": "Easy",
+          "gridSize": "3\u00d7500",
+          "path": "sum1000/easy_36.json"
+        },
+        {
+          "id": "sum1000_easy_37",
+          "title": "Puzzle 37",
+          "difficulty": "Easy",
+          "gridSize": "3\u00d7500",
+          "path": "sum1000/easy_37.json"
+        },
+        {
+          "id": "sum1000_easy_38",
+          "title": "Puzzle 38",
+          "difficulty": "Easy",
+          "gridSize": "3\u00d7500",
+          "path": "sum1000/easy_38.json"
+        },
+        {
+          "id": "sum1000_easy_39",
+          "title": "Puzzle 39",
+          "difficulty": "Easy",
+          "gridSize": "3\u00d7500",
+          "path": "sum1000/easy_39.json"
+        },
+        {
+          "id": "sum1000_easy_40",
+          "title": "Puzzle 40",
+          "difficulty": "Easy",
+          "gridSize": "3\u00d7500",
+          "path": "sum1000/easy_40.json"
+        },
+        {
+          "id": "sum1000_hard_31",
+          "title": "Puzzle 31",
+          "difficulty": "Hard",
+          "gridSize": "4\u00d71000",
+          "path": "sum1000/hard_31.json"
+        },
+        {
+          "id": "sum1000_hard_32",
+          "title": "Puzzle 32",
+          "difficulty": "Hard",
+          "gridSize": "4\u00d71000",
+          "path": "sum1000/hard_32.json"
+        },
+        {
+          "id": "sum1000_hard_33",
+          "title": "Puzzle 33",
+          "difficulty": "Hard",
+          "gridSize": "4\u00d71000",
+          "path": "sum1000/hard_33.json"
+        },
+        {
+          "id": "sum1000_hard_34",
+          "title": "Puzzle 34",
+          "difficulty": "Hard",
+          "gridSize": "4\u00d71000",
+          "path": "sum1000/hard_34.json"
+        },
+        {
+          "id": "sum1000_hard_35",
+          "title": "Puzzle 35",
+          "difficulty": "Hard",
+          "gridSize": "4\u00d71000",
+          "path": "sum1000/hard_35.json"
+        },
+        {
+          "id": "sum1000_hard_36",
+          "title": "Puzzle 36",
+          "difficulty": "Hard",
+          "gridSize": "4\u00d71000",
+          "path": "sum1000/hard_36.json"
+        },
+        {
+          "id": "sum1000_hard_37",
+          "title": "Puzzle 37",
+          "difficulty": "Hard",
+          "gridSize": "4\u00d71000",
+          "path": "sum1000/hard_37.json"
+        },
+        {
+          "id": "sum1000_hard_38",
+          "title": "Puzzle 38",
+          "difficulty": "Hard",
+          "gridSize": "4\u00d71000",
+          "path": "sum1000/hard_38.json"
+        },
+        {
+          "id": "sum1000_hard_39",
+          "title": "Puzzle 39",
+          "difficulty": "Hard",
+          "gridSize": "4\u00d71000",
+          "path": "sum1000/hard_39.json"
+        },
+        {
+          "id": "sum1000_hard_40",
+          "title": "Puzzle 40",
+          "difficulty": "Hard",
+          "gridSize": "4\u00d71000",
+          "path": "sum1000/hard_40.json"
+        },
+        {
+          "id": "sum1000_medium_31",
+          "title": "Puzzle 31",
+          "difficulty": "Medium",
+          "gridSize": "3\u00d71000",
+          "path": "sum1000/medium_31.json"
+        },
+        {
+          "id": "sum1000_medium_32",
+          "title": "Puzzle 32",
+          "difficulty": "Medium",
+          "gridSize": "3\u00d71000",
+          "path": "sum1000/medium_32.json"
+        },
+        {
+          "id": "sum1000_medium_33",
+          "title": "Puzzle 33",
+          "difficulty": "Medium",
+          "gridSize": "3\u00d71000",
+          "path": "sum1000/medium_33.json"
+        },
+        {
+          "id": "sum1000_medium_34",
+          "title": "Puzzle 34",
+          "difficulty": "Medium",
+          "gridSize": "3\u00d71000",
+          "path": "sum1000/medium_34.json"
+        },
+        {
+          "id": "sum1000_medium_35",
+          "title": "Puzzle 35",
+          "difficulty": "Medium",
+          "gridSize": "3\u00d71000",
+          "path": "sum1000/medium_35.json"
+        },
+        {
+          "id": "sum1000_medium_36",
+          "title": "Puzzle 36",
+          "difficulty": "Medium",
+          "gridSize": "3\u00d71000",
+          "path": "sum1000/medium_36.json"
+        },
+        {
+          "id": "sum1000_medium_37",
+          "title": "Puzzle 37",
+          "difficulty": "Medium",
+          "gridSize": "3\u00d71000",
+          "path": "sum1000/medium_37.json"
+        },
+        {
+          "id": "sum1000_medium_38",
+          "title": "Puzzle 38",
+          "difficulty": "Medium",
+          "gridSize": "3\u00d71000",
+          "path": "sum1000/medium_38.json"
+        },
+        {
+          "id": "sum1000_medium_39",
+          "title": "Puzzle 39",
+          "difficulty": "Medium",
+          "gridSize": "3\u00d71000",
+          "path": "sum1000/medium_39.json"
+        },
+        {
+          "id": "sum1000_medium_40",
+          "title": "Puzzle 40",
+          "difficulty": "Medium",
+          "gridSize": "3\u00d71000",
+          "path": "sum1000/medium_40.json"
+        }
+      ],
+      "daily": {}
+    },
+    "arrange": {
+      "packs": [
+        {
+          "id": "arrange_easy_31",
+          "title": "Puzzle 31",
+          "difficulty": "Easy",
+          "gridSize": "3\u00d74 Nums",
+          "path": "arrange/easy_31.json"
+        },
+        {
+          "id": "arrange_easy_32",
+          "title": "Puzzle 32",
+          "difficulty": "Easy",
+          "gridSize": "3\u00d74 Nums",
+          "path": "arrange/easy_32.json"
+        },
+        {
+          "id": "arrange_easy_33",
+          "title": "Puzzle 33",
+          "difficulty": "Easy",
+          "gridSize": "3\u00d74 Nums",
+          "path": "arrange/easy_33.json"
+        },
+        {
+          "id": "arrange_easy_34",
+          "title": "Puzzle 34",
+          "difficulty": "Easy",
+          "gridSize": "3\u00d74 Nums",
+          "path": "arrange/easy_34.json"
+        },
+        {
+          "id": "arrange_easy_35",
+          "title": "Puzzle 35",
+          "difficulty": "Easy",
+          "gridSize": "3\u00d74 Nums",
+          "path": "arrange/easy_35.json"
+        },
+        {
+          "id": "arrange_easy_36",
+          "title": "Puzzle 36",
+          "difficulty": "Easy",
+          "gridSize": "3\u00d74 Nums",
+          "path": "arrange/easy_36.json"
+        },
+        {
+          "id": "arrange_easy_37",
+          "title": "Puzzle 37",
+          "difficulty": "Easy",
+          "gridSize": "3\u00d74 Nums",
+          "path": "arrange/easy_37.json"
+        },
+        {
+          "id": "arrange_easy_38",
+          "title": "Puzzle 38",
+          "difficulty": "Easy",
+          "gridSize": "3\u00d74 Nums",
+          "path": "arrange/easy_38.json"
+        },
+        {
+          "id": "arrange_easy_39",
+          "title": "Puzzle 39",
+          "difficulty": "Easy",
+          "gridSize": "3\u00d74 Nums",
+          "path": "arrange/easy_39.json"
+        },
+        {
+          "id": "arrange_easy_40",
+          "title": "Puzzle 40",
+          "difficulty": "Easy",
+          "gridSize": "3\u00d74 Nums",
+          "path": "arrange/easy_40.json"
+        },
+        {
+          "id": "arrange_hard_31",
+          "title": "Puzzle 31",
+          "difficulty": "Hard",
+          "gridSize": "4\u00d75 Nums",
+          "path": "arrange/hard_31.json"
+        },
+        {
+          "id": "arrange_hard_32",
+          "title": "Puzzle 32",
+          "difficulty": "Hard",
+          "gridSize": "4\u00d75 Nums",
+          "path": "arrange/hard_32.json"
+        },
+        {
+          "id": "arrange_hard_33",
+          "title": "Puzzle 33",
+          "difficulty": "Hard",
+          "gridSize": "4\u00d75 Nums",
+          "path": "arrange/hard_33.json"
+        },
+        {
+          "id": "arrange_hard_34",
+          "title": "Puzzle 34",
+          "difficulty": "Hard",
+          "gridSize": "4\u00d75 Nums",
+          "path": "arrange/hard_34.json"
+        },
+        {
+          "id": "arrange_hard_35",
+          "title": "Puzzle 35",
+          "difficulty": "Hard",
+          "gridSize": "4\u00d75 Nums",
+          "path": "arrange/hard_35.json"
+        },
+        {
+          "id": "arrange_hard_36",
+          "title": "Puzzle 36",
+          "difficulty": "Hard",
+          "gridSize": "4\u00d75 Nums",
+          "path": "arrange/hard_36.json"
+        },
+        {
+          "id": "arrange_hard_37",
+          "title": "Puzzle 37",
+          "difficulty": "Hard",
+          "gridSize": "4\u00d75 Nums",
+          "path": "arrange/hard_37.json"
+        },
+        {
+          "id": "arrange_hard_38",
+          "title": "Puzzle 38",
+          "difficulty": "Hard",
+          "gridSize": "4\u00d75 Nums",
+          "path": "arrange/hard_38.json"
+        },
+        {
+          "id": "arrange_hard_39",
+          "title": "Puzzle 39",
+          "difficulty": "Hard",
+          "gridSize": "4\u00d75 Nums",
+          "path": "arrange/hard_39.json"
+        },
+        {
+          "id": "arrange_hard_40",
+          "title": "Puzzle 40",
+          "difficulty": "Hard",
+          "gridSize": "4\u00d75 Nums",
+          "path": "arrange/hard_40.json"
+        },
+        {
+          "id": "arrange_medium_31",
+          "title": "Puzzle 31",
+          "difficulty": "Medium",
+          "gridSize": "3\u00d75 Nums",
+          "path": "arrange/medium_31.json"
+        },
+        {
+          "id": "arrange_medium_32",
+          "title": "Puzzle 32",
+          "difficulty": "Medium",
+          "gridSize": "3\u00d75 Nums",
+          "path": "arrange/medium_32.json"
+        },
+        {
+          "id": "arrange_medium_33",
+          "title": "Puzzle 33",
+          "difficulty": "Medium",
+          "gridSize": "3\u00d75 Nums",
+          "path": "arrange/medium_33.json"
+        },
+        {
+          "id": "arrange_medium_34",
+          "title": "Puzzle 34",
+          "difficulty": "Medium",
+          "gridSize": "3\u00d75 Nums",
+          "path": "arrange/medium_34.json"
+        },
+        {
+          "id": "arrange_medium_35",
+          "title": "Puzzle 35",
+          "difficulty": "Medium",
+          "gridSize": "3\u00d75 Nums",
+          "path": "arrange/medium_35.json"
+        },
+        {
+          "id": "arrange_medium_36",
+          "title": "Puzzle 36",
+          "difficulty": "Medium",
+          "gridSize": "3\u00d75 Nums",
+          "path": "arrange/medium_36.json"
+        },
+        {
+          "id": "arrange_medium_37",
+          "title": "Puzzle 37",
+          "difficulty": "Medium",
+          "gridSize": "3\u00d75 Nums",
+          "path": "arrange/medium_37.json"
+        },
+        {
+          "id": "arrange_medium_38",
+          "title": "Puzzle 38",
+          "difficulty": "Medium",
+          "gridSize": "3\u00d75 Nums",
+          "path": "arrange/medium_38.json"
+        },
+        {
+          "id": "arrange_medium_39",
+          "title": "Puzzle 39",
+          "difficulty": "Medium",
+          "gridSize": "3\u00d75 Nums",
+          "path": "arrange/medium_39.json"
+        },
+        {
+          "id": "arrange_medium_40",
+          "title": "Puzzle 40",
+          "difficulty": "Medium",
+          "gridSize": "3\u00d75 Nums",
+          "path": "arrange/medium_40.json"
+        }
+      ],
+      "daily": {}
+    },
+    "numcross": {
+      "packs": [
+        {
+          "id": "numcross_easy_31",
+          "title": "Puzzle 31",
+          "difficulty": "Easy",
+          "gridSize": "3\u00d73 Grid",
+          "path": "number_cross/easy_31.json"
+        },
+        {
+          "id": "numcross_easy_32",
+          "title": "Puzzle 32",
+          "difficulty": "Easy",
+          "gridSize": "3\u00d73 Grid",
+          "path": "number_cross/easy_32.json"
+        },
+        {
+          "id": "numcross_easy_33",
+          "title": "Puzzle 33",
+          "difficulty": "Easy",
+          "gridSize": "3\u00d73 Grid",
+          "path": "number_cross/easy_33.json"
+        },
+        {
+          "id": "numcross_easy_34",
+          "title": "Puzzle 34",
+          "difficulty": "Easy",
+          "gridSize": "3\u00d73 Grid",
+          "path": "number_cross/easy_34.json"
+        },
+        {
+          "id": "numcross_easy_35",
+          "title": "Puzzle 35",
+          "difficulty": "Easy",
+          "gridSize": "3\u00d73 Grid",
+          "path": "number_cross/easy_35.json"
+        },
+        {
+          "id": "numcross_easy_36",
+          "title": "Puzzle 36",
+          "difficulty": "Easy",
+          "gridSize": "3\u00d73 Grid",
+          "path": "number_cross/easy_36.json"
+        },
+        {
+          "id": "numcross_easy_37",
+          "title": "Puzzle 37",
+          "difficulty": "Easy",
+          "gridSize": "3\u00d73 Grid",
+          "path": "number_cross/easy_37.json"
+        },
+        {
+          "id": "numcross_easy_38",
+          "title": "Puzzle 38",
+          "difficulty": "Easy",
+          "gridSize": "3\u00d73 Grid",
+          "path": "number_cross/easy_38.json"
+        },
+        {
+          "id": "numcross_easy_39",
+          "title": "Puzzle 39",
+          "difficulty": "Easy",
+          "gridSize": "3\u00d73 Grid",
+          "path": "number_cross/easy_39.json"
+        },
+        {
+          "id": "numcross_easy_40",
+          "title": "Puzzle 40",
+          "difficulty": "Easy",
+          "gridSize": "3\u00d73 Grid",
+          "path": "number_cross/easy_40.json"
+        },
+        {
+          "id": "numcross_hard_31",
+          "title": "Puzzle 31",
+          "difficulty": "Hard",
+          "gridSize": "4\u00d74 Grid",
+          "path": "number_cross/hard_31.json"
+        },
+        {
+          "id": "numcross_hard_32",
+          "title": "Puzzle 32",
+          "difficulty": "Hard",
+          "gridSize": "4\u00d74 Grid",
+          "path": "number_cross/hard_32.json"
+        },
+        {
+          "id": "numcross_hard_33",
+          "title": "Puzzle 33",
+          "difficulty": "Hard",
+          "gridSize": "4\u00d74 Grid",
+          "path": "number_cross/hard_33.json"
+        },
+        {
+          "id": "numcross_hard_34",
+          "title": "Puzzle 34",
+          "difficulty": "Hard",
+          "gridSize": "4\u00d74 Grid",
+          "path": "number_cross/hard_34.json"
+        },
+        {
+          "id": "numcross_hard_35",
+          "title": "Puzzle 35",
+          "difficulty": "Hard",
+          "gridSize": "4\u00d74 Grid",
+          "path": "number_cross/hard_35.json"
+        },
+        {
+          "id": "numcross_hard_36",
+          "title": "Puzzle 36",
+          "difficulty": "Hard",
+          "gridSize": "4\u00d74 Grid",
+          "path": "number_cross/hard_36.json"
+        },
+        {
+          "id": "numcross_hard_37",
+          "title": "Puzzle 37",
+          "difficulty": "Hard",
+          "gridSize": "4\u00d74 Grid",
+          "path": "number_cross/hard_37.json"
+        },
+        {
+          "id": "numcross_hard_38",
+          "title": "Puzzle 38",
+          "difficulty": "Hard",
+          "gridSize": "4\u00d74 Grid",
+          "path": "number_cross/hard_38.json"
+        },
+        {
+          "id": "numcross_hard_39",
+          "title": "Puzzle 39",
+          "difficulty": "Hard",
+          "gridSize": "4\u00d74 Grid",
+          "path": "number_cross/hard_39.json"
+        },
+        {
+          "id": "numcross_hard_40",
+          "title": "Puzzle 40",
+          "difficulty": "Hard",
+          "gridSize": "4\u00d74 Grid",
+          "path": "number_cross/hard_40.json"
+        },
+        {
+          "id": "numcross_medium_31",
+          "title": "Puzzle 31",
+          "difficulty": "Medium",
+          "gridSize": "3\u00d73 Pro",
+          "path": "number_cross/medium_31.json"
+        },
+        {
+          "id": "numcross_medium_32",
+          "title": "Puzzle 32",
+          "difficulty": "Medium",
+          "gridSize": "3\u00d73 Pro",
+          "path": "number_cross/medium_32.json"
+        },
+        {
+          "id": "numcross_medium_33",
+          "title": "Puzzle 33",
+          "difficulty": "Medium",
+          "gridSize": "3\u00d73 Pro",
+          "path": "number_cross/medium_33.json"
+        },
+        {
+          "id": "numcross_medium_34",
+          "title": "Puzzle 34",
+          "difficulty": "Medium",
+          "gridSize": "3\u00d73 Pro",
+          "path": "number_cross/medium_34.json"
+        },
+        {
+          "id": "numcross_medium_35",
+          "title": "Puzzle 35",
+          "difficulty": "Medium",
+          "gridSize": "3\u00d73 Pro",
+          "path": "number_cross/medium_35.json"
+        },
+        {
+          "id": "numcross_medium_36",
+          "title": "Puzzle 36",
+          "difficulty": "Medium",
+          "gridSize": "3\u00d73 Pro",
+          "path": "number_cross/medium_36.json"
+        },
+        {
+          "id": "numcross_medium_37",
+          "title": "Puzzle 37",
+          "difficulty": "Medium",
+          "gridSize": "3\u00d73 Pro",
+          "path": "number_cross/medium_37.json"
+        },
+        {
+          "id": "numcross_medium_38",
+          "title": "Puzzle 38",
+          "difficulty": "Medium",
+          "gridSize": "3\u00d73 Pro",
+          "path": "number_cross/medium_38.json"
+        },
+        {
+          "id": "numcross_medium_39",
+          "title": "Puzzle 39",
+          "difficulty": "Medium",
+          "gridSize": "3\u00d73 Pro",
+          "path": "number_cross/medium_39.json"
+        },
+        {
+          "id": "numcross_medium_40",
+          "title": "Puzzle 40",
+          "difficulty": "Medium",
+          "gridSize": "3\u00d73 Pro",
+          "path": "number_cross/medium_40.json"
+        }
+      ],
+      "daily": {}
+    },
+    "linked": {
+      "packs": [
+        {
+          "id": "linked_easy_31",
+          "title": "Puzzle 31",
+          "difficulty": "Easy",
+          "gridSize": "6 Slots",
+          "path": "linked_sums/easy_31.json"
+        },
+        {
+          "id": "linked_easy_32",
+          "title": "Puzzle 32",
+          "difficulty": "Easy",
+          "gridSize": "6 Slots",
+          "path": "linked_sums/easy_32.json"
+        },
+        {
+          "id": "linked_easy_33",
+          "title": "Puzzle 33",
+          "difficulty": "Easy",
+          "gridSize": "6 Slots",
+          "path": "linked_sums/easy_33.json"
+        },
+        {
+          "id": "linked_easy_34",
+          "title": "Puzzle 34",
+          "difficulty": "Easy",
+          "gridSize": "6 Slots",
+          "path": "linked_sums/easy_34.json"
+        },
+        {
+          "id": "linked_easy_35",
+          "title": "Puzzle 35",
+          "difficulty": "Easy",
+          "gridSize": "6 Slots",
+          "path": "linked_sums/easy_35.json"
+        },
+        {
+          "id": "linked_easy_36",
+          "title": "Puzzle 36",
+          "difficulty": "Easy",
+          "gridSize": "6 Slots",
+          "path": "linked_sums/easy_36.json"
+        },
+        {
+          "id": "linked_easy_37",
+          "title": "Puzzle 37",
+          "difficulty": "Easy",
+          "gridSize": "6 Slots",
+          "path": "linked_sums/easy_37.json"
+        },
+        {
+          "id": "linked_easy_38",
+          "title": "Puzzle 38",
+          "difficulty": "Easy",
+          "gridSize": "6 Slots",
+          "path": "linked_sums/easy_38.json"
+        },
+        {
+          "id": "linked_easy_39",
+          "title": "Puzzle 39",
+          "difficulty": "Easy",
+          "gridSize": "6 Slots",
+          "path": "linked_sums/easy_39.json"
+        },
+        {
+          "id": "linked_easy_40",
+          "title": "Puzzle 40",
+          "difficulty": "Easy",
+          "gridSize": "6 Slots",
+          "path": "linked_sums/easy_40.json"
+        },
+        {
+          "id": "linked_hard_31",
+          "title": "Puzzle 31",
+          "difficulty": "Hard",
+          "gridSize": "11 Slots",
+          "path": "linked_sums/hard_31.json"
+        },
+        {
+          "id": "linked_hard_32",
+          "title": "Puzzle 32",
+          "difficulty": "Hard",
+          "gridSize": "11 Slots",
+          "path": "linked_sums/hard_32.json"
+        },
+        {
+          "id": "linked_hard_33",
+          "title": "Puzzle 33",
+          "difficulty": "Hard",
+          "gridSize": "11 Slots",
+          "path": "linked_sums/hard_33.json"
+        },
+        {
+          "id": "linked_hard_34",
+          "title": "Puzzle 34",
+          "difficulty": "Hard",
+          "gridSize": "11 Slots",
+          "path": "linked_sums/hard_34.json"
+        },
+        {
+          "id": "linked_hard_35",
+          "title": "Puzzle 35",
+          "difficulty": "Hard",
+          "gridSize": "11 Slots",
+          "path": "linked_sums/hard_35.json"
+        },
+        {
+          "id": "linked_hard_36",
+          "title": "Puzzle 36",
+          "difficulty": "Hard",
+          "gridSize": "11 Slots",
+          "path": "linked_sums/hard_36.json"
+        },
+        {
+          "id": "linked_hard_37",
+          "title": "Puzzle 37",
+          "difficulty": "Hard",
+          "gridSize": "11 Slots",
+          "path": "linked_sums/hard_37.json"
+        },
+        {
+          "id": "linked_hard_38",
+          "title": "Puzzle 38",
+          "difficulty": "Hard",
+          "gridSize": "11 Slots",
+          "path": "linked_sums/hard_38.json"
+        },
+        {
+          "id": "linked_hard_39",
+          "title": "Puzzle 39",
+          "difficulty": "Hard",
+          "gridSize": "11 Slots",
+          "path": "linked_sums/hard_39.json"
+        },
+        {
+          "id": "linked_hard_40",
+          "title": "Puzzle 40",
+          "difficulty": "Hard",
+          "gridSize": "11 Slots",
+          "path": "linked_sums/hard_40.json"
+        },
+        {
+          "id": "linked_medium_31",
+          "title": "Puzzle 31",
+          "difficulty": "Medium",
+          "gridSize": "9 Slots",
+          "path": "linked_sums/medium_31.json"
+        },
+        {
+          "id": "linked_medium_32",
+          "title": "Puzzle 32",
+          "difficulty": "Medium",
+          "gridSize": "9 Slots",
+          "path": "linked_sums/medium_32.json"
+        },
+        {
+          "id": "linked_medium_33",
+          "title": "Puzzle 33",
+          "difficulty": "Medium",
+          "gridSize": "9 Slots",
+          "path": "linked_sums/medium_33.json"
+        },
+        {
+          "id": "linked_medium_34",
+          "title": "Puzzle 34",
+          "difficulty": "Medium",
+          "gridSize": "9 Slots",
+          "path": "linked_sums/medium_34.json"
+        },
+        {
+          "id": "linked_medium_35",
+          "title": "Puzzle 35",
+          "difficulty": "Medium",
+          "gridSize": "9 Slots",
+          "path": "linked_sums/medium_35.json"
+        },
+        {
+          "id": "linked_medium_36",
+          "title": "Puzzle 36",
+          "difficulty": "Medium",
+          "gridSize": "9 Slots",
+          "path": "linked_sums/medium_36.json"
+        },
+        {
+          "id": "linked_medium_37",
+          "title": "Puzzle 37",
+          "difficulty": "Medium",
+          "gridSize": "9 Slots",
+          "path": "linked_sums/medium_37.json"
+        },
+        {
+          "id": "linked_medium_38",
+          "title": "Puzzle 38",
+          "difficulty": "Medium",
+          "gridSize": "9 Slots",
+          "path": "linked_sums/medium_38.json"
+        },
+        {
+          "id": "linked_medium_39",
+          "title": "Puzzle 39",
+          "difficulty": "Medium",
+          "gridSize": "9 Slots",
+          "path": "linked_sums/medium_39.json"
+        },
+        {
+          "id": "linked_medium_40",
+          "title": "Puzzle 40",
+          "difficulty": "Medium",
+          "gridSize": "9 Slots",
+          "path": "linked_sums/medium_40.json"
+        }
+      ],
+      "daily": {}
+    }
+  }
+}

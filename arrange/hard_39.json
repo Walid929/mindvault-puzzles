@@ -1,0 +1,79 @@
+{
+  "id": "arrange_hard_39",
+  "difficulty": "Hard",
+  "numbers": [
+    24,
+    21,
+    20,
+    6,
+    4
+  ],
+  "rows": [
+    {
+      "target": 37,
+      "operators": [
+        "\u00f7",
+        "\u00d7",
+        "-",
+        "+"
+      ],
+      "solution": [
+        24,
+        4,
+        6,
+        20,
+        21
+      ]
+    },
+    {
+      "target": 81,
+      "operators": [
+        "-",
+        "\u00d7",
+        "+",
+        "\u00f7"
+      ],
+      "solution": [
+        21,
+        6,
+        20,
+        24,
+        4
+      ]
+    },
+    {
+      "target": 20,
+      "operators": [
+        "\u00f7",
+        "+",
+        "-",
+        "\u00d7"
+      ],
+      "solution": [
+        24,
+        6,
+        21,
+        20,
+        4
+      ]
+    },
+    {
+      "target": 35,
+      "operators": [
+        "\u00f7",
+        "\u00d7",
+        "+",
+        "-"
+      ],
+      "solution": [
+        24,
+        4,
+        6,
+        20,
+        21
+      ]
+    }
+  ],
+  "title": "Puzzle 39",
+  "gridSize": "4\u00d75 Nums"
+}

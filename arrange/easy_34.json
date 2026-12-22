@@ -1,0 +1,56 @@
+{
+  "id": "arrange_easy_34",
+  "difficulty": "Easy",
+  "numbers": [
+    14,
+    12,
+    9,
+    4
+  ],
+  "rows": [
+    {
+      "target": 28,
+      "operators": [
+        "+",
+        "-",
+        "\u00d7"
+      ],
+      "solution": [
+        9,
+        12,
+        14,
+        4
+      ]
+    },
+    {
+      "target": 14,
+      "operators": [
+        "-",
+        "+",
+        "\u00d7"
+      ],
+      "solution": [
+        9,
+        12,
+        4,
+        14
+      ]
+    },
+    {
+      "target": 290,
+      "operators": [
+        "+",
+        "\u00d7",
+        "-"
+      ],
+      "solution": [
+        9,
+        12,
+        14,
+        4
+      ]
+    }
+  ],
+  "title": "Puzzle 34",
+  "gridSize": "3\u00d74 Nums"
+}

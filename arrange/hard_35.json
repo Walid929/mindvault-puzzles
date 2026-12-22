@@ -1,0 +1,79 @@
+{
+  "id": "arrange_hard_35",
+  "difficulty": "Hard",
+  "numbers": [
+    25,
+    17,
+    12,
+    8,
+    3
+  ],
+  "rows": [
+    {
+      "target": 61,
+      "operators": [
+        "-",
+        "\u00d7",
+        "\u00f7",
+        "+"
+      ],
+      "solution": [
+        17,
+        8,
+        12,
+        3,
+        25
+      ]
+    },
+    {
+      "target": 325,
+      "operators": [
+        "\u00f7",
+        "-",
+        "+",
+        "\u00d7"
+      ],
+      "solution": [
+        12,
+        3,
+        8,
+        17,
+        25
+      ]
+    },
+    {
+      "target": 109,
+      "operators": [
+        "\u00f7",
+        "\u00d7",
+        "+",
+        "-"
+      ],
+      "solution": [
+        12,
+        3,
+        25,
+        17,
+        8
+      ]
+    },
+    {
+      "target": 31,
+      "operators": [
+        "-",
+        "\u00d7",
+        "+",
+        "\u00f7"
+      ],
+      "solution": [
+        12,
+        8,
+        17,
+        25,
+        3
+      ]
+    }
+  ],
+  "title": "Puzzle 35",
+  "gridSize": "4\u00d75 Nums"
+}

@@ -1,0 +1,62 @@
+{
+  "id": "numcross_easy_35",
+  "difficulty": "Easy",
+  "size": 3,
+  "rowTargets": [
+    28,
+    15,
+    24
+  ],
+  "colTargets": [
+    32,
+    11,
+    24
+  ],
+  "givens": [
+    [
+      null,
+      null,
+      null
+    ],
+    [
+      null,
+      null,
+      null
+    ],
+    [
+      null,
+      null,
+      null
+    ]
+  ],
+  "solution": [
+    [
+      11,
+      5,
+      12
+    ],
+    [
+      8,
+      4,
+      3
+    ],
+    [
+      13,
+      2,
+      9
+    ]
+  ],
+  "bank": [
+    4,
+    12,
+    11,
+    5,
+    9,
+    8,
+    13,
+    3,
+    2
+  ],
+  "title": "Puzzle 35",
+  "gridSize": "3\u00d73 Grid"
+}

@@ -1,0 +1,63 @@
+{
+  "id": "arrange_medium_32",
+  "difficulty": "Medium",
+  "numbers": [
+    12,
+    11,
+    5,
+    3,
+    2
+  ],
+  "rows": [
+    {
+      "target": 25,
+      "operators": [
+        "\u00f7",
+        "+",
+        "\u00d7",
+        "-"
+      ],
+      "solution": [
+        12,
+        3,
+        11,
+        2,
+        5
+      ]
+    },
+    {
+      "target": 68,
+      "operators": [
+        "\u00f7",
+        "\u00d7",
+        "+",
+        "-"
+      ],
+      "solution": [
+        12,
+        2,
+        11,
+        5,
+        3
+      ]
+    },
+    {
+      "target": 26,
+      "operators": [
+        "\u00f7",
+        "-",
+        "\u00d7",
+        "+"
+      ],
+      "solution": [
+        12,
+        2,
+        3,
+        5,
+        11
+      ]
+    }
+  ],
+  "title": "Puzzle 32",
+  "gridSize": "3\u00d75 Nums"
+}

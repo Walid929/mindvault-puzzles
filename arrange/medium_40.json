@@ -1,0 +1,63 @@
+{
+  "id": "arrange_medium_40",
+  "difficulty": "Medium",
+  "numbers": [
+    21,
+    19,
+    12,
+    4,
+    3
+  ],
+  "rows": [
+    {
+      "target": 357,
+      "operators": [
+        "\u00f7",
+        "+",
+        "\u00d7",
+        "-"
+      ],
+      "solution": [
+        21,
+        3,
+        12,
+        19,
+        4
+      ]
+    },
+    {
+      "target": 285,
+      "operators": [
+        "\u00f7",
+        "-",
+        "+",
+        "\u00d7"
+      ],
+      "solution": [
+        21,
+        3,
+        4,
+        12,
+        19
+      ]
+    },
+    {
+      "target": 35,
+      "operators": [
+        "\u00f7",
+        "\u00d7",
+        "+",
+        "-"
+      ],
+      "solution": [
+        21,
+        3,
+        4,
+        19,
+        12
+      ]
+    }
+  ],
+  "title": "Puzzle 40",
+  "gridSize": "3\u00d75 Nums"
+}

@@ -1,0 +1,56 @@
+{
+  "id": "arrange_easy_40",
+  "difficulty": "Easy",
+  "numbers": [
+    16,
+    10,
+    5,
+    2
+  ],
+  "rows": [
+    {
+      "target": 133,
+      "operators": [
+        "-",
+        "\u00d7",
+        "+"
+      ],
+      "solution": [
+        10,
+        2,
+        16,
+        5
+      ]
+    },
+    {
+      "target": 22,
+      "operators": [
+        "+",
+        "-",
+        "\u00d7"
+      ],
+      "solution": [
+        5,
+        16,
+        10,
+        2
+      ]
+    },
+    {
+      "target": 187,
+      "operators": [
+        "+",
+        "\u00d7",
+        "-"
+      ],
+      "solution": [
+        10,
+        2,
+        16,
+        5
+      ]
+    }
+  ],
+  "title": "Puzzle 40",
+  "gridSize": "3\u00d74 Nums"
+}

@@ -1,0 +1,62 @@
+{
+  "id": "numcross_easy_38",
+  "difficulty": "Easy",
+  "size": 3,
+  "rowTargets": [
+    11,
+    29,
+    24
+  ],
+  "colTargets": [
+    15,
+    23,
+    26
+  ],
+  "givens": [
+    [
+      null,
+      null,
+      null
+    ],
+    [
+      null,
+      null,
+      null
+    ],
+    [
+      null,
+      null,
+      null
+    ]
+  ],
+  "solution": [
+    [
+      5,
+      4,
+      2
+    ],
+    [
+      7,
+      9,
+      13
+    ],
+    [
+      3,
+      10,
+      11
+    ]
+  ],
+  "bank": [
+    13,
+    5,
+    3,
+    2,
+    9,
+    10,
+    7,
+    4,
+    11
+  ],
+  "title": "Puzzle 38",
+  "gridSize": "3\u00d73 Grid"
+}

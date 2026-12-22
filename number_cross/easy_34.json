@@ -1,0 +1,62 @@
+{
+  "id": "numcross_easy_34",
+  "difficulty": "Easy",
+  "size": 3,
+  "rowTargets": [
+    13,
+    22,
+    30
+  ],
+  "colTargets": [
+    28,
+    12,
+    25
+  ],
+  "givens": [
+    [
+      null,
+      null,
+      null
+    ],
+    [
+      null,
+      null,
+      null
+    ],
+    [
+      null,
+      null,
+      null
+    ]
+  ],
+  "solution": [
+    [
+      3,
+      4,
+      6
+    ],
+    [
+      13,
+      1,
+      8
+    ],
+    [
+      12,
+      7,
+      11
+    ]
+  ],
+  "bank": [
+    11,
+    8,
+    4,
+    3,
+    13,
+    1,
+    7,
+    6,
+    12
+  ],
+  "title": "Puzzle 34",
+  "gridSize": "3\u00d73 Grid"
+}

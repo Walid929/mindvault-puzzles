@@ -1,0 +1,63 @@
+{
+  "id": "arrange_medium_37",
+  "difficulty": "Medium",
+  "numbers": [
+    21,
+    16,
+    8,
+    4,
+    3
+  ],
+  "rows": [
+    {
+      "target": 25,
+      "operators": [
+        "\u00f7",
+        "\u00d7",
+        "+",
+        "-"
+      ],
+      "solution": [
+        16,
+        4,
+        3,
+        21,
+        8
+      ]
+    },
+    {
+      "target": 41,
+      "operators": [
+        "-",
+        "\u00d7",
+        "\u00f7",
+        "+"
+      ],
+      "solution": [
+        8,
+        3,
+        16,
+        4,
+        21
+      ]
+    },
+    {
+      "target": 84,
+      "operators": [
+        "-",
+        "\u00f7",
+        "+",
+        "\u00d7"
+      ],
+      "solution": [
+        4,
+        16,
+        3,
+        8,
+        21
+      ]
+    }
+  ],
+  "title": "Puzzle 37",
+  "gridSize": "3\u00d75 Nums"
+}

@@ -1,0 +1,62 @@
+{
+  "id": "numcross_medium_32",
+  "difficulty": "Medium",
+  "size": 3,
+  "rowTargets": [
+    56,
+    29,
+    49
+  ],
+  "colTargets": [
+    50,
+    48,
+    36
+  ],
+  "givens": [
+    [
+      null,
+      null,
+      null
+    ],
+    [
+      null,
+      null,
+      null
+    ],
+    [
+      null,
+      null,
+      null
+    ]
+  ],
+  "solution": [
+    [
+      25,
+      18,
+      13
+    ],
+    [
+      8,
+      9,
+      12
+    ],
+    [
+      17,
+      21,
+      11
+    ]
+  ],
+  "bank": [
+    25,
+    9,
+    17,
+    8,
+    12,
+    11,
+    18,
+    21,
+    13
+  ],
+  "title": "Puzzle 32",
+  "gridSize": "3\u00d73 Pro"
+}

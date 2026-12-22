@@ -1,0 +1,41 @@
+{
+  "id": "sum1000_easy_38",
+  "difficulty": "Easy",
+  "target": 500,
+  "bank": [
+    306,
+    125,
+    152,
+    294,
+    88,
+    331
+  ],
+  "equations": [
+    {
+      "base": 54,
+      "target": 500,
+      "solution": [
+        152,
+        294
+      ]
+    },
+    {
+      "base": 69,
+      "target": 500,
+      "solution": [
+        125,
+        306
+      ]
+    },
+    {
+      "base": 81,
+      "target": 500,
+      "solution": [
+        88,
+        331
+      ]
+    }
+  ],
+  "title": "Puzzle 38",
+  "gridSize": "3\u00d7500"
+}

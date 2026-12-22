@@ -1,0 +1,41 @@
+{
+  "id": "sum1000_easy_36",
+  "difficulty": "Easy",
+  "target": 500,
+  "bank": [
+    241,
+    235,
+    168,
+    183,
+    181,
+    244
+  ],
+  "equations": [
+    {
+      "base": 78,
+      "target": 500,
+      "solution": [
+        181,
+        241
+      ]
+    },
+    {
+      "base": 82,
+      "target": 500,
+      "solution": [
+        183,
+        235
+      ]
+    },
+    {
+      "base": 88,
+      "target": 500,
+      "solution": [
+        168,
+        244
+      ]
+    }
+  ],
+  "title": "Puzzle 36",
+  "gridSize": "3\u00d7500"
+}

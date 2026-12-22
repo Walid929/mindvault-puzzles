@@ -1,0 +1,85 @@
+{
+  "id": "numcross_hard_40",
+  "difficulty": "Hard",
+  "size": 4,
+  "rowTargets": [
+    31,
+    48,
+    55,
+    62
+  ],
+  "colTargets": [
+    29,
+    51,
+    39,
+    77
+  ],
+  "givens": [
+    [
+      4,
+      null,
+      null,
+      null
+    ],
+    [
+      9,
+      null,
+      11,
+      null
+    ],
+    [
+      null,
+      null,
+      null,
+      null
+    ],
+    [
+      null,
+      20,
+      null,
+      null
+    ]
+  ],
+  "solution": [
+    [
+      4,
+      2,
+      3,
+      22
+    ],
+    [
+      9,
+      13,
+      11,
+      15
+    ],
+    [
+      10,
+      16,
+      8,
+      21
+    ],
+    [
+      6,
+      20,
+      17,
+      19
+    ]
+  ],
+  "bank": [
+    21,
+    2,
+    16,
+    15,
+    6,
+    3,
+    13,
+    8,
+    17,
+    22,
+    10,
+    19
+  ],
+  "title": "Puzzle 40",
+  "gridSize": "4\u00d74 Grid"
+}

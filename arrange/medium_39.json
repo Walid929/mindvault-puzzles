@@ -1,0 +1,63 @@
+{
+  "id": "arrange_medium_39",
+  "difficulty": "Medium",
+  "numbers": [
+    15,
+    13,
+    12,
+    6,
+    2
+  ],
+  "rows": [
+    {
+      "target": 83,
+      "operators": [
+        "\u00f7",
+        "\u00d7",
+        "+",
+        "-"
+      ],
+      "solution": [
+        12,
+        2,
+        15,
+        6,
+        13
+      ]
+    },
+    {
+      "target": 42,
+      "operators": [
+        "\u00f7",
+        "\u00d7",
+        "-",
+        "+"
+      ],
+      "solution": [
+        6,
+        2,
+        13,
+        12,
+        15
+      ]
+    },
+    {
+      "target": 24,
+      "operators": [
+        "\u00f7",
+        "+",
+        "-",
+        "\u00d7"
+      ],
+      "solution": [
+        12,
+        2,
+        13,
+        15,
+        6
+      ]
+    }
+  ],
+  "title": "Puzzle 39",
+  "gridSize": "3\u00d75 Nums"
+}

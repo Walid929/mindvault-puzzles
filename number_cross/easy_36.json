@@ -1,0 +1,62 @@
+{
+  "id": "numcross_easy_36",
+  "difficulty": "Easy",
+  "size": 3,
+  "rowTargets": [
+    11,
+    14,
+    27
+  ],
+  "colTargets": [
+    12,
+    22,
+    18
+  ],
+  "givens": [
+    [
+      null,
+      null,
+      null
+    ],
+    [
+      null,
+      null,
+      null
+    ],
+    [
+      null,
+      null,
+      null
+    ]
+  ],
+  "solution": [
+    [
+      2,
+      8,
+      1
+    ],
+    [
+      4,
+      3,
+      7
+    ],
+    [
+      6,
+      11,
+      10
+    ]
+  ],
+  "bank": [
+    3,
+    11,
+    7,
+    6,
+    8,
+    4,
+    10,
+    1,
+    2
+  ],
+  "title": "Puzzle 36",
+  "gridSize": "3\u00d73 Grid"
+}

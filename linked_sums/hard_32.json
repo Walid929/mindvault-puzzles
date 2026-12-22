@@ -1,0 +1,241 @@
+{
+  "id": "linked_hard_32",
+  "difficulty": "Hard",
+  "lineTargets": [
+    197,
+    155,
+    130,
+    202,
+    153,
+    192
+  ],
+  "lines": [
+    [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    [
+      8,
+      9,
+      10,
+      11,
+      12
+    ],
+    [
+      16,
+      17,
+      18,
+      19,
+      20
+    ],
+    [
+      0,
+      5,
+      8,
+      13,
+      16
+    ],
+    [
+      2,
+      6,
+      10,
+      14,
+      18
+    ],
+    [
+      4,
+      7,
+      12,
+      15,
+      20
+    ]
+  ],
+  "nodes": [
+    {
+      "id": 0,
+      "row": 0,
+      "col": 0,
+      "isSlot": true,
+      "given": null,
+      "solution": 54
+    },
+    {
+      "id": 1,
+      "row": 0,
+      "col": 1,
+      "isSlot": false,
+      "given": 4,
+      "solution": 4
+    },
+    {
+      "id": 2,
+      "row": 0,
+      "col": 2,
+      "isSlot": true,
+      "given": null,
+      "solution": 36
+    },
+    {
+      "id": 3,
+      "row": 0,
+      "col": 3,
+      "isSlot": false,
+      "given": 47,
+      "solution": 47
+    },
+    {
+      "id": 4,
+      "row": 0,
+      "col": 4,
+      "isSlot": true,
+      "given": null,
+      "solution": 56
+    },
+    {
+      "id": 5,
+      "row": 1,
+      "col": 0,
+      "isSlot": false,
+      "given": 38,
+      "solution": 38
+    },
+    {
+      "id": 6,
+      "row": 1,
+      "col": 2,
+      "isSlot": true,
+      "given": null,
+      "solution": 3
+    },
+    {
+      "id": 7,
+      "row": 1,
+      "col": 4,
+      "isSlot": false,
+      "given": 35,
+      "solution": 35
+    },
+    {
+      "id": 8,
+      "row": 2,
+      "col": 0,
+      "isSlot": true,
+      "given": null,
+      "solution": 28
+    },
+    {
+      "id": 9,
+      "row": 2,
+      "col": 1,
+      "isSlot": false,
+      "given": 40,
+      "solution": 40
+    },
+    {
+      "id": 10,
+      "row": 2,
+      "col": 2,
+      "isSlot": true,
+      "given": null,
+      "solution": 66
+    },
+    {
+      "id": 11,
+      "row": 2,
+      "col": 3,
+      "isSlot": true,
+      "given": null,
+      "solution": 5
+    },
+    {
+      "id": 12,
+      "row": 2,
+      "col": 4,
+      "isSlot": true,
+      "given": null,
+      "solution": 16
+    },
+    {
+      "id": 13,
+      "row": 3,
+      "col": 0,
+      "isSlot": false,
+      "given": 51,
+      "solution": 51
+    },
+    {
+      "id": 14,
+      "row": 3,
+      "col": 2,
+      "isSlot": false,
+      "given": 26,
+      "solution": 26
+    },
+    {
+      "id": 15,
+      "row": 3,
+      "col": 4,
+      "isSlot": false,
+      "given": 68,
+      "solution": 68
+    },
+    {
+      "id": 16,
+      "row": 4,
+      "col": 0,
+      "isSlot": true,
+      "given": null,
+      "solution": 31
+    },
+    {
+      "id": 17,
+      "row": 4,
+      "col": 1,
+      "isSlot": false,
+      "given": 45,
+      "solution": 45
+    },
+    {
+      "id": 18,
+      "row": 4,
+      "col": 2,
+      "isSlot": true,
+      "given": null,
+      "solution": 22
+    },
+    {
+      "id": 19,
+      "row": 4,
+      "col": 3,
+      "isSlot": false,
+      "given": 15,
+      "solution": 15
+    },
+    {
+      "id": 20,
+      "row": 4,
+      "col": 4,
+      "isSlot": true,
+      "given": null,
+      "solution": 17
+    }
+  ],
+  "bank": [
+    28,
+    16,
+    17,
+    66,
+    54,
+    36,
+    5,
+    22,
+    3,
+    56,
+    31
+  ],
+  "title": "Puzzle 32",
+  "gridSize": "11 Slots"
+}

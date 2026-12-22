@@ -1,0 +1,51 @@
+{
+  "id": "sum1000_hard_33",
+  "difficulty": "Hard",
+  "target": 1000,
+  "bank": [
+    249,
+    641,
+    248,
+    260,
+    727,
+    610,
+    618,
+    215
+  ],
+  "equations": [
+    {
+      "base": 110,
+      "target": 1000,
+      "solution": [
+        249,
+        641
+      ]
+    },
+    {
+      "base": 25,
+      "target": 1000,
+      "solution": [
+        248,
+        727
+      ]
+    },
+    {
+      "base": 130,
+      "target": 1000,
+      "solution": [
+        260,
+        610
+      ]
+    },
+    {
+      "base": 167,
+      "target": 1000,
+      "solution": [
+        215,
+        618
+      ]
+    }
+  ],
+  "title": "Puzzle 33",
+  "gridSize": "4\u00d71000"
+}

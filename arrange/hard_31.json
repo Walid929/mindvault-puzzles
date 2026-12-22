@@ -1,0 +1,79 @@
+{
+  "id": "arrange_hard_31",
+  "difficulty": "Hard",
+  "numbers": [
+    30,
+    12,
+    7,
+    5,
+    3
+  ],
+  "rows": [
+    {
+      "target": 24,
+      "operators": [
+        "-",
+        "\u00d7",
+        "+",
+        "\u00f7"
+      ],
+      "solution": [
+        7,
+        5,
+        30,
+        12,
+        3
+      ]
+    },
+    {
+      "target": 76,
+      "operators": [
+        "\u00f7",
+        "\u00d7",
+        "+",
+        "-"
+      ],
+      "solution": [
+        30,
+        5,
+        12,
+        7,
+        3
+      ]
+    },
+    {
+      "target": 51,
+      "operators": [
+        "\u00f7",
+        "+",
+        "\u00d7",
+        "-"
+      ],
+      "solution": [
+        30,
+        5,
+        3,
+        7,
+        12
+      ]
+    },
+    {
+      "target": 5,
+      "operators": [
+        "-",
+        "\u00f7",
+        "+",
+        "\u00d7"
+      ],
+      "solution": [
+        12,
+        30,
+        3,
+        7,
+        5
+      ]
+    }
+  ],
+  "title": "Puzzle 31",
+  "gridSize": "4\u00d75 Nums"
+}

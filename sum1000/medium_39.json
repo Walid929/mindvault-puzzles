@@ -1,0 +1,41 @@
+{
+  "id": "sum1000_medium_39",
+  "difficulty": "Medium",
+  "target": 1000,
+  "bank": [
+    167,
+    702,
+    472,
+    382,
+    426,
+    555
+  ],
+  "equations": [
+    {
+      "base": 63,
+      "target": 1000,
+      "solution": [
+        382,
+        555
+      ]
+    },
+    {
+      "base": 131,
+      "target": 1000,
+      "solution": [
+        167,
+        702
+      ]
+    },
+    {
+      "base": 102,
+      "target": 1000,
+      "solution": [
+        426,
+        472
+      ]
+    }
+  ],
+  "title": "Puzzle 39",
+  "gridSize": "3\u00d71000"
+}

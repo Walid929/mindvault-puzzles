@@ -1,0 +1,41 @@
+{
+  "id": "sum1000_medium_35",
+  "difficulty": "Medium",
+  "target": 1000,
+  "bank": [
+    250,
+    629,
+    196,
+    187,
+    752,
+    729
+  ],
+  "equations": [
+    {
+      "base": 121,
+      "target": 1000,
+      "solution": [
+        250,
+        629
+      ]
+    },
+    {
+      "base": 75,
+      "target": 1000,
+      "solution": [
+        196,
+        729
+      ]
+    },
+    {
+      "base": 61,
+      "target": 1000,
+      "solution": [
+        187,
+        752
+      ]
+    }
+  ],
+  "title": "Puzzle 35",
+  "gridSize": "3\u00d71000"
+}

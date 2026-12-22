@@ -1,0 +1,62 @@
+{
+  "id": "numcross_medium_31",
+  "difficulty": "Medium",
+  "size": 3,
+  "rowTargets": [
+    27,
+    61,
+    54
+  ],
+  "colTargets": [
+    54,
+    38,
+    50
+  ],
+  "givens": [
+    [
+      null,
+      null,
+      null
+    ],
+    [
+      null,
+      null,
+      null
+    ],
+    [
+      null,
+      null,
+      null
+    ]
+  ],
+  "solution": [
+    [
+      9,
+      10,
+      8
+    ],
+    [
+      20,
+      22,
+      19
+    ],
+    [
+      25,
+      6,
+      23
+    ]
+  ],
+  "bank": [
+    10,
+    19,
+    25,
+    8,
+    22,
+    9,
+    6,
+    20,
+    23
+  ],
+  "title": "Puzzle 31",
+  "gridSize": "3\u00d73 Pro"
+}

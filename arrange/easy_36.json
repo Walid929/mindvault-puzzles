@@ -1,0 +1,56 @@
+{
+  "id": "arrange_easy_36",
+  "difficulty": "Easy",
+  "numbers": [
+    12,
+    7,
+    3,
+    2
+  ],
+  "rows": [
+    {
+      "target": 28,
+      "operators": [
+        "\u00d7",
+        "-",
+        "+"
+      ],
+      "solution": [
+        2,
+        12,
+        3,
+        7
+      ]
+    },
+    {
+      "target": 51,
+      "operators": [
+        "-",
+        "+",
+        "\u00d7"
+      ],
+      "solution": [
+        12,
+        2,
+        7,
+        3
+      ]
+    },
+    {
+      "target": 103,
+      "operators": [
+        "+",
+        "\u00d7",
+        "-"
+      ],
+      "solution": [
+        12,
+        3,
+        7,
+        2
+      ]
+    }
+  ],
+  "title": "Puzzle 36",
+  "gridSize": "3\u00d74 Nums"
+}

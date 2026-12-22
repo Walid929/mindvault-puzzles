@@ -1,0 +1,85 @@
+{
+  "id": "numcross_hard_31",
+  "difficulty": "Hard",
+  "size": 4,
+  "rowTargets": [
+    52,
+    37,
+    48,
+    60
+  ],
+  "colTargets": [
+    77,
+    63,
+    26,
+    31
+  ],
+  "givens": [
+    [
+      null,
+      9,
+      null,
+      null
+    ],
+    [
+      null,
+      null,
+      3,
+      null
+    ],
+    [
+      22,
+      null,
+      null,
+      null
+    ],
+    [
+      null,
+      null,
+      null,
+      10
+    ]
+  ],
+  "solution": [
+    [
+      24,
+      9,
+      7,
+      12
+    ],
+    [
+      18,
+      11,
+      3,
+      5
+    ],
+    [
+      22,
+      20,
+      2,
+      4
+    ],
+    [
+      13,
+      23,
+      14,
+      10
+    ]
+  ],
+  "bank": [
+    23,
+    13,
+    24,
+    5,
+    14,
+    12,
+    20,
+    7,
+    4,
+    18,
+    11,
+    2
+  ],
+  "title": "Puzzle 31",
+  "gridSize": "4\u00d74 Grid"
+}

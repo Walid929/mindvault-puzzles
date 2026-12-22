@@ -1,0 +1,41 @@
+{
+  "id": "sum1000_easy_34",
+  "difficulty": "Easy",
+  "target": 500,
+  "bank": [
+    172,
+    314,
+    117,
+    309,
+    236,
+    177
+  ],
+  "equations": [
+    {
+      "base": 19,
+      "target": 500,
+      "solution": [
+        172,
+        309
+      ]
+    },
+    {
+      "base": 69,
+      "target": 500,
+      "solution": [
+        117,
+        314
+      ]
+    },
+    {
+      "base": 87,
+      "target": 500,
+      "solution": [
+        177,
+        236
+      ]
+    }
+  ],
+  "title": "Puzzle 34",
+  "gridSize": "3\u00d7500"
+}

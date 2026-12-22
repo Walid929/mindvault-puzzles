@@ -1,0 +1,41 @@
+{
+  "id": "sum1000_medium_37",
+  "difficulty": "Medium",
+  "target": 1000,
+  "bank": [
+    227,
+    741,
+    538,
+    442,
+    305,
+    603
+  ],
+  "equations": [
+    {
+      "base": 32,
+      "target": 1000,
+      "solution": [
+        227,
+        741
+      ]
+    },
+    {
+      "base": 92,
+      "target": 1000,
+      "solution": [
+        305,
+        603
+      ]
+    },
+    {
+      "base": 20,
+      "target": 1000,
+      "solution": [
+        442,
+        538
+      ]
+    }
+  ],
+  "title": "Puzzle 37",
+  "gridSize": "3\u00d71000"
+}

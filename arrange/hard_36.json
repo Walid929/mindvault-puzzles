@@ -1,0 +1,79 @@
+{
+  "id": "arrange_hard_36",
+  "difficulty": "Hard",
+  "numbers": [
+    32,
+    25,
+    19,
+    18,
+    2
+  ],
+  "rows": [
+    {
+      "target": 86,
+      "operators": [
+        "-",
+        "\u00d7",
+        "\u00f7",
+        "+"
+      ],
+      "solution": [
+        25,
+        19,
+        18,
+        2,
+        32
+      ]
+    },
+    {
+      "target": 238,
+      "operators": [
+        "\u00f7",
+        "\u00d7",
+        "-",
+        "+"
+      ],
+      "solution": [
+        18,
+        2,
+        25,
+        19,
+        32
+      ]
+    },
+    {
+      "target": 311,
+      "operators": [
+        "\u00f7",
+        "\u00d7",
+        "+",
+        "-"
+      ],
+      "solution": [
+        32,
+        2,
+        19,
+        25,
+        18
+      ]
+    },
+    {
+      "target": 105,
+      "operators": [
+        "-",
+        "\u00d7",
+        "+",
+        "\u00f7"
+      ],
+      "solution": [
+        25,
+        19,
+        32,
+        18,
+        2
+      ]
+    }
+  ],
+  "title": "Puzzle 36",
+  "gridSize": "4\u00d75 Nums"
+}

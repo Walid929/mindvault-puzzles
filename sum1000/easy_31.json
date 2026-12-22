@@ -1,0 +1,41 @@
+{
+  "id": "sum1000_easy_31",
+  "difficulty": "Easy",
+  "target": 500,
+  "bank": [
+    152,
+    95,
+    325,
+    321,
+    167,
+    265
+  ],
+  "equations": [
+    {
+      "base": 80,
+      "target": 500,
+      "solution": [
+        95,
+        325
+      ]
+    },
+    {
+      "base": 12,
+      "target": 500,
+      "solution": [
+        167,
+        321
+      ]
+    },
+    {
+      "base": 83,
+      "target": 500,
+      "solution": [
+        152,
+        265
+      ]
+    }
+  ],
+  "title": "Puzzle 31",
+  "gridSize": "3\u00d7500"
+}

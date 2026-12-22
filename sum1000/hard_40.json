@@ -1,0 +1,51 @@
+{
+  "id": "sum1000_hard_40",
+  "difficulty": "Hard",
+  "target": 1000,
+  "bank": [
+    227,
+    742,
+    518,
+    536,
+    248,
+    232,
+    669,
+    370
+  ],
+  "equations": [
+    {
+      "base": 104,
+      "target": 1000,
+      "solution": [
+        227,
+        669
+      ]
+    },
+    {
+      "base": 26,
+      "target": 1000,
+      "solution": [
+        232,
+        742
+      ]
+    },
+    {
+      "base": 216,
+      "target": 1000,
+      "solution": [
+        248,
+        536
+      ]
+    },
+    {
+      "base": 112,
+      "target": 1000,
+      "solution": [
+        370,
+        518
+      ]
+    }
+  ],
+  "title": "Puzzle 40",
+  "gridSize": "4\u00d71000"
+}

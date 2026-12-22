@@ -1,0 +1,41 @@
+{
+  "id": "sum1000_easy_39",
+  "difficulty": "Easy",
+  "target": 500,
+  "bank": [
+    144,
+    339,
+    284,
+    347,
+    140,
+    196
+  ],
+  "equations": [
+    {
+      "base": 20,
+      "target": 500,
+      "solution": [
+        196,
+        284
+      ]
+    },
+    {
+      "base": 17,
+      "target": 500,
+      "solution": [
+        144,
+        339
+      ]
+    },
+    {
+      "base": 13,
+      "target": 500,
+      "solution": [
+        140,
+        347
+      ]
+    }
+  ],
+  "title": "Puzzle 39",
+  "gridSize": "3\u00d7500"
+}

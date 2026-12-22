@@ -1,0 +1,63 @@
+{
+  "id": "arrange_medium_33",
+  "difficulty": "Medium",
+  "numbers": [
+    20,
+    12,
+    8,
+    6,
+    2
+  ],
+  "rows": [
+    {
+      "target": 46,
+      "operators": [
+        "\u00f7",
+        "\u00d7",
+        "-",
+        "+"
+      ],
+      "solution": [
+        12,
+        6,
+        20,
+        2,
+        8
+      ]
+    },
+    {
+      "target": 28,
+      "operators": [
+        "-",
+        "\u00d7",
+        "+",
+        "\u00f7"
+      ],
+      "solution": [
+        20,
+        12,
+        6,
+        8,
+        2
+      ]
+    },
+    {
+      "target": 44,
+      "operators": [
+        "\u00f7",
+        "-",
+        "\u00d7",
+        "+"
+      ],
+      "solution": [
+        20,
+        2,
+        6,
+        8,
+        12
+      ]
+    }
+  ],
+  "title": "Puzzle 33",
+  "gridSize": "3\u00d75 Nums"
+}

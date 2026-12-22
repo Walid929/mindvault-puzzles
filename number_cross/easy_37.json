@@ -1,0 +1,62 @@
+{
+  "id": "numcross_easy_37",
+  "difficulty": "Easy",
+  "size": 3,
+  "rowTargets": [
+    23,
+    29,
+    15
+  ],
+  "colTargets": [
+    34,
+    15,
+    18
+  ],
+  "givens": [
+    [
+      null,
+      null,
+      null
+    ],
+    [
+      null,
+      null,
+      null
+    ],
+    [
+      null,
+      null,
+      null
+    ]
+  ],
+  "solution": [
+    [
+      10,
+      8,
+      5
+    ],
+    [
+      13,
+      4,
+      12
+    ],
+    [
+      11,
+      3,
+      1
+    ]
+  ],
+  "bank": [
+    4,
+    1,
+    11,
+    5,
+    8,
+    3,
+    13,
+    10,
+    12
+  ],
+  "title": "Puzzle 37",
+  "gridSize": "3\u00d73 Grid"
+}

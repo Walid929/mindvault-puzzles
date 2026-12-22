@@ -1,0 +1,56 @@
+{
+  "id": "arrange_easy_31",
+  "difficulty": "Easy",
+  "numbers": [
+    8,
+    6,
+    3,
+    2
+  ],
+  "rows": [
+    {
+      "target": 7,
+      "operators": [
+        "-",
+        "\u00d7",
+        "+"
+      ],
+      "solution": [
+        8,
+        6,
+        2,
+        3
+      ]
+    },
+    {
+      "target": 19,
+      "operators": [
+        "\u00d7",
+        "+",
+        "-"
+      ],
+      "solution": [
+        8,
+        2,
+        6,
+        3
+      ]
+    },
+    {
+      "target": 49,
+      "operators": [
+        "\u00d7",
+        "-",
+        "+"
+      ],
+      "solution": [
+        6,
+        8,
+        2,
+        3
+      ]
+    }
+  ],
+  "title": "Puzzle 31",
+  "gridSize": "3\u00d74 Nums"
+}

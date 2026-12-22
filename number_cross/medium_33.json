@@ -1,0 +1,62 @@
+{
+  "id": "numcross_medium_33",
+  "difficulty": "Medium",
+  "size": 3,
+  "rowTargets": [
+    43,
+    53,
+    51
+  ],
+  "colTargets": [
+    50,
+    40,
+    57
+  ],
+  "givens": [
+    [
+      null,
+      null,
+      null
+    ],
+    [
+      null,
+      null,
+      null
+    ],
+    [
+      null,
+      null,
+      null
+    ]
+  ],
+  "solution": [
+    [
+      19,
+      10,
+      14
+    ],
+    [
+      22,
+      6,
+      25
+    ],
+    [
+      9,
+      24,
+      18
+    ]
+  ],
+  "bank": [
+    14,
+    19,
+    24,
+    6,
+    25,
+    22,
+    18,
+    9,
+    10
+  ],
+  "title": "Puzzle 33",
+  "gridSize": "3\u00d73 Pro"
+}

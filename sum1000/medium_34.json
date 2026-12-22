@@ -1,0 +1,41 @@
+{
+  "id": "sum1000_medium_34",
+  "difficulty": "Medium",
+  "target": 1000,
+  "bank": [
+    263,
+    629,
+    371,
+    327,
+    531,
+    622
+  ],
+  "equations": [
+    {
+      "base": 98,
+      "target": 1000,
+      "solution": [
+        371,
+        531
+      ]
+    },
+    {
+      "base": 51,
+      "target": 1000,
+      "solution": [
+        327,
+        622
+      ]
+    },
+    {
+      "base": 108,
+      "target": 1000,
+      "solution": [
+        263,
+        629
+      ]
+    }
+  ],
+  "title": "Puzzle 34",
+  "gridSize": "3\u00d71000"
+}

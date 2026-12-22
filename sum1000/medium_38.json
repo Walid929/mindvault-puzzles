@@ -1,0 +1,41 @@
+{
+  "id": "sum1000_medium_38",
+  "difficulty": "Medium",
+  "target": 1000,
+  "bank": [
+    657,
+    326,
+    588,
+    444,
+    525,
+    314
+  ],
+  "equations": [
+    {
+      "base": 29,
+      "target": 1000,
+      "solution": [
+        314,
+        657
+      ]
+    },
+    {
+      "base": 86,
+      "target": 1000,
+      "solution": [
+        326,
+        588
+      ]
+    },
+    {
+      "base": 31,
+      "target": 1000,
+      "solution": [
+        444,
+        525
+      ]
+    }
+  ],
+  "title": "Puzzle 38",
+  "gridSize": "3\u00d71000"
+}

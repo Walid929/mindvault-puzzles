@@ -1,0 +1,79 @@
+{
+  "id": "arrange_hard_40",
+  "difficulty": "Hard",
+  "numbers": [
+    28,
+    22,
+    18,
+    7,
+    4
+  ],
+  "rows": [
+    {
+      "target": 77,
+      "operators": [
+        "\u00f7",
+        "-",
+        "+",
+        "\u00d7"
+      ],
+      "solution": [
+        28,
+        4,
+        18,
+        22,
+        7
+      ]
+    },
+    {
+      "target": 21,
+      "operators": [
+        "\u00f7",
+        "+",
+        "-",
+        "\u00d7"
+      ],
+      "solution": [
+        28,
+        4,
+        18,
+        22,
+        7
+      ]
+    },
+    {
+      "target": 78,
+      "operators": [
+        "-",
+        "\u00f7",
+        "\u00d7",
+        "+"
+      ],
+      "solution": [
+        18,
+        4,
+        7,
+        28,
+        22
+      ]
+    },
+    {
+      "target": 72,
+      "operators": [
+        "-",
+        "\u00d7",
+        "\u00f7",
+        "+"
+      ],
+      "solution": [
+        18,
+        4,
+        22,
+        7,
+        28
+      ]
+    }
+  ],
+  "title": "Puzzle 40",
+  "gridSize": "4\u00d75 Nums"
+}

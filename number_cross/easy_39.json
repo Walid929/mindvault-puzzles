@@ -1,0 +1,62 @@
+{
+  "id": "numcross_easy_39",
+  "difficulty": "Easy",
+  "size": 3,
+  "rowTargets": [
+    18,
+    23,
+    27
+  ],
+  "colTargets": [
+    31,
+    20,
+    17
+  ],
+  "givens": [
+    [
+      null,
+      null,
+      null
+    ],
+    [
+      null,
+      null,
+      null
+    ],
+    [
+      null,
+      null,
+      null
+    ]
+  ],
+  "solution": [
+    [
+      12,
+      2,
+      4
+    ],
+    [
+      8,
+      5,
+      10
+    ],
+    [
+      11,
+      13,
+      3
+    ]
+  ],
+  "bank": [
+    5,
+    11,
+    3,
+    8,
+    4,
+    12,
+    13,
+    10,
+    2
+  ],
+  "title": "Puzzle 39",
+  "gridSize": "3\u00d73 Grid"
+}

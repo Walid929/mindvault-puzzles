@@ -1,0 +1,56 @@
+{
+  "id": "arrange_easy_35",
+  "difficulty": "Easy",
+  "numbers": [
+    15,
+    9,
+    6,
+    3
+  ],
+  "rows": [
+    {
+      "target": 30,
+      "operators": [
+        "+",
+        "\u00d7",
+        "-"
+      ],
+      "solution": [
+        6,
+        9,
+        3,
+        15
+      ]
+    },
+    {
+      "target": 48,
+      "operators": [
+        "-",
+        "\u00d7",
+        "+"
+      ],
+      "solution": [
+        9,
+        6,
+        15,
+        3
+      ]
+    },
+    {
+      "target": 18,
+      "operators": [
+        "\u00d7",
+        "+",
+        "-"
+      ],
+      "solution": [
+        9,
+        3,
+        6,
+        15
+      ]
+    }
+  ],
+  "title": "Puzzle 35",
+  "gridSize": "3\u00d74 Nums"
+}

@@ -1,0 +1,79 @@
+{
+  "id": "arrange_hard_32",
+  "difficulty": "Hard",
+  "numbers": [
+    17,
+    14,
+    11,
+    8,
+    2
+  ],
+  "rows": [
+    {
+      "target": 6,
+      "operators": [
+        "\u00f7",
+        "-",
+        "\u00d7",
+        "+"
+      ],
+      "solution": [
+        14,
+        2,
+        8,
+        11,
+        17
+      ]
+    },
+    {
+      "target": 29,
+      "operators": [
+        "-",
+        "\u00d7",
+        "\u00f7",
+        "+"
+      ],
+      "solution": [
+        14,
+        11,
+        8,
+        2,
+        17
+      ]
+    },
+    {
+      "target": 68,
+      "operators": [
+        "\u00f7",
+        "\u00d7",
+        "+",
+        "-"
+      ],
+      "solution": [
+        14,
+        2,
+        11,
+        8,
+        17
+      ]
+    },
+    {
+      "target": 46,
+      "operators": [
+        "-",
+        "\u00d7",
+        "+",
+        "\u00f7"
+      ],
+      "solution": [
+        17,
+        11,
+        14,
+        8,
+        2
+      ]
+    }
+  ],
+  "title": "Puzzle 32",
+  "gridSize": "4\u00d75 Nums"
+}

@@ -1,0 +1,51 @@
+{
+  "id": "sum1000_hard_32",
+  "difficulty": "Hard",
+  "target": 1000,
+  "bank": [
+    199,
+    505,
+    323,
+    472,
+    207,
+    749,
+    668,
+    329
+  ],
+  "equations": [
+    {
+      "base": 166,
+      "target": 1000,
+      "solution": [
+        329,
+        505
+      ]
+    },
+    {
+      "base": 44,
+      "target": 1000,
+      "solution": [
+        207,
+        749
+      ]
+    },
+    {
+      "base": 205,
+      "target": 1000,
+      "solution": [
+        323,
+        472
+      ]
+    },
+    {
+      "base": 133,
+      "target": 1000,
+      "solution": [
+        199,
+        668
+      ]
+    }
+  ],
+  "title": "Puzzle 32",
+  "gridSize": "4\u00d71000"
+}

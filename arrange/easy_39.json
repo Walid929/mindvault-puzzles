@@ -1,0 +1,56 @@
+{
+  "id": "arrange_easy_39",
+  "difficulty": "Easy",
+  "numbers": [
+    11,
+    10,
+    8,
+    3
+  ],
+  "rows": [
+    {
+      "target": 99,
+      "operators": [
+        "+",
+        "\u00d7",
+        "-"
+      ],
+      "solution": [
+        3,
+        8,
+        10,
+        11
+      ]
+    },
+    {
+      "target": 115,
+      "operators": [
+        "\u00d7",
+        "-",
+        "+"
+      ],
+      "solution": [
+        11,
+        10,
+        3,
+        8
+      ]
+    },
+    {
+      "target": 67,
+      "operators": [
+        "-",
+        "\u00d7",
+        "+"
+      ],
+      "solution": [
+        10,
+        3,
+        8,
+        11
+      ]
+    }
+  ],
+  "title": "Puzzle 39",
+  "gridSize": "3\u00d74 Nums"
+}

@@ -1,0 +1,258 @@
+{
+  "id": "hashi_hard_34",
+  "difficulty": "Hard",
+  "size": 11,
+  "islands": [
+    {
+      "id": 0,
+      "row": 0,
+      "col": 0,
+      "target": 3
+    },
+    {
+      "id": 1,
+      "row": 0,
+      "col": 2,
+      "target": 5
+    },
+    {
+      "id": 2,
+      "row": 0,
+      "col": 6,
+      "target": 5
+    },
+    {
+      "id": 3,
+      "row": 0,
+      "col": 8,
+      "target": 2
+    },
+    {
+      "id": 4,
+      "row": 2,
+      "col": 3,
+      "target": 3
+    },
+    {
+      "id": 5,
+      "row": 2,
+      "col": 6,
+      "target": 4
+    },
+    {
+      "id": 6,
+      "row": 2,
+      "col": 10,
+      "target": 3
+    },
+    {
+      "id": 7,
+      "row": 3,
+      "col": 5,
+      "target": 2
+    },
+    {
+      "id": 8,
+      "row": 3,
+      "col": 7,
+      "target": 6
+    },
+    {
+      "id": 9,
+      "row": 3,
+      "col": 9,
+      "target": 4
+    },
+    {
+      "id": 10,
+      "row": 4,
+      "col": 0,
+      "target": 6
+    },
+    {
+      "id": 11,
+      "row": 4,
+      "col": 2,
+      "target": 5
+    },
+    {
+      "id": 12,
+      "row": 5,
+      "col": 10,
+      "target": 3
+    },
+    {
+      "id": 13,
+      "row": 6,
+      "col": 7,
+      "target": 2
+    },
+    {
+      "id": 14,
+      "row": 7,
+      "col": 3,
+      "target": 2
+    },
+    {
+      "id": 15,
+      "row": 8,
+      "col": 0,
+      "target": 4
+    },
+    {
+      "id": 16,
+      "row": 8,
+      "col": 2,
+      "target": 4
+    },
+    {
+      "id": 17,
+      "row": 8,
+      "col": 9,
+      "target": 4
+    },
+    {
+      "id": 18,
+      "row": 9,
+      "col": 1,
+      "target": 1
+    },
+    {
+      "id": 19,
+      "row": 9,
+      "col": 5,
+      "target": 2
+    },
+    {
+      "id": 20,
+      "row": 9,
+      "col": 10,
+      "target": 3
+    },
+    {
+      "id": 21,
+      "row": 10,
+      "col": 0,
+      "target": 1
+    }
+  ],
+  "solution": [
+    {
+      "from": 0,
+      "to": 1,
+      "count": 1
+    },
+    {
+      "from": 0,
+      "to": 10,
+      "count": 2
+    },
+    {
+      "from": 1,
+      "to": 2,
+      "count": 2
+    },
+    {
+      "from": 1,
+      "to": 11,
+      "count": 2
+    },
+    {
+      "from": 2,
+      "to": 3,
+      "count": 2
+    },
+    {
+      "from": 2,
+      "to": 5,
+      "count": 1
+    },
+    {
+      "from": 4,
+      "to": 5,
+      "count": 1
+    },
+    {
+      "from": 4,
+      "to": 14,
+      "count": 2
+    },
+    {
+      "from": 5,
+      "to": 6,
+      "count": 2
+    },
+    {
+      "from": 6,
+      "to": 12,
+      "count": 1
+    },
+    {
+      "from": 7,
+      "to": 8,
+      "count": 2
+    },
+    {
+      "from": 8,
+      "to": 9,
+      "count": 2
+    },
+    {
+      "from": 8,
+      "to": 13,
+      "count": 2
+    },
+    {
+      "from": 9,
+      "to": 17,
+      "count": 2
+    },
+    {
+      "from": 10,
+      "to": 11,
+      "count": 2
+    },
+    {
+      "from": 10,
+      "to": 15,
+      "count": 2
+    },
+    {
+      "from": 11,
+      "to": 16,
+      "count": 1
+    },
+    {
+      "from": 12,
+      "to": 20,
+      "count": 2
+    },
+    {
+      "from": 15,
+      "to": 16,
+      "count": 1
+    },
+    {
+      "from": 15,
+      "to": 21,
+      "count": 1
+    },
+    {
+      "from": 16,
+      "to": 17,
+      "count": 2
+    },
+    {
+      "from": 18,
+      "to": 19,
+      "count": 1
+    },
+    {
+      "from": 19,
+      "to": 20,
+      "count": 1
+    }
+  ],
+  "title": "Puzzle 34",
+  "gridSize": "11\u00d711"
+}

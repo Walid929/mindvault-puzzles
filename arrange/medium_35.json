@@ -1,0 +1,63 @@
+{
+  "id": "arrange_medium_35",
+  "difficulty": "Medium",
+  "numbers": [
+    22,
+    16,
+    15,
+    12,
+    2
+  ],
+  "rows": [
+    {
+      "target": 425,
+      "operators": [
+        "\u00f7",
+        "+",
+        "\u00d7",
+        "-"
+      ],
+      "solution": [
+        16,
+        2,
+        12,
+        22,
+        15
+      ]
+    },
+    {
+      "target": 225,
+      "operators": [
+        "\u00f7",
+        "-",
+        "+",
+        "\u00d7"
+      ],
+      "solution": [
+        22,
+        2,
+        12,
+        16,
+        15
+      ]
+    },
+    {
+      "target": 28,
+      "operators": [
+        "-",
+        "\u00d7",
+        "\u00f7",
+        "+"
+      ],
+      "solution": [
+        16,
+        15,
+        12,
+        2,
+        22
+      ]
+    }
+  ],
+  "title": "Puzzle 35",
+  "gridSize": "3\u00d75 Nums"
+}

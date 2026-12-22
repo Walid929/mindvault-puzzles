@@ -1,0 +1,41 @@
+{
+  "id": "sum1000_medium_36",
+  "difficulty": "Medium",
+  "target": 1000,
+  "bank": [
+    272,
+    330,
+    690,
+    208,
+    651,
+    524
+  ],
+  "equations": [
+    {
+      "base": 141,
+      "target": 1000,
+      "solution": [
+        208,
+        651
+      ]
+    },
+    {
+      "base": 38,
+      "target": 1000,
+      "solution": [
+        272,
+        690
+      ]
+    },
+    {
+      "base": 146,
+      "target": 1000,
+      "solution": [
+        330,
+        524
+      ]
+    }
+  ],
+  "title": "Puzzle 36",
+  "gridSize": "3\u00d71000"
+}

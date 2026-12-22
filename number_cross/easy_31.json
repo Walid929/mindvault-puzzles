@@ -1,0 +1,62 @@
+{
+  "id": "numcross_easy_31",
+  "difficulty": "Easy",
+  "size": 3,
+  "rowTargets": [
+    15,
+    25,
+    32
+  ],
+  "colTargets": [
+    21,
+    33,
+    18
+  ],
+  "givens": [
+    [
+      null,
+      null,
+      null
+    ],
+    [
+      null,
+      null,
+      null
+    ],
+    [
+      null,
+      null,
+      null
+    ]
+  ],
+  "solution": [
+    [
+      3,
+      10,
+      2
+    ],
+    [
+      5,
+      11,
+      9
+    ],
+    [
+      13,
+      12,
+      7
+    ]
+  ],
+  "bank": [
+    13,
+    7,
+    9,
+    12,
+    10,
+    5,
+    2,
+    11,
+    3
+  ],
+  "title": "Puzzle 31",
+  "gridSize": "3\u00d73 Grid"
+}

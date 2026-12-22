@@ -1,0 +1,62 @@
+{
+  "id": "numcross_medium_34",
+  "difficulty": "Medium",
+  "size": 3,
+  "rowTargets": [
+    32,
+    49,
+    42
+  ],
+  "colTargets": [
+    23,
+    46,
+    54
+  ],
+  "givens": [
+    [
+      null,
+      null,
+      null
+    ],
+    [
+      null,
+      null,
+      null
+    ],
+    [
+      null,
+      null,
+      null
+    ]
+  ],
+  "solution": [
+    [
+      9,
+      7,
+      16
+    ],
+    [
+      6,
+      20,
+      23
+    ],
+    [
+      8,
+      19,
+      15
+    ]
+  ],
+  "bank": [
+    23,
+    7,
+    6,
+    19,
+    8,
+    15,
+    9,
+    16,
+    20
+  ],
+  "title": "Puzzle 34",
+  "gridSize": "3\u00d73 Pro"
+}

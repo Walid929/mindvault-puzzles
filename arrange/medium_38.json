@@ -1,0 +1,63 @@
+{
+  "id": "arrange_medium_38",
+  "difficulty": "Medium",
+  "numbers": [
+    20,
+    19,
+    16,
+    6,
+    2
+  ],
+  "rows": [
+    {
+      "target": 53,
+      "operators": [
+        "\u00f7",
+        "\u00d7",
+        "-",
+        "+"
+      ],
+      "solution": [
+        6,
+        2,
+        19,
+        20,
+        16
+      ]
+    },
+    {
+      "target": 288,
+      "operators": [
+        "\u00f7",
+        "+",
+        "\u00d7",
+        "-"
+      ],
+      "solution": [
+        20,
+        2,
+        6,
+        19,
+        16
+      ]
+    },
+    {
+      "target": 141,
+      "operators": [
+        "-",
+        "\u00d7",
+        "+",
+        "\u00f7"
+      ],
+      "solution": [
+        20,
+        6,
+        19,
+        16,
+        2
+      ]
+    }
+  ],
+  "title": "Puzzle 38",
+  "gridSize": "3\u00d75 Nums"
+}

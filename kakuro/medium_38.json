@@ -1,0 +1,284 @@
+{
+  "id": "medium_38",
+  "difficulty": "Medium",
+  "rows": 8,
+  "cols": 8,
+  "grid": [
+    [
+      {
+        "type": "block"
+      },
+      {
+        "type": "block"
+      },
+      {
+        "type": "clue",
+        "down": 37
+      },
+      {
+        "type": "clue",
+        "down": 17
+      },
+      {
+        "type": "block"
+      },
+      {
+        "type": "clue",
+        "down": 9
+      },
+      {
+        "type": "clue",
+        "down": 36
+      },
+      {
+        "type": "clue",
+        "down": 13
+      }
+    ],
+    [
+      {
+        "type": "block"
+      },
+      {
+        "type": "clue",
+        "across": 13,
+        "down": 6
+      },
+      {
+        "type": "input",
+        "solution": 5
+      },
+      {
+        "type": "input",
+        "solution": 8
+      },
+      {
+        "type": "clue",
+        "across": 19,
+        "down": 9
+      },
+      {
+        "type": "input",
+        "solution": 9
+      },
+      {
+        "type": "input",
+        "solution": 6
+      },
+      {
+        "type": "input",
+        "solution": 4
+      }
+    ],
+    [
+      {
+        "type": "clue",
+        "across": 19
+      },
+      {
+        "type": "input",
+        "solution": 5
+      },
+      {
+        "type": "input",
+        "solution": 4
+      },
+      {
+        "type": "input",
+        "solution": 9
+      },
+      {
+        "type": "input",
+        "solution": 1
+      },
+      {
+        "type": "clue",
+        "across": 15,
+        "down": 13
+      },
+      {
+        "type": "input",
+        "solution": 9
+      },
+      {
+        "type": "input",
+        "solution": 6
+      }
+    ],
+    [
+      {
+        "type": "clue",
+        "across": 4
+      },
+      {
+        "type": "input",
+        "solution": 1
+      },
+      {
+        "type": "input",
+        "solution": 3
+      },
+      {
+        "type": "clue",
+        "across": 19,
+        "down": 5
+      },
+      {
+        "type": "input",
+        "solution": 8
+      },
+      {
+        "type": "input",
+        "solution": 7
+      },
+      {
+        "type": "input",
+        "solution": 1
+      },
+      {
+        "type": "input",
+        "solution": 3
+      }
+    ],
+    [
+      {
+        "type": "block"
+      },
+      {
+        "type": "clue",
+        "across": 11,
+        "down": 10
+      },
+      {
+        "type": "input",
+        "solution": 9
+      },
+      {
+        "type": "input",
+        "solution": 2
+      },
+      {
+        "type": "clue",
+        "across": 14,
+        "down": 12
+      },
+      {
+        "type": "input",
+        "solution": 6
+      },
+      {
+        "type": "input",
+        "solution": 8
+      },
+      {
+        "type": "clue",
+        "down": 17
+      }
+    ],
+    [
+      {
+        "type": "clue",
+        "across": 19
+      },
+      {
+        "type": "input",
+        "solution": 1
+      },
+      {
+        "type": "input",
+        "solution": 7
+      },
+      {
+        "type": "input",
+        "solution": 3
+      },
+      {
+        "type": "input",
+        "solution": 8
+      },
+      {
+        "type": "clue",
+        "across": 10,
+        "down": 3
+      },
+      {
+        "type": "input",
+        "solution": 2
+      },
+      {
+        "type": "input",
+        "solution": 8
+      }
+    ],
+    [
+      {
+        "type": "clue",
+        "across": 14
+      },
+      {
+        "type": "input",
+        "solution": 6
+      },
+      {
+        "type": "input",
+        "solution": 8
+      },
+      {
+        "type": "clue",
+        "across": 18,
+        "down": 5
+      },
+      {
+        "type": "input",
+        "solution": 4
+      },
+      {
+        "type": "input",
+        "solution": 2
+      },
+      {
+        "type": "input",
+        "solution": 3
+      },
+      {
+        "type": "input",
+        "solution": 9
+      }
+    ],
+    [
+      {
+        "type": "clue",
+        "across": 9
+      },
+      {
+        "type": "input",
+        "solution": 3
+      },
+      {
+        "type": "input",
+        "solution": 1
+      },
+      {
+        "type": "input",
+        "solution": 5
+      },
+      {
+        "type": "clue",
+        "across": 8
+      },
+      {
+        "type": "input",
+        "solution": 1
+      },
+      {
+        "type": "input",
+        "solution": 7
+      },
+      {
+        "type": "block"
+      }
+    ]
+  ],
+  "title": "Puzzle 38",
+  "gridSize": "8\u00d78"
+}

@@ -1,0 +1,62 @@
+{
+  "id": "numcross_medium_38",
+  "difficulty": "Medium",
+  "size": 3,
+  "rowTargets": [
+    48,
+    59,
+    35
+  ],
+  "colTargets": [
+    57,
+    31,
+    54
+  ],
+  "givens": [
+    [
+      null,
+      null,
+      null
+    ],
+    [
+      null,
+      null,
+      null
+    ],
+    [
+      null,
+      null,
+      null
+    ]
+  ],
+  "solution": [
+    [
+      17,
+      6,
+      25
+    ],
+    [
+      21,
+      18,
+      20
+    ],
+    [
+      19,
+      7,
+      9
+    ]
+  ],
+  "bank": [
+    18,
+    20,
+    9,
+    25,
+    19,
+    6,
+    21,
+    17,
+    7
+  ],
+  "title": "Puzzle 38",
+  "gridSize": "3\u00d73 Pro"
+}

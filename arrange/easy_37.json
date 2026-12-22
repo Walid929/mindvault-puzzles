@@ -1,0 +1,56 @@
+{
+  "id": "arrange_easy_37",
+  "difficulty": "Easy",
+  "numbers": [
+    13,
+    12,
+    5,
+    2
+  ],
+  "rows": [
+    {
+      "target": 15,
+      "operators": [
+        "+",
+        "-",
+        "\u00d7"
+      ],
+      "solution": [
+        13,
+        2,
+        12,
+        5
+      ]
+    },
+    {
+      "target": 8,
+      "operators": [
+        "-",
+        "+",
+        "\u00d7"
+      ],
+      "solution": [
+        12,
+        13,
+        5,
+        2
+      ]
+    },
+    {
+      "target": 11,
+      "operators": [
+        "\u00d7",
+        "-",
+        "+"
+      ],
+      "solution": [
+        5,
+        2,
+        12,
+        13
+      ]
+    }
+  ],
+  "title": "Puzzle 37",
+  "gridSize": "3\u00d74 Nums"
+}

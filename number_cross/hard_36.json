@@ -1,0 +1,85 @@
+{
+  "id": "numcross_hard_36",
+  "difficulty": "Hard",
+  "size": 4,
+  "rowTargets": [
+    63,
+    56,
+    39,
+    58
+  ],
+  "colTargets": [
+    70,
+    49,
+    58,
+    39
+  ],
+  "givens": [
+    [
+      null,
+      null,
+      17,
+      null
+    ],
+    [
+      null,
+      21,
+      null,
+      null
+    ],
+    [
+      null,
+      null,
+      null,
+      null
+    ],
+    [
+      22,
+      null,
+      null,
+      18
+    ]
+  ],
+  "solution": [
+    [
+      23,
+      15,
+      17,
+      8
+    ],
+    [
+      20,
+      21,
+      13,
+      2
+    ],
+    [
+      5,
+      7,
+      16,
+      11
+    ],
+    [
+      22,
+      6,
+      12,
+      18
+    ]
+  ],
+  "bank": [
+    8,
+    5,
+    16,
+    7,
+    23,
+    20,
+    11,
+    2,
+    6,
+    13,
+    15,
+    12
+  ],
+  "title": "Puzzle 36",
+  "gridSize": "4\u00d74 Grid"
+}

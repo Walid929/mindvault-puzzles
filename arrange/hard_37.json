@@ -1,0 +1,79 @@
+{
+  "id": "arrange_hard_37",
+  "difficulty": "Hard",
+  "numbers": [
+    26,
+    23,
+    12,
+    3,
+    2
+  ],
+  "rows": [
+    {
+      "target": 5,
+      "operators": [
+        "\u00f7",
+        "\u00d7",
+        "+",
+        "-"
+      ],
+      "solution": [
+        12,
+        3,
+        2,
+        23,
+        26
+      ]
+    },
+    {
+      "target": 119,
+      "operators": [
+        "-",
+        "\u00f7",
+        "\u00d7",
+        "+"
+      ],
+      "solution": [
+        26,
+        2,
+        3,
+        12,
+        23
+      ]
+    },
+    {
+      "target": 356,
+      "operators": [
+        "\u00f7",
+        "+",
+        "\u00d7",
+        "-"
+      ],
+      "solution": [
+        26,
+        2,
+        3,
+        23,
+        12
+      ]
+    },
+    {
+      "target": 15,
+      "operators": [
+        "\u00f7",
+        "\u00d7",
+        "-",
+        "+"
+      ],
+      "solution": [
+        12,
+        2,
+        3,
+        26,
+        23
+      ]
+    }
+  ],
+  "title": "Puzzle 37",
+  "gridSize": "4\u00d75 Nums"
+}

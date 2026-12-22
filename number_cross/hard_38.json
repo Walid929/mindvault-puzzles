@@ -1,0 +1,85 @@
+{
+  "id": "numcross_hard_38",
+  "difficulty": "Hard",
+  "size": 4,
+  "rowTargets": [
+    63,
+    38,
+    43,
+    64
+  ],
+  "colTargets": [
+    50,
+    54,
+    40,
+    64
+  ],
+  "givens": [
+    [
+      null,
+      null,
+      null,
+      null
+    ],
+    [
+      null,
+      null,
+      null,
+      9
+    ],
+    [
+      null,
+      6,
+      17,
+      null
+    ],
+    [
+      null,
+      22,
+      null,
+      null
+    ]
+  ],
+  "solution": [
+    [
+      8,
+      24,
+      12,
+      19
+    ],
+    [
+      23,
+      2,
+      4,
+      9
+    ],
+    [
+      5,
+      6,
+      17,
+      15
+    ],
+    [
+      14,
+      22,
+      7,
+      21
+    ]
+  ],
+  "bank": [
+    7,
+    23,
+    4,
+    19,
+    15,
+    5,
+    8,
+    21,
+    24,
+    12,
+    2,
+    14
+  ],
+  "title": "Puzzle 38",
+  "gridSize": "4\u00d74 Grid"
+}

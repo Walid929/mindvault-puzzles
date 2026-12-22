@@ -1,0 +1,51 @@
+{
+  "id": "sum1000_hard_35",
+  "difficulty": "Hard",
+  "target": 1000,
+  "bank": [
+    158,
+    339,
+    165,
+    544,
+    329,
+    711,
+    664,
+    579
+  ],
+  "equations": [
+    {
+      "base": 124,
+      "target": 1000,
+      "solution": [
+        165,
+        711
+      ]
+    },
+    {
+      "base": 127,
+      "target": 1000,
+      "solution": [
+        329,
+        544
+      ]
+    },
+    {
+      "base": 82,
+      "target": 1000,
+      "solution": [
+        339,
+        579
+      ]
+    },
+    {
+      "base": 178,
+      "target": 1000,
+      "solution": [
+        158,
+        664
+      ]
+    }
+  ],
+  "title": "Puzzle 35",
+  "gridSize": "4\u00d71000"
+}

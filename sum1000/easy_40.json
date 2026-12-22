@@ -1,0 +1,41 @@
+{
+  "id": "sum1000_easy_40",
+  "difficulty": "Easy",
+  "target": 500,
+  "bank": [
+    93,
+    310,
+    393,
+    275,
+    174,
+    134
+  ],
+  "equations": [
+    {
+      "base": 14,
+      "target": 500,
+      "solution": [
+        93,
+        393
+      ]
+    },
+    {
+      "base": 16,
+      "target": 500,
+      "solution": [
+        174,
+        310
+      ]
+    },
+    {
+      "base": 91,
+      "target": 500,
+      "solution": [
+        134,
+        275
+      ]
+    }
+  ],
+  "title": "Puzzle 40",
+  "gridSize": "3\u00d7500"
+}

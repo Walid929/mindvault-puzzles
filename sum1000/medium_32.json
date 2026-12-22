@@ -1,0 +1,41 @@
+{
+  "id": "sum1000_medium_32",
+  "difficulty": "Medium",
+  "target": 1000,
+  "bank": [
+    396,
+    538,
+    311,
+    243,
+    530,
+    616
+  ],
+  "equations": [
+    {
+      "base": 159,
+      "target": 1000,
+      "solution": [
+        311,
+        530
+      ]
+    },
+    {
+      "base": 141,
+      "target": 1000,
+      "solution": [
+        243,
+        616
+      ]
+    },
+    {
+      "base": 66,
+      "target": 1000,
+      "solution": [
+        396,
+        538
+      ]
+    }
+  ],
+  "title": "Puzzle 32",
+  "gridSize": "3\u00d71000"
+}

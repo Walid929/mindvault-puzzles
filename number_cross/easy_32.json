@@ -1,0 +1,62 @@
+{
+  "id": "numcross_easy_32",
+  "difficulty": "Easy",
+  "size": 3,
+  "rowTargets": [
+    12,
+    24,
+    30
+  ],
+  "colTargets": [
+    21,
+    25,
+    20
+  ],
+  "givens": [
+    [
+      null,
+      null,
+      null
+    ],
+    [
+      null,
+      null,
+      null
+    ],
+    [
+      null,
+      null,
+      null
+    ]
+  ],
+  "solution": [
+    [
+      2,
+      4,
+      6
+    ],
+    [
+      11,
+      12,
+      1
+    ],
+    [
+      8,
+      9,
+      13
+    ]
+  ],
+  "bank": [
+    11,
+    2,
+    1,
+    12,
+    6,
+    4,
+    9,
+    13,
+    8
+  ],
+  "title": "Puzzle 32",
+  "gridSize": "3\u00d73 Grid"
+}

@@ -1,0 +1,41 @@
+{
+  "id": "sum1000_easy_32",
+  "difficulty": "Easy",
+  "target": 500,
+  "bank": [
+    321,
+    278,
+    143,
+    256,
+    104,
+    150
+  ],
+  "equations": [
+    {
+      "base": 94,
+      "target": 500,
+      "solution": [
+        150,
+        256
+      ]
+    },
+    {
+      "base": 75,
+      "target": 500,
+      "solution": [
+        104,
+        321
+      ]
+    },
+    {
+      "base": 79,
+      "target": 500,
+      "solution": [
+        143,
+        278
+      ]
+    }
+  ],
+  "title": "Puzzle 32",
+  "gridSize": "3\u00d7500"
+}

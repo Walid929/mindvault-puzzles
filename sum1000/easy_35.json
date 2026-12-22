@@ -1,0 +1,41 @@
+{
+  "id": "sum1000_easy_35",
+  "difficulty": "Easy",
+  "target": 500,
+  "bank": [
+    299,
+    274,
+    132,
+    332,
+    152,
+    158
+  ],
+  "equations": [
+    {
+      "base": 10,
+      "target": 500,
+      "solution": [
+        158,
+        332
+      ]
+    },
+    {
+      "base": 74,
+      "target": 500,
+      "solution": [
+        152,
+        274
+      ]
+    },
+    {
+      "base": 69,
+      "target": 500,
+      "solution": [
+        132,
+        299
+      ]
+    }
+  ],
+  "title": "Puzzle 35",
+  "gridSize": "3\u00d7500"
+}

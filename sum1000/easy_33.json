@@ -1,0 +1,41 @@
+{
+  "id": "sum1000_easy_33",
+  "difficulty": "Easy",
+  "target": 500,
+  "bank": [
+    140,
+    262,
+    342,
+    325,
+    183,
+    89
+  ],
+  "equations": [
+    {
+      "base": 69,
+      "target": 500,
+      "solution": [
+        89,
+        342
+      ]
+    },
+    {
+      "base": 35,
+      "target": 500,
+      "solution": [
+        140,
+        325
+      ]
+    },
+    {
+      "base": 55,
+      "target": 500,
+      "solution": [
+        183,
+        262
+      ]
+    }
+  ],
+  "title": "Puzzle 33",
+  "gridSize": "3\u00d7500"
+}

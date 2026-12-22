@@ -1,0 +1,56 @@
+{
+  "id": "arrange_easy_38",
+  "difficulty": "Easy",
+  "numbers": [
+    13,
+    5,
+    4,
+    3
+  ],
+  "rows": [
+    {
+      "target": 36,
+      "operators": [
+        "+",
+        "-",
+        "\u00d7"
+      ],
+      "solution": [
+        4,
+        13,
+        5,
+        3
+      ]
+    },
+    {
+      "target": 6,
+      "operators": [
+        "\u00d7",
+        "-",
+        "+"
+      ],
+      "solution": [
+        3,
+        5,
+        13,
+        4
+      ]
+    },
+    {
+      "target": 52,
+      "operators": [
+        "-",
+        "+",
+        "\u00d7"
+      ],
+      "solution": [
+        3,
+        4,
+        5,
+        13
+      ]
+    }
+  ],
+  "title": "Puzzle 38",
+  "gridSize": "3\u00d74 Nums"
+}

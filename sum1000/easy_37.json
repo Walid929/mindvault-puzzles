@@ -1,0 +1,41 @@
+{
+  "id": "sum1000_easy_37",
+  "difficulty": "Easy",
+  "target": 500,
+  "bank": [
+    247,
+    141,
+    167,
+    296,
+    291,
+    149
+  ],
+  "equations": [
+    {
+      "base": 63,
+      "target": 500,
+      "solution": [
+        141,
+        296
+      ]
+    },
+    {
+      "base": 86,
+      "target": 500,
+      "solution": [
+        167,
+        247
+      ]
+    },
+    {
+      "base": 60,
+      "target": 500,
+      "solution": [
+        149,
+        291
+      ]
+    }
+  ],
+  "title": "Puzzle 37",
+  "gridSize": "3\u00d7500"
+}

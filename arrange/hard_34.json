@@ -1,0 +1,79 @@
+{
+  "id": "arrange_hard_34",
+  "difficulty": "Hard",
+  "numbers": [
+    27,
+    26,
+    20,
+    18,
+    2
+  ],
+  "rows": [
+    {
+      "target": 40,
+      "operators": [
+        "-",
+        "\u00d7",
+        "+",
+        "\u00f7"
+      ],
+      "solution": [
+        20,
+        18,
+        27,
+        26,
+        2
+      ]
+    },
+    {
+      "target": 727,
+      "operators": [
+        "\u00f7",
+        "+",
+        "\u00d7",
+        "-"
+      ],
+      "solution": [
+        18,
+        2,
+        20,
+        26,
+        27
+      ]
+    },
+    {
+      "target": 99,
+      "operators": [
+        "-",
+        "\u00f7",
+        "\u00d7",
+        "+"
+      ],
+      "solution": [
+        26,
+        20,
+        2,
+        27,
+        18
+      ]
+    },
+    {
+      "target": 540,
+      "operators": [
+        "-",
+        "\u00f7",
+        "+",
+        "\u00d7"
+      ],
+      "solution": [
+        26,
+        20,
+        2,
+        27,
+        18
+      ]
+    }
+  ],
+  "title": "Puzzle 34",
+  "gridSize": "4\u00d75 Nums"
+}

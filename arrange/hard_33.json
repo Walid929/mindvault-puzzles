@@ -1,0 +1,79 @@
+{
+  "id": "arrange_hard_33",
+  "difficulty": "Hard",
+  "numbers": [
+    16,
+    14,
+    13,
+    6,
+    3
+  ],
+  "rows": [
+    {
+      "target": 33,
+      "operators": [
+        "\u00f7",
+        "\u00d7",
+        "-",
+        "+"
+      ],
+      "solution": [
+        6,
+        3,
+        16,
+        13,
+        14
+      ]
+    },
+    {
+      "target": 194,
+      "operators": [
+        "\u00f7",
+        "+",
+        "\u00d7",
+        "-"
+      ],
+      "solution": [
+        6,
+        3,
+        13,
+        14,
+        16
+      ]
+    },
+    {
+      "target": 12,
+      "operators": [
+        "-",
+        "\u00d7",
+        "\u00f7",
+        "+"
+      ],
+      "solution": [
+        14,
+        16,
+        3,
+        6,
+        13
+      ]
+    },
+    {
+      "target": 25,
+      "operators": [
+        "\u00f7",
+        "\u00d7",
+        "+",
+        "-"
+      ],
+      "solution": [
+        6,
+        3,
+        14,
+        13,
+        16
+      ]
+    }
+  ],
+  "title": "Puzzle 33",
+  "gridSize": "4\u00d75 Nums"
+}

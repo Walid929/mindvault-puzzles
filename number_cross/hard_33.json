@@ -1,0 +1,85 @@
+{
+  "id": "numcross_hard_33",
+  "difficulty": "Hard",
+  "size": 4,
+  "rowTargets": [
+    53,
+    41,
+    65,
+    50
+  ],
+  "colTargets": [
+    37,
+    43,
+    57,
+    72
+  ],
+  "givens": [
+    [
+      null,
+      null,
+      null,
+      null
+    ],
+    [
+      null,
+      null,
+      18,
+      null
+    ],
+    [
+      null,
+      12,
+      17,
+      null
+    ],
+    [
+      9,
+      null,
+      null,
+      null
+    ]
+  ],
+  "solution": [
+    [
+      5,
+      8,
+      16,
+      24
+    ],
+    [
+      10,
+      2,
+      18,
+      11
+    ],
+    [
+      13,
+      12,
+      17,
+      23
+    ],
+    [
+      9,
+      21,
+      6,
+      14
+    ]
+  ],
+  "bank": [
+    14,
+    8,
+    21,
+    6,
+    10,
+    5,
+    24,
+    16,
+    2,
+    13,
+    23,
+    11
+  ],
+  "title": "Puzzle 33",
+  "gridSize": "4\u00d74 Grid"
+}

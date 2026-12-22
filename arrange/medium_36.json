@@ -1,0 +1,63 @@
+{
+  "id": "arrange_medium_36",
+  "difficulty": "Medium",
+  "numbers": [
+    25,
+    24,
+    7,
+    5,
+    4
+  ],
+  "rows": [
+    {
+      "target": 12,
+      "operators": [
+        "\u00f7",
+        "\u00d7",
+        "+",
+        "-"
+      ],
+      "solution": [
+        24,
+        4,
+        5,
+        7,
+        25
+      ]
+    },
+    {
+      "target": 39,
+      "operators": [
+        "\u00f7",
+        "+",
+        "\u00d7",
+        "-"
+      ],
+      "solution": [
+        25,
+        5,
+        4,
+        7,
+        24
+      ]
+    },
+    {
+      "target": 120,
+      "operators": [
+        "\u00f7",
+        "+",
+        "-",
+        "\u00d7"
+      ],
+      "solution": [
+        24,
+        4,
+        25,
+        7,
+        5
+      ]
+    }
+  ],
+  "title": "Puzzle 36",
+  "gridSize": "3\u00d75 Nums"
+}

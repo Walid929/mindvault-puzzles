@@ -1,0 +1,85 @@
+{
+  "id": "numcross_hard_35",
+  "difficulty": "Hard",
+  "size": 4,
+  "rowTargets": [
+    49,
+    44,
+    27,
+    43
+  ],
+  "colTargets": [
+    30,
+    36,
+    68,
+    29
+  ],
+  "givens": [
+    [
+      null,
+      null,
+      null,
+      null
+    ],
+    [
+      7,
+      null,
+      17,
+      null
+    ],
+    [
+      null,
+      null,
+      11,
+      null
+    ],
+    [
+      null,
+      5,
+      null,
+      null
+    ]
+  ],
+  "solution": [
+    [
+      12,
+      15,
+      19,
+      3
+    ],
+    [
+      7,
+      6,
+      17,
+      14
+    ],
+    [
+      2,
+      10,
+      11,
+      4
+    ],
+    [
+      9,
+      5,
+      21,
+      8
+    ]
+  ],
+  "bank": [
+    2,
+    3,
+    6,
+    10,
+    9,
+    19,
+    4,
+    15,
+    12,
+    8,
+    14,
+    21
+  ],
+  "title": "Puzzle 35",
+  "gridSize": "4\u00d74 Grid"
+}

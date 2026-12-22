@@ -1,0 +1,62 @@
+{
+  "id": "numcross_medium_36",
+  "difficulty": "Medium",
+  "size": 3,
+  "rowTargets": [
+    59,
+    42,
+    41
+  ],
+  "colTargets": [
+    53,
+    57,
+    32
+  ],
+  "givens": [
+    [
+      null,
+      null,
+      null
+    ],
+    [
+      null,
+      null,
+      null
+    ],
+    [
+      null,
+      null,
+      null
+    ]
+  ],
+  "solution": [
+    [
+      25,
+      26,
+      8
+    ],
+    [
+      13,
+      22,
+      7
+    ],
+    [
+      15,
+      9,
+      17
+    ]
+  ],
+  "bank": [
+    26,
+    8,
+    17,
+    22,
+    13,
+    7,
+    15,
+    25,
+    9
+  ],
+  "title": "Puzzle 36",
+  "gridSize": "3\u00d73 Pro"
+}

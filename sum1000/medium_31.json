@@ -1,0 +1,41 @@
+{
+  "id": "sum1000_medium_31",
+  "difficulty": "Medium",
+  "target": 1000,
+  "bank": [
+    374,
+    214,
+    609,
+    558,
+    766,
+    338
+  ],
+  "equations": [
+    {
+      "base": 68,
+      "target": 1000,
+      "solution": [
+        374,
+        558
+      ]
+    },
+    {
+      "base": 20,
+      "target": 1000,
+      "solution": [
+        214,
+        766
+      ]
+    },
+    {
+      "base": 53,
+      "target": 1000,
+      "solution": [
+        338,
+        609
+      ]
+    }
+  ],
+  "title": "Puzzle 31",
+  "gridSize": "3\u00d71000"
+}

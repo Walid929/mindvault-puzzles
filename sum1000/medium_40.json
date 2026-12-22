@@ -1,0 +1,41 @@
+{
+  "id": "sum1000_medium_40",
+  "difficulty": "Medium",
+  "target": 1000,
+  "bank": [
+    631,
+    226,
+    502,
+    352,
+    484,
+    325
+  ],
+  "equations": [
+    {
+      "base": 143,
+      "target": 1000,
+      "solution": [
+        226,
+        631
+      ]
+    },
+    {
+      "base": 173,
+      "target": 1000,
+      "solution": [
+        325,
+        502
+      ]
+    },
+    {
+      "base": 164,
+      "target": 1000,
+      "solution": [
+        352,
+        484
+      ]
+    }
+  ],
+  "title": "Puzzle 40",
+  "gridSize": "3\u00d71000"
+}

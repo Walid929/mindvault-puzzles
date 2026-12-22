@@ -1,0 +1,63 @@
+{
+  "id": "arrange_medium_31",
+  "difficulty": "Medium",
+  "numbers": [
+    13,
+    8,
+    6,
+    5,
+    4
+  ],
+  "rows": [
+    {
+      "target": 29,
+      "operators": [
+        "\u00f7",
+        "+",
+        "\u00d7",
+        "-"
+      ],
+      "solution": [
+        8,
+        4,
+        5,
+        6,
+        13
+      ]
+    },
+    {
+      "target": 20,
+      "operators": [
+        "-",
+        "\u00f7",
+        "\u00d7",
+        "+"
+      ],
+      "solution": [
+        13,
+        5,
+        4,
+        6,
+        8
+      ]
+    },
+    {
+      "target": 60,
+      "operators": [
+        "\u00f7",
+        "+",
+        "-",
+        "\u00d7"
+      ],
+      "solution": [
+        8,
+        4,
+        13,
+        5,
+        6
+      ]
+    }
+  ],
+  "title": "Puzzle 31",
+  "gridSize": "3\u00d75 Nums"
+}

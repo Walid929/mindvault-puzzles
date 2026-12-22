@@ -1,0 +1,41 @@
+{
+  "id": "sum1000_medium_33",
+  "difficulty": "Medium",
+  "target": 1000,
+  "bank": [
+    269,
+    170,
+    374,
+    634,
+    677,
+    581
+  ],
+  "equations": [
+    {
+      "base": 97,
+      "target": 1000,
+      "solution": [
+        269,
+        634
+      ]
+    },
+    {
+      "base": 45,
+      "target": 1000,
+      "solution": [
+        374,
+        581
+      ]
+    },
+    {
+      "base": 153,
+      "target": 1000,
+      "solution": [
+        170,
+        677
+      ]
+    }
+  ],
+  "title": "Puzzle 33",
+  "gridSize": "3\u00d71000"
+}

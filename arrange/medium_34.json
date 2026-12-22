@@ -1,0 +1,63 @@
+{
+  "id": "arrange_medium_34",
+  "difficulty": "Medium",
+  "numbers": [
+    16,
+    11,
+    7,
+    5,
+    2
+  ],
+  "rows": [
+    {
+      "target": 6,
+      "operators": [
+        "-",
+        "\u00f7",
+        "\u00d7",
+        "+"
+      ],
+      "solution": [
+        7,
+        11,
+        2,
+        5,
+        16
+      ]
+    },
+    {
+      "target": 44,
+      "operators": [
+        "-",
+        "\u00d7",
+        "+",
+        "\u00f7"
+      ],
+      "solution": [
+        16,
+        5,
+        7,
+        11,
+        2
+      ]
+    },
+    {
+      "target": 136,
+      "operators": [
+        "\u00f7",
+        "+",
+        "\u00d7",
+        "-"
+      ],
+      "solution": [
+        16,
+        2,
+        5,
+        11,
+        7
+      ]
+    }
+  ],
+  "title": "Puzzle 34",
+  "gridSize": "3\u00d75 Nums"
+}

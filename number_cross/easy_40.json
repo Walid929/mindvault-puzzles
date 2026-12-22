@@ -1,0 +1,62 @@
+{
+  "id": "numcross_easy_40",
+  "difficulty": "Easy",
+  "size": 3,
+  "rowTargets": [
+    23,
+    13,
+    21
+  ],
+  "colTargets": [
+    23,
+    22,
+    12
+  ],
+  "givens": [
+    [
+      null,
+      null,
+      null
+    ],
+    [
+      null,
+      null,
+      null
+    ],
+    [
+      null,
+      null,
+      null
+    ]
+  ],
+  "solution": [
+    [
+      8,
+      9,
+      6
+    ],
+    [
+      2,
+      10,
+      1
+    ],
+    [
+      13,
+      3,
+      5
+    ]
+  ],
+  "bank": [
+    1,
+    5,
+    2,
+    13,
+    6,
+    8,
+    3,
+    10,
+    9
+  ],
+  "title": "Puzzle 40",
+  "gridSize": "3\u00d73 Grid"
+}

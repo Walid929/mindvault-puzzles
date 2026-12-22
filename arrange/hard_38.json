@@ -1,0 +1,79 @@
+{
+  "id": "arrange_hard_38",
+  "difficulty": "Hard",
+  "numbers": [
+    27,
+    20,
+    15,
+    10,
+    3
+  ],
+  "rows": [
+    {
+      "target": 95,
+      "operators": [
+        "\u00f7",
+        "\u00d7",
+        "-",
+        "+"
+      ],
+      "solution": [
+        27,
+        3,
+        10,
+        15,
+        20
+      ]
+    },
+    {
+      "target": 90,
+      "operators": [
+        "-",
+        "\u00f7",
+        "\u00d7",
+        "+"
+      ],
+      "solution": [
+        27,
+        15,
+        3,
+        20,
+        10
+      ]
+    },
+    {
+      "target": 43,
+      "operators": [
+        "\u00f7",
+        "\u00d7",
+        "+",
+        "-"
+      ],
+      "solution": [
+        15,
+        3,
+        10,
+        20,
+        27
+      ]
+    },
+    {
+      "target": 280,
+      "operators": [
+        "-",
+        "\u00f7",
+        "+",
+        "\u00d7"
+      ],
+      "solution": [
+        27,
+        15,
+        3,
+        10,
+        20
+      ]
+    }
+  ],
+  "title": "Puzzle 38",
+  "gridSize": "4\u00d75 Nums"
+}

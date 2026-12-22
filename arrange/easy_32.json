@@ -1,0 +1,56 @@
+{
+  "id": "arrange_easy_32",
+  "difficulty": "Easy",
+  "numbers": [
+    15,
+    9,
+    5,
+    3
+  ],
+  "rows": [
+    {
+      "target": 57,
+      "operators": [
+        "+",
+        "-",
+        "\u00d7"
+      ],
+      "solution": [
+        9,
+        15,
+        5,
+        3
+      ]
+    },
+    {
+      "target": 93,
+      "operators": [
+        "-",
+        "\u00d7",
+        "+"
+      ],
+      "solution": [
+        15,
+        5,
+        9,
+        3
+      ]
+    },
+    {
+      "target": 41,
+      "operators": [
+        "\u00d7",
+        "+",
+        "-"
+      ],
+      "solution": [
+        3,
+        15,
+        5,
+        9
+      ]
+    }
+  ],
+  "title": "Puzzle 32",
+  "gridSize": "3\u00d74 Nums"
+}
