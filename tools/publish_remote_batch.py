@@ -1,3 +1,4 @@
+import hashlib
 import json
 from datetime import date, timedelta
 from pathlib import Path
@@ -11,6 +12,14 @@ GAMES = [
     ("numcross", "number_cross"),
     ("linked", "linked_sums"),
 ]
+
+def content_hash(file: Path) -> str:
+    """Changes whenever the puzzle does, so the app knows to download it again.
+
+    Must match _hashOf in lib/shared/services/remote_puzzle_service.dart.
+    Line endings are ignored because Git can change them on upload.
+    """
+    return hashlib.sha256(file.read_bytes().replace(b"\r\n", b"\n")).hexdigest()
 
 def build_manifest(repo_root: Path) -> None:
     manifest = {"version": 1, "games": {}}
@@ -31,6 +40,7 @@ def build_manifest(repo_root: Path) -> None:
                     "difficulty": data.get("difficulty", "Medium").title(),
                     "gridSize": data.get("gridSize", "Remote"),
                     "path": f"{folder}/{json_file.name}",
+                    "hash": content_hash(json_file),
                 })
 
         dailies = {}
@@ -44,6 +54,7 @@ def build_manifest(repo_root: Path) -> None:
                 data = json.loads(json_file.read_text(encoding="utf-8"))
                 dailies[date_key] = {
                     "path": f"{folder}/daily/{json_file.name}",
+                    "hash": content_hash(json_file),
                     "label": data.get("difficultyLabel", "Daily Challenge"),
                 }
 
