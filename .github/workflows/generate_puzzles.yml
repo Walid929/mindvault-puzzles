@@ -9,7 +9,7 @@ on:
       new_puzzles_per_tier:
         description: 'How many new puzzles to add per difficulty tier'
         required: true
-        default: '10'
+        default: '1'
 
 permissions:
   contents: write
@@ -28,7 +28,7 @@ jobs:
 
       - name: Generate new unique puzzle packs
         env:
-          ADD_COUNT: ${{ github.event.inputs.new_puzzles_per_tier || '10' }}
+          ADD_COUNT: ${{ github.event.inputs.new_puzzles_per_tier || '1' }}
         run: |
           python tools/publish_remote_batch.py
 
