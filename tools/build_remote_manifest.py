@@ -23,8 +23,9 @@ def content_hash(file: Path) -> str:
 
 def build_manifest(repo_root: Path) -> None:
     manifest = {"version": 1, "games": {}}
-    # Keep yesterday's daily as a timezone buffer so UTC-12 players never miss today's puzzle
-    cutoff_date = (date.today() - timedelta(days=1)).isoformat()
+    # The app's calendar lets players open the last 30 days (historyDays in
+    # daily_challenge_service.dart). One more covers every time zone.
+    cutoff_date = (date.today() - timedelta(days=31)).isoformat()
 
     for game_key, folder in GAMES:
         game_dir = repo_root / folder
