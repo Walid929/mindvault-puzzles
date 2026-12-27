@@ -1,0 +1,40 @@
+{
+  "id": "sum1000_daily_2027-01-06",
+  "difficulty": "daily",
+  "target": 1000,
+  "bank": [
+    399,
+    737,
+    202,
+    307,
+    481,
+    514
+  ],
+  "equations": [
+    {
+      "base": 120,
+      "target": 1000,
+      "solution": [
+        399,
+        481
+      ]
+    },
+    {
+      "base": 61,
+      "target": 1000,
+      "solution": [
+        202,
+        737
+      ]
+    },
+    {
+      "base": 179,
+      "target": 1000,
+      "solution": [
+        307,
+        514
+      ]
+    }
+  ],
+  "difficultyLabel": "Wednesday Medium"
+}

@@ -1,0 +1,56 @@
+{
+  "id": "arrange_easy_51",
+  "difficulty": "Easy",
+  "numbers": [
+    15,
+    10,
+    3,
+    2
+  ],
+  "rows": [
+    {
+      "target": 122,
+      "operators": [
+        "-",
+        "\u00d7",
+        "+"
+      ],
+      "solution": [
+        15,
+        3,
+        10,
+        2
+      ]
+    },
+    {
+      "target": 43,
+      "operators": [
+        "\u00d7",
+        "+",
+        "-"
+      ],
+      "solution": [
+        3,
+        10,
+        15,
+        2
+      ]
+    },
+    {
+      "target": 69,
+      "operators": [
+        "-",
+        "+",
+        "\u00d7"
+      ],
+      "solution": [
+        15,
+        2,
+        10,
+        3
+      ]
+    }
+  ],
+  "title": "Puzzle 51",
+  "gridSize": "3\u00d74 Nums"
+}

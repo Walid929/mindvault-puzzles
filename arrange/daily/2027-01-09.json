@@ -1,0 +1,78 @@
+{
+  "id": "arrange_daily_2027-01-09",
+  "difficulty": "daily",
+  "numbers": [
+    26,
+    19,
+    15,
+    11,
+    3
+  ],
+  "rows": [
+    {
+      "target": 17,
+      "operators": [
+        "-",
+        "\u00d7",
+        "+",
+        "\u00f7"
+      ],
+      "solution": [
+        15,
+        3,
+        26,
+        11,
+        19
+      ]
+    },
+    {
+      "target": 338,
+      "operators": [
+        "\u00f7",
+        "+",
+        "-",
+        "\u00d7"
+      ],
+      "solution": [
+        15,
+        3,
+        19,
+        11,
+        26
+      ]
+    },
+    {
+      "target": 132,
+      "operators": [
+        "\u00f7",
+        "-",
+        "+",
+        "\u00d7"
+      ],
+      "solution": [
+        15,
+        3,
+        19,
+        26,
+        11
+      ]
+    },
+    {
+      "target": 210,
+      "operators": [
+        "-",
+        "\u00f7",
+        "+",
+        "\u00d7"
+      ],
+      "solution": [
+        11,
+        26,
+        3,
+        19,
+        15
+      ]
+    }
+  ],
+  "difficultyLabel": "Saturday Hard"
+}

@@ -1,0 +1,41 @@
+{
+  "id": "sum1000_medium_51",
+  "difficulty": "Medium",
+  "target": 1000,
+  "bank": [
+    265,
+    518,
+    390,
+    631,
+    417,
+    432
+  ],
+  "equations": [
+    {
+      "base": 104,
+      "target": 1000,
+      "solution": [
+        265,
+        631
+      ]
+    },
+    {
+      "base": 178,
+      "target": 1000,
+      "solution": [
+        390,
+        432
+      ]
+    },
+    {
+      "base": 65,
+      "target": 1000,
+      "solution": [
+        417,
+        518
+      ]
+    }
+  ],
+  "title": "Puzzle 51",
+  "gridSize": "3\u00d71000"
+}

@@ -1,0 +1,62 @@
+{
+  "id": "numcross_easy_51",
+  "difficulty": "Easy",
+  "size": 3,
+  "rowTargets": [
+    33,
+    21,
+    10
+  ],
+  "colTargets": [
+    29,
+    18,
+    17
+  ],
+  "givens": [
+    [
+      null,
+      null,
+      null
+    ],
+    [
+      null,
+      null,
+      null
+    ],
+    [
+      null,
+      null,
+      null
+    ]
+  ],
+  "solution": [
+    [
+      13,
+      11,
+      9
+    ],
+    [
+      10,
+      4,
+      7
+    ],
+    [
+      6,
+      3,
+      1
+    ]
+  ],
+  "bank": [
+    13,
+    9,
+    7,
+    4,
+    11,
+    10,
+    6,
+    3,
+    1
+  ],
+  "title": "Puzzle 51",
+  "gridSize": "3\u00d73 Grid"
+}

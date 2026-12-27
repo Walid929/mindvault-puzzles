@@ -1,0 +1,50 @@
+{
+  "id": "sum1000_daily_2027-01-09",
+  "difficulty": "daily",
+  "target": 1000,
+  "bank": [
+    531,
+    223,
+    364,
+    280,
+    537,
+    275,
+    530,
+    574
+  ],
+  "equations": [
+    {
+      "base": 203,
+      "target": 1000,
+      "solution": [
+        223,
+        574
+      ]
+    },
+    {
+      "base": 195,
+      "target": 1000,
+      "solution": [
+        275,
+        530
+      ]
+    },
+    {
+      "base": 189,
+      "target": 1000,
+      "solution": [
+        280,
+        531
+      ]
+    },
+    {
+      "base": 99,
+      "target": 1000,
+      "solution": [
+        364,
+        537
+      ]
+    }
+  ],
+  "difficultyLabel": "Saturday Hard"
+}

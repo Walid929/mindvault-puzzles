@@ -1,0 +1,41 @@
+{
+  "id": "sum1000_easy_51",
+  "difficulty": "Easy",
+  "target": 500,
+  "bank": [
+    360,
+    124,
+    274,
+    153,
+    146,
+    292
+  ],
+  "equations": [
+    {
+      "base": 16,
+      "target": 500,
+      "solution": [
+        124,
+        360
+      ]
+    },
+    {
+      "base": 55,
+      "target": 500,
+      "solution": [
+        153,
+        292
+      ]
+    },
+    {
+      "base": 80,
+      "target": 500,
+      "solution": [
+        146,
+        274
+      ]
+    }
+  ],
+  "title": "Puzzle 51",
+  "gridSize": "3\u00d7500"
+}

@@ -1,0 +1,61 @@
+{
+  "id": "numcross_daily_2027-01-05",
+  "difficulty": "daily",
+  "size": 3,
+  "rowTargets": [
+    59,
+    48,
+    69
+  ],
+  "colTargets": [
+    71,
+    55,
+    50
+  ],
+  "givens": [
+    [
+      null,
+      null,
+      null
+    ],
+    [
+      null,
+      null,
+      null
+    ],
+    [
+      null,
+      null,
+      null
+    ]
+  ],
+  "solution": [
+    [
+      26,
+      15,
+      18
+    ],
+    [
+      20,
+      19,
+      9
+    ],
+    [
+      25,
+      21,
+      23
+    ]
+  ],
+  "bank": [
+    21,
+    18,
+    15,
+    20,
+    19,
+    26,
+    23,
+    25,
+    9
+  ],
+  "difficultyLabel": "Tuesday Medium"
+}

@@ -1,0 +1,85 @@
+{
+  "id": "numcross_hard_51",
+  "difficulty": "Hard",
+  "size": 4,
+  "rowTargets": [
+    61,
+    43,
+    51,
+    55
+  ],
+  "colTargets": [
+    43,
+    40,
+    47,
+    80
+  ],
+  "givens": [
+    [
+      null,
+      null,
+      17,
+      19
+    ],
+    [
+      null,
+      null,
+      13,
+      null
+    ],
+    [
+      11,
+      null,
+      null,
+      null
+    ],
+    [
+      null,
+      null,
+      null,
+      null
+    ]
+  ],
+  "solution": [
+    [
+      21,
+      4,
+      17,
+      19
+    ],
+    [
+      6,
+      2,
+      13,
+      22
+    ],
+    [
+      11,
+      16,
+      9,
+      15
+    ],
+    [
+      5,
+      18,
+      8,
+      24
+    ]
+  ],
+  "bank": [
+    4,
+    15,
+    9,
+    16,
+    18,
+    8,
+    2,
+    6,
+    24,
+    5,
+    21,
+    22
+  ],
+  "title": "Puzzle 51",
+  "gridSize": "4\u00d74 Grid"
+}

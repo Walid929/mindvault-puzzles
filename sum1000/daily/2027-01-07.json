@@ -1,0 +1,50 @@
+{
+  "id": "sum1000_daily_2027-01-07",
+  "difficulty": "daily",
+  "target": 1000,
+  "bank": [
+    247,
+    556,
+    522,
+    542,
+    599,
+    291,
+    338,
+    282
+  ],
+  "equations": [
+    {
+      "base": 140,
+      "target": 1000,
+      "solution": [
+        338,
+        522
+      ]
+    },
+    {
+      "base": 154,
+      "target": 1000,
+      "solution": [
+        247,
+        599
+      ]
+    },
+    {
+      "base": 176,
+      "target": 1000,
+      "solution": [
+        282,
+        542
+      ]
+    },
+    {
+      "base": 153,
+      "target": 1000,
+      "solution": [
+        291,
+        556
+      ]
+    }
+  ],
+  "difficultyLabel": "Thursday Hard"
+}

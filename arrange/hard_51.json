@@ -1,0 +1,79 @@
+{
+  "id": "arrange_hard_51",
+  "difficulty": "Hard",
+  "numbers": [
+    24,
+    22,
+    18,
+    9,
+    2
+  ],
+  "rows": [
+    {
+      "target": 132,
+      "operators": [
+        "-",
+        "\u00f7",
+        "+",
+        "\u00d7"
+      ],
+      "solution": [
+        18,
+        24,
+        2,
+        9,
+        22
+      ]
+    },
+    {
+      "target": 42,
+      "operators": [
+        "-",
+        "\u00d7",
+        "\u00f7",
+        "+"
+      ],
+      "solution": [
+        22,
+        18,
+        9,
+        2,
+        24
+      ]
+    },
+    {
+      "target": 93,
+      "operators": [
+        "\u00f7",
+        "\u00d7",
+        "+",
+        "-"
+      ],
+      "solution": [
+        22,
+        2,
+        9,
+        18,
+        24
+      ]
+    },
+    {
+      "target": 66,
+      "operators": [
+        "\u00f7",
+        "-",
+        "\u00d7",
+        "+"
+      ],
+      "solution": [
+        22,
+        2,
+        9,
+        24,
+        18
+      ]
+    }
+  ],
+  "title": "Puzzle 51",
+  "gridSize": "4\u00d75 Nums"
+}
