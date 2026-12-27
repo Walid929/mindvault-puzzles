@@ -9,7 +9,7 @@
           "difficulty": "Easy",
           "gridSize": "6\u00d76",
           "path": "kakuro/easy_31.json",
-          "hash": "76507147ce5d812b73bce3f78c2a7c9d61341520ba4e07a568f651293032f976"
+          "hash": "6eef60f9c0ff7b5a31d2e8cfcbe7c442cc00df35e65bf51e3101da0a504abbdc"
         },
         {
           "id": "easy_32",
@@ -17,7 +17,7 @@
           "difficulty": "Easy",
           "gridSize": "6\u00d76",
           "path": "kakuro/easy_32.json",
-          "hash": "9c37bbcf99d52fab3e10907e04b2c60b687dc063d1d3591cc64a08f782d2a9a1"
+          "hash": "a55c942b79e1b6bc00cdc368ab7bf1ecd85f6c77293064f6135cc9486ccf6508"
         },
         {
           "id": "easy_33",
@@ -25,7 +25,7 @@
           "difficulty": "Easy",
           "gridSize": "6\u00d76",
           "path": "kakuro/easy_33.json",
-          "hash": "09c7c489c28c7840482e7dff627d85e293535b2a1bf56f2b8705bbbb0fdf156b"
+          "hash": "22a3a6ac32b78c36013035500b3664789a84054d99da4bac2265fb4a594b2672"
         },
         {
           "id": "easy_34",
@@ -33,7 +33,7 @@
           "difficulty": "Easy",
           "gridSize": "6\u00d76",
           "path": "kakuro/easy_34.json",
-          "hash": "1fe8126720e7144d830c94760a8acf837ec2dbdc09c3d4add385d5412ffb9c22"
+          "hash": "6a187c84da69c21ea031d649924cbb63cda9068af85414835e04a61c55dc2364"
         },
         {
           "id": "easy_35",
@@ -41,7 +41,7 @@
           "difficulty": "Easy",
           "gridSize": "6\u00d76",
           "path": "kakuro/easy_35.json",
-          "hash": "3ad3767734edb38564ff5173c0f3da1e69cf40cd44cedc88d0c227c44593a759"
+          "hash": "bb74030fa0719dcc9d967c6a322e9c7b81b6a1dedf742f423be0d47e98e3873c"
         },
         {
           "id": "easy_36",
@@ -49,7 +49,7 @@
           "difficulty": "Easy",
           "gridSize": "6\u00d76",
           "path": "kakuro/easy_36.json",
-          "hash": "be3ecc7c9a36d4f24b508d0786886ceff4f74c88d60ccac43fd7445ca3d4b7dc"
+          "hash": "e415c0c7b6e90d68d1f36c79c7fe2fabed0773b9fec784f374ae208216f4cd54"
         },
         {
           "id": "easy_37",
@@ -57,7 +57,7 @@
           "difficulty": "Easy",
           "gridSize": "6\u00d76",
           "path": "kakuro/easy_37.json",
-          "hash": "a64cee0080e7aa257199d820b6f84e9313781df65dada0b76ce6809defb23b16"
+          "hash": "4939eb06fd5bb0251752c8a024364dcfe309e79be0b8ca3997fac73008cd40c2"
         },
         {
           "id": "easy_38",
@@ -65,7 +65,7 @@
           "difficulty": "Easy",
           "gridSize": "6\u00d76",
           "path": "kakuro/easy_38.json",
-          "hash": "49f79d8a37c91d51d7edca1780d23ef976b56686d9f006f9ae92fb3bfc20ef40"
+          "hash": "19abcd7c0b4607f6f2d7b89c87e4c1ff31831499bba82aa21cff2a62601ee263"
         },
         {
           "id": "easy_39",
@@ -73,7 +73,7 @@
           "difficulty": "Easy",
           "gridSize": "6\u00d76",
           "path": "kakuro/easy_39.json",
-          "hash": "a08139ac6fad738129f9a3d8330ba8c0c043142ace38214f3f23ab754c78f81b"
+          "hash": "9d2967db29c324dac6f34dc06435484ae47e715c2d34cb87af1aeb98e67b1e02"
         },
         {
           "id": "easy_40",
@@ -81,7 +81,7 @@
           "difficulty": "Easy",
           "gridSize": "6\u00d76",
           "path": "kakuro/easy_40.json",
-          "hash": "75f1fdcb3e585fbb8ee903e7a714e2b302e8aa2031b619cef026935d4e674c20"
+          "hash": "93bb519a8085d35700387434ef46930146dfe95dbf64ae0f0482c636c728f076"
         },
         {
           "id": "easy_41",
@@ -89,7 +89,7 @@
           "difficulty": "Easy",
           "gridSize": "6\u00d76",
           "path": "kakuro/easy_41.json",
-          "hash": "31ce42708eb839f594ad0e0d8092b4ebcbba01652a81e4da84b9c63261378d1b"
+          "hash": "baf3cb042c5bf375216bea82e7905c5332e04ecf6123767d549350a745ef935f"
         },
         {
           "id": "easy_42",
@@ -97,7 +97,7 @@
           "difficulty": "Easy",
           "gridSize": "6\u00d76",
           "path": "kakuro/easy_42.json",
-          "hash": "c6e63c379162356770e3efacf22b532fb08a596be003d380c957aaf0505a168f"
+          "hash": "40c3c0b34213c77c5a5d2194882c46f6afe4bdf90fc70661c0e63e80ad3ae760"
         },
         {
           "id": "easy_43",
@@ -105,7 +105,7 @@
           "difficulty": "Easy",
           "gridSize": "6\u00d76",
           "path": "kakuro/easy_43.json",
-          "hash": "51b54902f2961d314ac9b65796588a573e7dc99dd041002e19b2b0167ad2b9c2"
+          "hash": "02c365919e1f822df01f8de0e0b9193786eb0498e0f6f2409b0f11128992d9ca"
         },
         {
           "id": "easy_44",
@@ -113,7 +113,7 @@
           "difficulty": "Easy",
           "gridSize": "6\u00d76",
           "path": "kakuro/easy_44.json",
-          "hash": "bc584541ad4bdbd478e9ae15c91b9347de7f8c5fdc21de5374026165b47a2817"
+          "hash": "da8d6493be40cab42fdb6c91cae3aae9344452ee6c64f1192214eef510dd4f86"
         },
         {
           "id": "easy_45",
@@ -121,7 +121,7 @@
           "difficulty": "Easy",
           "gridSize": "6\u00d76",
           "path": "kakuro/easy_45.json",
-          "hash": "484a778a275c8b6fc8ad23ccea8c4a085194073d122430c92c08602b5448653c"
+          "hash": "074b7755457a77c114aedc3d0196f6b0a3ac0526bd8bcb441934efe490f3a9ee"
         },
         {
           "id": "easy_46",
@@ -129,7 +129,7 @@
           "difficulty": "Easy",
           "gridSize": "6\u00d76",
           "path": "kakuro/easy_46.json",
-          "hash": "4072a02de0ca6d97fc87f13d58ea5a2af3ab0070b63edd0abc778a8b0a7edb1b"
+          "hash": "c1de75130653640cb5dea1fdbe4aa767744e653e2adeecc5645c06701466d0f0"
         },
         {
           "id": "easy_47",
@@ -137,7 +137,7 @@
           "difficulty": "Easy",
           "gridSize": "6\u00d76",
           "path": "kakuro/easy_47.json",
-          "hash": "8a82adb7a8cb9eeb0a9aeeeb284c21aa4b72d8c6b7a8cadb7cafd36a9db2baaf"
+          "hash": "fe6e3d60ae1c333ea123260bbd50fe9a572df4f0d02959312b3a6c223fc6d97b"
         },
         {
           "id": "easy_48",
@@ -145,7 +145,7 @@
           "difficulty": "Easy",
           "gridSize": "6\u00d76",
           "path": "kakuro/easy_48.json",
-          "hash": "f4f69b1a8289c47d860fd6dfef09339eb18faf450c39be783a31f6290067e76b"
+          "hash": "ca4834896e519f381a8f2d225034bcb44b1425e5c38821e9f68c0bb69a917eed"
         },
         {
           "id": "easy_49",
@@ -153,7 +153,7 @@
           "difficulty": "Easy",
           "gridSize": "6\u00d76",
           "path": "kakuro/easy_49.json",
-          "hash": "6e604b75b342b12cb6ccd1879cc8e323b64c7f1b385d3cac44eedfec3ad12e5c"
+          "hash": "ef8c8ecb8667ed734036cd4444e0a167eba8c6161c996662820f2b08bb939d2d"
         },
         {
           "id": "easy_50",
@@ -161,7 +161,7 @@
           "difficulty": "Easy",
           "gridSize": "6\u00d76",
           "path": "kakuro/easy_50.json",
-          "hash": "08ada9ddf065d13a8156290c914b1467c907b544f7428ea361846762132239d9"
+          "hash": "5ec74d9d5b8a1c32f8fc43ffa770cf7a46bd91562b3e82a3e20d128ad07fb27b"
         },
         {
           "id": "easy_51",
@@ -169,7 +169,7 @@
           "difficulty": "Easy",
           "gridSize": "6\u00d76",
           "path": "kakuro/easy_51.json",
-          "hash": "1cc1591615d2fc626ab5f62b5cefd35acb189c1737183cff10ddf5e76e3f042a"
+          "hash": "84a7b803c7758ea042c21ae66d9ab1e253e53fa10c810eeecfd4f88e983429a6"
         },
         {
           "id": "hard_31",
@@ -177,7 +177,7 @@
           "difficulty": "Hard",
           "gridSize": "10\u00d710",
           "path": "kakuro/hard_31.json",
-          "hash": "c4cc1108fb564efd3092837b257cabcb0dbf8ba6d5050edb748d83424d3c6ac7"
+          "hash": "ee7a19041de144cfcccd9f4415471c022911dc7323b06679f46f57503989e265"
         },
         {
           "id": "hard_32",
@@ -185,7 +185,7 @@
           "difficulty": "Hard",
           "gridSize": "10\u00d710",
           "path": "kakuro/hard_32.json",
-          "hash": "fbfdee1e181871f94591caa5722ae847c373665f35a0ba1fe6d4b713d010cc7a"
+          "hash": "bb1c913cd389b181d28d34e3578694f65bb9168eb59f7efa2a056a1ef3a71b15"
         },
         {
           "id": "hard_33",
@@ -193,7 +193,7 @@
           "difficulty": "Hard",
           "gridSize": "10\u00d710",
           "path": "kakuro/hard_33.json",
-          "hash": "8152c514d6fa54b16c336fbd926fcc334fa09ed9f3ce5b932db45a9bcd33f039"
+          "hash": "4d729b09a2fde1027e28ad3df3c83c2afb677c9e271f221c2da7b6aedb595039"
         },
         {
           "id": "hard_34",
@@ -201,7 +201,7 @@
           "difficulty": "Hard",
           "gridSize": "10\u00d710",
           "path": "kakuro/hard_34.json",
-          "hash": "4df1a310cb89cdd4b6bd9f0f29d882a1eddd2515f87a43a9dfb3c6fd5ff8333e"
+          "hash": "97a84528a9de94d8c6d3fcd5e5922276c6c9bfa5c28635c4bd8e0dbcf5db02b5"
         },
         {
           "id": "hard_35",
@@ -209,7 +209,7 @@
           "difficulty": "Hard",
           "gridSize": "10\u00d710",
           "path": "kakuro/hard_35.json",
-          "hash": "1fe78f3766bd49ad8ca40613c80a31a12d8c4fe9fdb77f6e835bfebe127ebd5c"
+          "hash": "1da875dae6c89ac586a19024c511bdd9d1d95f6c621818ca5d7da0562ea9f9b6"
         },
         {
           "id": "hard_36",
@@ -217,7 +217,7 @@
           "difficulty": "Hard",
           "gridSize": "10\u00d710",
           "path": "kakuro/hard_36.json",
-          "hash": "dd6fc5849657f290bf7bf0d9930c47f34ee7f0727587c89b314e17739f43551c"
+          "hash": "04d58e233fccbd8b41ed516749a558074153a3e36131547fc737386e067caf89"
         },
         {
           "id": "hard_37",
@@ -225,7 +225,7 @@
           "difficulty": "Hard",
           "gridSize": "10\u00d710",
           "path": "kakuro/hard_37.json",
-          "hash": "63ea00c620ec8dd7933515afef7a14535707ba2e2dd750f02f3c5afc6b863e28"
+          "hash": "3d7ef8e356d085866414c483a13534f7c1e13ca7f214658dac1ba350ce8bbff7"
         },
         {
           "id": "hard_38",
@@ -233,7 +233,7 @@
           "difficulty": "Hard",
           "gridSize": "10\u00d710",
           "path": "kakuro/hard_38.json",
-          "hash": "67c9df43c20273660bd180cb257551f496c3009d0b8ddefc52bcbba4fa980b52"
+          "hash": "fc56a132bcb5d57aec62912b88e4d125f0175950d6ddefa6b096747b98410534"
         },
         {
           "id": "hard_39",
@@ -241,7 +241,7 @@
           "difficulty": "Hard",
           "gridSize": "10\u00d710",
           "path": "kakuro/hard_39.json",
-          "hash": "7ed3771a3d67ef9997b64121cbd3b76413346a0efdd2a84d65d0e83aefd8a120"
+          "hash": "479944cee1c785476b80837404275de432aadcd68bfb57f5696a1b84272a88eb"
         },
         {
           "id": "hard_40",
@@ -249,7 +249,7 @@
           "difficulty": "Hard",
           "gridSize": "10\u00d710",
           "path": "kakuro/hard_40.json",
-          "hash": "aad88a9574e289efeb91cec4db4388dc3ae34b44cd1710326d4a083f6c8ad4cb"
+          "hash": "6b8a1f877ea29ead252fcbfdb41c5c4656054e5852e0b0683fe851a2c5baed10"
         },
         {
           "id": "hard_41",
@@ -257,7 +257,7 @@
           "difficulty": "Hard",
           "gridSize": "10\u00d710",
           "path": "kakuro/hard_41.json",
-          "hash": "fff85ada2a1410e881e4ecb47f7096631e94f0bfd3e4100b521153c231b8e3ea"
+          "hash": "d8267a9398a16859b577f189a488c32bc217f879d0c6600c3da8444873f47e43"
         },
         {
           "id": "hard_42",
@@ -265,7 +265,7 @@
           "difficulty": "Hard",
           "gridSize": "10\u00d710",
           "path": "kakuro/hard_42.json",
-          "hash": "d4aa621a69c2d34f720c46998b6f15258e18a1431619c010afd07c294cda3939"
+          "hash": "486ae3ad515c8a90d85f463f1201668ba33d19af48b0a7eaa2fda317d94c8715"
         },
         {
           "id": "hard_43",
@@ -273,7 +273,7 @@
           "difficulty": "Hard",
           "gridSize": "10\u00d710",
           "path": "kakuro/hard_43.json",
-          "hash": "33bfafa71203e60e9390d56876253f13f0ed2aa5ebf74e2c683ed3777f739c9d"
+          "hash": "59a1e70743ac3db5e83559bc608665beaf6ed79abf9289d7d9a6afffd765dd3a"
         },
         {
           "id": "hard_44",
@@ -281,7 +281,7 @@
           "difficulty": "Hard",
           "gridSize": "10\u00d710",
           "path": "kakuro/hard_44.json",
-          "hash": "6a388c84ac0ba3da5311f7ba4f8768d231221673493563063abca41d48bad6af"
+          "hash": "0f9b72e4aca965b3050d80e8d86a7fbac317761886e3e104642a754022cade98"
         },
         {
           "id": "hard_45",
@@ -289,7 +289,7 @@
           "difficulty": "Hard",
           "gridSize": "10\u00d710",
           "path": "kakuro/hard_45.json",
-          "hash": "497d35ecd5705a7e56610081b5506eea7309e567963c9b35e42d6f8d01fc6080"
+          "hash": "aa3c614b591d1b1a53e3b0c3e801239ab364b5bf253746d3a3073fb1fa10ab25"
         },
         {
           "id": "hard_46",
@@ -297,7 +297,7 @@
           "difficulty": "Hard",
           "gridSize": "10\u00d710",
           "path": "kakuro/hard_46.json",
-          "hash": "73329a8ee24f37dc5c4d7922081f043d682993fb42999001731404e23a1bd021"
+          "hash": "bb34ff0a1db831eca8ec314cf978326b4fd8e59b2da139f3b80bbc5b13d5e641"
         },
         {
           "id": "hard_47",
@@ -305,7 +305,7 @@
           "difficulty": "Hard",
           "gridSize": "10\u00d710",
           "path": "kakuro/hard_47.json",
-          "hash": "c70c806e24e2438ffca1f8d8ef1280fae06ea1013b0dd74f1e7fd8c412a9c487"
+          "hash": "b9e30e8ce2b77fae7c4aeceeeb221bc70b5eec3b7c284090d5bfe4b68291061a"
         },
         {
           "id": "hard_48",
@@ -313,7 +313,7 @@
           "difficulty": "Hard",
           "gridSize": "10\u00d710",
           "path": "kakuro/hard_48.json",
-          "hash": "5b25eda1c6a1702e3fa7309359d46828cbf564428dcf872ecb8d5d9e1d78b26c"
+          "hash": "027194e5cf1ea71381ad008c3746f322cc9d1455e454f7b024954b53e83832e6"
         },
         {
           "id": "hard_49",
@@ -321,7 +321,7 @@
           "difficulty": "Hard",
           "gridSize": "10\u00d710",
           "path": "kakuro/hard_49.json",
-          "hash": "6e171792585c78632bee09663741b4e76ccbcce3f75d9f742591541f455427da"
+          "hash": "8b467fb207cd3e7286c7a7ead6ac3687a0af7f34fd71f2cd235a7081f0495bd4"
         },
         {
           "id": "hard_50",
@@ -329,7 +329,7 @@
           "difficulty": "Hard",
           "gridSize": "10\u00d710",
           "path": "kakuro/hard_50.json",
-          "hash": "785772865d59ffabcbaf9ffc6695f7dac7e12d99a7ad50fb709899cb973fdfac"
+          "hash": "fb5767a6d8674febe055310820e38a8f2497de72139bb1a864b62eaea1ca1cea"
         },
         {
           "id": "hard_51",
@@ -337,7 +337,7 @@
           "difficulty": "Hard",
           "gridSize": "10\u00d710",
           "path": "kakuro/hard_51.json",
-          "hash": "a1f7dbf943082388fdbfad4fe7efd1ca33c804a135506f6ed2a54ae6e0c94d1e"
+          "hash": "07092f8acb81781115d4632d4b144bffce01d282d2f71fe08ef1055735ce2739"
         },
         {
           "id": "medium_31",
@@ -345,7 +345,7 @@
           "difficulty": "Medium",
           "gridSize": "8\u00d78",
           "path": "kakuro/medium_31.json",
-          "hash": "c486fb6ca80db6a8087203526d8cc1c4021802103afcabead3a5e58e61e98d22"
+          "hash": "7c7e402fdeee82bbb92ee9049e93579b3cbe5cc5bbdf6295c5cdde53cc855a4e"
         },
         {
           "id": "medium_32",
@@ -353,7 +353,7 @@
           "difficulty": "Medium",
           "gridSize": "8\u00d78",
           "path": "kakuro/medium_32.json",
-          "hash": "da26fafb8c4a7417916eadb51c519b9e52d52cf97ba207380f5f5aeda631bfa2"
+          "hash": "e65095b88ed39bc2c70ec7bbb13ded35c76325e7ea6fce60b548bf38420343b3"
         },
         {
           "id": "medium_33",
@@ -361,7 +361,7 @@
           "difficulty": "Medium",
           "gridSize": "8\u00d78",
           "path": "kakuro/medium_33.json",
-          "hash": "54f0b9ae1694774dd0d13ddad1f961374872795acb9693bec4f913a332d879f6"
+          "hash": "e1ef76912295afa97a75d2c8933875e541b529824116a1e0117fe86b7ac954aa"
         },
         {
           "id": "medium_34",
@@ -369,7 +369,7 @@
           "difficulty": "Medium",
           "gridSize": "8\u00d78",
           "path": "kakuro/medium_34.json",
-          "hash": "b1050f125b4be109ca26263dc3f6c3dc88206763349a1e1febc53db0c0f9e337"
+          "hash": "4f8ed23e5b57105e478e93fd0f055c55206715678dcec49850e244455e434fc9"
         },
         {
           "id": "medium_35",
@@ -377,7 +377,7 @@
           "difficulty": "Medium",
           "gridSize": "8\u00d78",
           "path": "kakuro/medium_35.json",
-          "hash": "9e96765b65b6a87b62c1b5bef68de0488860be0afe3469dda28b482fe73d6f6f"
+          "hash": "6d6b9413eba8d6b732903de2ff6da16e856854b796a85be550e7c59acbfc86ca"
         },
         {
           "id": "medium_36",
@@ -385,7 +385,7 @@
           "difficulty": "Medium",
           "gridSize": "8\u00d78",
           "path": "kakuro/medium_36.json",
-          "hash": "eb99757c8ec4d5212fcfb91df555a02b3e59fba20f08e5bcc2a3621fcc57ac9d"
+          "hash": "912570e8f06cafd56c4cb1db53ef1622154340e933b8d3ea8f4fffdcdb92e995"
         },
         {
           "id": "medium_37",
@@ -393,7 +393,7 @@
           "difficulty": "Medium",
           "gridSize": "8\u00d78",
           "path": "kakuro/medium_37.json",
-          "hash": "6de78a590c5d135cfaad14603bedaac90cb928189f134a97309da32f9e363d6d"
+          "hash": "e3a21a14dc52fa9e1623ef1793c1aef5f700fab59fedb3f2419bcf9729c48813"
         },
         {
           "id": "medium_38",
@@ -401,7 +401,7 @@
           "difficulty": "Medium",
           "gridSize": "8\u00d78",
           "path": "kakuro/medium_38.json",
-          "hash": "581cd249ca764d433e05cae24de642c14419d8d3d3112f68222f75e8d6decf66"
+          "hash": "c302e2862e27ec5eb9a0c62a15eca3f7c3b2467e29d02691fbb7ae2f76b01afb"
         },
         {
           "id": "medium_39",
@@ -409,7 +409,7 @@
           "difficulty": "Medium",
           "gridSize": "8\u00d78",
           "path": "kakuro/medium_39.json",
-          "hash": "344adaa5211c0c752fc890e2a190f94070125da05bb4e306fbf0a3f6659ae49f"
+          "hash": "60a05975ba37ede945281cec8637ebf834906678553262cf1ead93247e631a0a"
         },
         {
           "id": "medium_40",
@@ -417,7 +417,7 @@
           "difficulty": "Medium",
           "gridSize": "8\u00d78",
           "path": "kakuro/medium_40.json",
-          "hash": "65823dcbe241704b363c6ccda3e7636c36a06c83080fa1c63e0215c71395e1d0"
+          "hash": "4b7e3adb4b67221200a1746eab2964cc2f9016a41b8a479060b158078297b348"
         },
         {
           "id": "medium_41",
@@ -425,7 +425,7 @@
           "difficulty": "Medium",
           "gridSize": "8\u00d78",
           "path": "kakuro/medium_41.json",
-          "hash": "53e46eb3b6db853ac59276112eb29d87caff4d7e0b94d0e229db081f4e82a01d"
+          "hash": "626da7884c205ba3078f776dbb6be8e044d6f8533fd81de476c06d28ae279eb2"
         },
         {
           "id": "medium_42",
@@ -433,7 +433,7 @@
           "difficulty": "Medium",
           "gridSize": "8\u00d78",
           "path": "kakuro/medium_42.json",
-          "hash": "7ea9ebdcf43960933c0583b3fc47d77dc0fd14f17a9fb3d9dc27a5fd021129ad"
+          "hash": "df0f82aede0cc25df65f017577e36666159d4eec9877868fbedb55bd92225004"
         },
         {
           "id": "medium_43",
@@ -441,7 +441,7 @@
           "difficulty": "Medium",
           "gridSize": "8\u00d78",
           "path": "kakuro/medium_43.json",
-          "hash": "fb43cfabe8077e84aadcd9d15d9604132c7520647748ae18eb55236f4e9a1eb1"
+          "hash": "2d63f66fde0b1bae9ef8d547310e15fd4b569c9febb4971df47b083d8e650a73"
         },
         {
           "id": "medium_44",
@@ -449,7 +449,7 @@
           "difficulty": "Medium",
           "gridSize": "8\u00d78",
           "path": "kakuro/medium_44.json",
-          "hash": "d71f2867f5d18e228e14b3cb0c66397b2fccd58aa1c288b61f0db07789e44a2f"
+          "hash": "8b42477a06852a4b29395dcf2eb7f031244488ca65c15e417ee84a4e386f5f82"
         },
         {
           "id": "medium_45",
@@ -457,7 +457,7 @@
           "difficulty": "Medium",
           "gridSize": "8\u00d78",
           "path": "kakuro/medium_45.json",
-          "hash": "2948d6eb614db9f37179f8de78602aa164fed6405d6c5cb7155a3d99943ea64f"
+          "hash": "753d0cd97c90b823944cc456ba46326b6238a6deca7477d7c2881284e2512e71"
         },
         {
           "id": "medium_46",
@@ -465,7 +465,7 @@
           "difficulty": "Medium",
           "gridSize": "8\u00d78",
           "path": "kakuro/medium_46.json",
-          "hash": "64132eae7d894f2f165afbe5d9253b920b6bd163c3168fa007a73a2ccdcabb4d"
+          "hash": "71918607977f8e8284b4169da20935fdcc67e65baeaa9541c5d24fcd5c89b466"
         },
         {
           "id": "medium_47",
@@ -473,7 +473,7 @@
           "difficulty": "Medium",
           "gridSize": "8\u00d78",
           "path": "kakuro/medium_47.json",
-          "hash": "3048e2ce4253c5a2c0f68e698ea7da31d2c7fdc79bc1822d0b3ff5d1623e8b54"
+          "hash": "3a06813a86a0baaae044ed05947e32ca8f483479d913ac37a0eaef4d5e06b0a1"
         },
         {
           "id": "medium_48",
@@ -481,7 +481,7 @@
           "difficulty": "Medium",
           "gridSize": "8\u00d78",
           "path": "kakuro/medium_48.json",
-          "hash": "2d238d528f8efa9ec6c1d597c4e2b8a99f296e2b542d2226fd176e906e5b3bee"
+          "hash": "3f755f5e3c337527133fce6864f0181b6301ea297dd6205760d58a462327adf3"
         },
         {
           "id": "medium_49",
@@ -489,7 +489,7 @@
           "difficulty": "Medium",
           "gridSize": "8\u00d78",
           "path": "kakuro/medium_49.json",
-          "hash": "091c4ee56e026728688919c096dabc3855f0ae71032cf1f84202bd721a95ff79"
+          "hash": "e136eca59cc91b6340bf08ce6a4ff4afd621138825bfd1df083e79f1b7eec97a"
         },
         {
           "id": "medium_50",
@@ -497,7 +497,7 @@
           "difficulty": "Medium",
           "gridSize": "8\u00d78",
           "path": "kakuro/medium_50.json",
-          "hash": "087ee0c91f1b490c0416e57ed0b8352f77c6f2749805269eb35eef1c290499c4"
+          "hash": "cee21001778978525a22963f25be5ad56030763338aca941e9ff47ab15090406"
         },
         {
           "id": "medium_51",
@@ -505,33 +505,33 @@
           "difficulty": "Medium",
           "gridSize": "8\u00d78",
           "path": "kakuro/medium_51.json",
-          "hash": "0944adba2ce0a692657520a3e0a2912acef21597e09a675c8b3b58b28d4bc182"
+          "hash": "ef750a94af658e46912666739e48585a6842fa11b68df1bde4badd65cac45082"
         }
       ],
       "daily": {
         "2026-12-22": {
           "path": "kakuro/daily/2026-12-22.json",
-          "hash": "b13433f07bf94e667f72d3fea161801b54d1daf9c6257d1e05db2c6e6b2acccc",
+          "hash": "3af77f6eecc75f127d471ea211b9c415d4dac7331fedf201f6ffbcaad8f13687",
           "label": "Tuesday Medium"
         },
         "2026-12-23": {
           "path": "kakuro/daily/2026-12-23.json",
-          "hash": "d52bf3fd63dac5eaf248496095fd711e68e06c065a98b908629ddf2d99a37906",
+          "hash": "fcdc53a6d74127bac63b211fa7ca5c6afef0c369d350dcb6a6a9c1574071d3fb",
           "label": "Wednesday Medium"
         },
         "2026-12-24": {
           "path": "kakuro/daily/2026-12-24.json",
-          "hash": "dd71315cd9c67e62ccd5d66eb79abcd2b66cbdf813263db25b60b8ef094a5ae8",
+          "hash": "cf07c3a8650a7dbd3ae8bfcba4ab7b678dcb04c325e1a9a447858b3546b22e95",
           "label": "Thursday Hard"
         },
         "2026-12-25": {
           "path": "kakuro/daily/2026-12-25.json",
-          "hash": "62b1691005a820cbc5004e77d069d2b4ccb8808a7dae2f95e06c0ef0dccfd718",
+          "hash": "57364a012ba34c1cb6357f2c128faaa45538449b9ea253b6c85b177cff28ed84",
           "label": "Friday Expert"
         },
         "2026-12-26": {
           "path": "kakuro/daily/2026-12-26.json",
-          "hash": "b8e51019e4de37225b8e9da2cff70408c1e5fd986ade5bb34418cd851208cfe6",
+          "hash": "7926d5702152dc6b507aa0c404b1a9dcdfb0e255eae639055cddfa8bdb67e525",
           "label": "Saturday Hard"
         },
         "2026-12-27": {
@@ -541,67 +541,67 @@
         },
         "2026-12-28": {
           "path": "kakuro/daily/2026-12-28.json",
-          "hash": "270f10990a3294303596165a829fc91720d6a4146bd5209d799a10f1f9adc751",
+          "hash": "ad4a0eca8c403428071d57237b5552f9c91418921143a644dd99854455623d31",
           "label": "Monday Easy"
         },
         "2026-12-29": {
           "path": "kakuro/daily/2026-12-29.json",
-          "hash": "aa6915f1baa4da73624f0e02305c400e3c28fd45e15b58c5e98a1f0841c37cde",
+          "hash": "51752583e83c49ce0e95eef7bcb84035d8bdde58c9efb691a8db1e21cd5196f4",
           "label": "Tuesday Medium"
         },
         "2026-12-30": {
           "path": "kakuro/daily/2026-12-30.json",
-          "hash": "70061a36f83c07e1fd38511ae3552247e3cf9445d4d17ad2926ee94a762dde7e",
+          "hash": "3b21b498bc2300103928d1af7aeaadee4248105a7825af8f14487baef064aab3",
           "label": "Wednesday Medium"
         },
         "2026-12-31": {
           "path": "kakuro/daily/2026-12-31.json",
-          "hash": "b87edf7dc2b3d4ef7d37b6eb0483c20b0a71fcd591fe7aba3c60f75952b56406",
+          "hash": "5e14a7365c000de9a1d954dabcb714f8e2825cbf51e075a419e26530f04fb106",
           "label": "Thursday Hard"
         },
         "2027-01-01": {
           "path": "kakuro/daily/2027-01-01.json",
-          "hash": "edf746fc7b928035d8be564225de880ce304f40bfc4f7284c39409a2e9d6a232",
+          "hash": "3e88b42e1bf41e245e042c619f9e22712b0bf2c89c189cb6f14ffd3ee31f0163",
           "label": "Friday Expert"
         },
         "2027-01-02": {
           "path": "kakuro/daily/2027-01-02.json",
-          "hash": "41fdd11d0ee5410d37379cb2d77e645f47ffcb2b9b590d5b790b1018176cbedc",
+          "hash": "4eda6e09edc7327bbe926e725acee9058c28f9e970f7d2cc54ac93f7b2cd6df2",
           "label": "Saturday Hard"
         },
         "2027-01-03": {
           "path": "kakuro/daily/2027-01-03.json",
-          "hash": "e8de723c13dc9f0385a4988d3b6a3051dc71d261121342966dc6c159bd73fa9f",
+          "hash": "b9c0116af6ccb4de2bc8ef7395ffcea950f011840f285db970d8ef9b3581965f",
           "label": "Sunday Easy"
         },
         "2027-01-04": {
           "path": "kakuro/daily/2027-01-04.json",
-          "hash": "34efaa5d6c514738545e463d42a0033a880ed4fe4ded89216dd85c8fa1db4b97",
+          "hash": "de6d467a29b891eb6927a053f4216ab22f1d2dd3746dd42a511127e4e64dfd8d",
           "label": "Monday Easy"
         },
         "2027-01-05": {
           "path": "kakuro/daily/2027-01-05.json",
-          "hash": "bcce0b11e91d2bf23113348b83302b625dbd99c1b64b5f9e9ae982098e0e3271",
+          "hash": "e8af28c115420e676277a33da190ba66158962ca662bb9bcef5df168c9c23218",
           "label": "Tuesday Medium"
         },
         "2027-01-06": {
           "path": "kakuro/daily/2027-01-06.json",
-          "hash": "d52185b012a2e27629e9f4b4b8e26a90d7af47f9c21936f19da5ec61a0128a92",
+          "hash": "307258551175e24a7f60800fdf7790a42217ab756a014425a940433dc4f43100",
           "label": "Wednesday Medium"
         },
         "2027-01-07": {
           "path": "kakuro/daily/2027-01-07.json",
-          "hash": "24a7c683ca4cd89f24d345601ffad342d165c437eee9c33b948131bea2902bc1",
+          "hash": "c72e8456f8341411d10accec14a3b1ab99f4bd612bd9a2001408f4969ae6555a",
           "label": "Thursday Hard"
         },
         "2027-01-08": {
           "path": "kakuro/daily/2027-01-08.json",
-          "hash": "742d3b5407400096fc4733f190f8653cd4a8ae33fd4467cc08f1d5d419d06e72",
+          "hash": "14f389fb25215fc2d59295e0844ccb56c152b70fa0be1f5312c4c823156e21bf",
           "label": "Friday Expert"
         },
         "2027-01-09": {
           "path": "kakuro/daily/2027-01-09.json",
-          "hash": "4e6fc78330add687d44c98006bb5d51e207b8bd16f7ec770f970c2c118572ae8",
+          "hash": "0bfa3205cd8df45e88a6bb674324c3872d5ca75292f744de055a2d2183f27575",
           "label": "Saturday Hard"
         }
       }

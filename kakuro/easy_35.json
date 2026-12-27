@@ -10,117 +10,27 @@
       },
       {
         "type": "clue",
-        "down": 17
+        "down": 10
       },
       {
         "type": "clue",
-        "down": 19
+        "down": 25
+      },
+      {
+        "type": "clue",
+        "down": 27
       },
       {
         "type": "block"
       },
       {
-        "type": "clue",
-        "down": 1
-      },
-      {
-        "type": "clue",
-        "down": 14
-      }
-    ],
-    [
-      {
-        "type": "clue",
-        "across": 10
-      },
-      {
-        "type": "input",
-        "solution": 8
-      },
-      {
-        "type": "input",
-        "solution": 2
-      },
-      {
-        "type": "clue",
-        "across": 6,
-        "down": 12
-      },
-      {
-        "type": "input",
-        "solution": 1
-      },
-      {
-        "type": "input",
-        "solution": 5
-      }
-    ],
-    [
-      {
-        "type": "clue",
-        "across": 18
-      },
-      {
-        "type": "input",
-        "solution": 9
-      },
-      {
-        "type": "input",
-        "solution": 8
-      },
-      {
-        "type": "input",
-        "solution": 1
-      },
-      {
-        "type": "clue",
-        "across": 9,
-        "down": 13
-      },
-      {
-        "type": "input",
-        "solution": 9
-      }
-    ],
-    [
-      {
         "type": "block"
-      },
-      {
-        "type": "clue",
-        "across": 15,
-        "down": 8
-      },
-      {
-        "type": "input",
-        "solution": 9
-      },
-      {
-        "type": "input",
-        "solution": 5
-      },
-      {
-        "type": "input",
-        "solution": 1
-      },
-      {
-        "type": "clue",
-        "down": 9
       }
     ],
     [
       {
         "type": "clue",
-        "across": 5
-      },
-      {
-        "type": "input",
-        "solution": 5
-      },
-      {
-        "type": "clue",
-        "across": 10,
-        "down": 2
+        "across": 23
       },
       {
         "type": "input",
@@ -128,17 +38,28 @@
       },
       {
         "type": "input",
-        "solution": 3
+        "solution": 8
       },
       {
         "type": "input",
-        "solution": 1
+        "solution": 9
+      },
+      {
+        "type": "clue",
+        "down": 28
+      },
+      {
+        "type": "block"
       }
     ],
     [
       {
         "type": "clue",
-        "across": 5
+        "across": 11
+      },
+      {
+        "type": "input",
+        "solution": 1
       },
       {
         "type": "input",
@@ -149,8 +70,22 @@
         "solution": 2
       },
       {
+        "type": "input",
+        "solution": 5
+      },
+      {
         "type": "clue",
-        "across": 17
+        "down": 7
+      }
+    ],
+    [
+      {
+        "type": "clue",
+        "across": 28
+      },
+      {
+        "type": "input",
+        "solution": 3
       },
       {
         "type": "input",
@@ -158,7 +93,64 @@
       },
       {
         "type": "input",
+        "solution": 6
+      },
+      {
+        "type": "input",
         "solution": 8
+      },
+      {
+        "type": "input",
+        "solution": 2
+      }
+    ],
+    [
+      {
+        "type": "block"
+      },
+      {
+        "type": "clue",
+        "across": 15
+      },
+      {
+        "type": "input",
+        "solution": 5
+      },
+      {
+        "type": "input",
+        "solution": 3
+      },
+      {
+        "type": "input",
+        "solution": 6
+      },
+      {
+        "type": "input",
+        "solution": 1
+      }
+    ],
+    [
+      {
+        "type": "block"
+      },
+      {
+        "type": "block"
+      },
+      {
+        "type": "clue",
+        "across": 20
+      },
+      {
+        "type": "input",
+        "solution": 7
+      },
+      {
+        "type": "input",
+        "solution": 9
+      },
+      {
+        "type": "input",
+        "solution": 4
       }
     ]
   ],
